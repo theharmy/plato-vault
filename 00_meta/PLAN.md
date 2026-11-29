@@ -12,7 +12,7 @@ status: checked
 > Innerhalb eines Clusters wird von oben nach unten geschrieben: jede Notiz darf
 > auf alles darüber verlinken.
 
-**167 Notizen** · 127 mit Body · 40 Stubs · 0 offen
+**167 Notizen** · 136 mit Body · 31 Stubs · 0 offen
 
 | Strang | Cluster | Notizen | Quelle |
 |---|---|---|---|
@@ -44,13 +44,13 @@ status: checked
 | Stochastik | Grenzwertsätze | 2 | WRUMS, Vorlesung |
 | Stochastik | Statistik | 5 | WRUMS, Vorlesung |
 | Brücken | Brücken | 2 | MafI1 VL07 / VL04 |
-| Brücken | Brücken | 1 | MafI1 VL02 / VL12 |
-| Brücken | Brücken | 1 | MafI1 VL03a / VL13 |
+| Brücken | Brücken | 1 | MafI1 VL02 / VL10 |
+| Brücken | Brücken | 1 | Standard-LA — nicht in MafI1 |
 | Brücken | Brücken | 1 | MafI1 VL01 / WRUMS |
 | Brücken | Brücken | 1 | MafI1 VL03b / DAP1 |
-| Brücken | Brücken | 1 | MafI1 VL07 |
+| Brücken | Brücken | 1 | MafI1 VL07 (K1–K9) |
 | Brücken | Brücken | 1 | WRUMS / MafI1 |
-| Brücken | Brücken | 1 | MafI1 VL20 |
+| Brücken | Brücken | 1 | MafI1 WS25/26, VL23 |
 | Brücken | Brücken | 1 | DAP1 |
 | Karten | Karten | 1 | MafI1-Themenplan / Logik / DAP1 |
 | Karten | Karten | 1 | MafI1 VL01–07, Themenplan |
@@ -302,15 +302,15 @@ status: checked
 ### Brücken
 
 1. ✓ [[Körper zu Vektorraum]]
-2. ◻ [[Abbildung zu lineare Abbildung]]
-3. ◻ [[Äquivalenzrelation zu Quotientenraum]]
-4. ◻ [[Menge zu Wahrscheinlichkeitsraum]]
-5. ◻ [[Induktion zu Rekurrenz]]
-6. ◻ [[Gruppe zu Vektorraum]]
-7. ◻ [[Ring zu Körper]]
-8. ◻ [[Kombinatorik zu Wahrscheinlichkeit]]
-9. ◻ [[Skalarprodukt zu Norm]]
-10. ◻ [[O-Notation zu Laufzeit]]
+2. ✓ [[Abbildung zu lineare Abbildung]]
+3. ✓ [[Äquivalenzrelation zu Quotientenraum]]
+4. ✓ [[Menge zu Wahrscheinlichkeitsraum]]
+5. ✓ [[Induktion zu Rekurrenz]]
+6. ✓ [[Gruppe zu Vektorraum]]
+7. ✓ [[Ring zu Körper]]
+8. ✓ [[Kombinatorik zu Wahrscheinlichkeit]]
+9. ✓ [[Skalarprodukt zu Norm]]
+10. ✓ [[O-Notation zu Laufzeit]]
 
 ## Karten
 

@@ -4,12 +4,12 @@ tag: fundament
 folder: 15_bridges
 notes:
   - {title: "Körper zu Vektorraum", en: "field to vector space", source: "MafI1 VL07 / VL04", sentence: "Ein Vektorraum ist eine abelsche Gruppe mit Skalarmultiplikation über einem Körper, weil erst die Körperinversen das Kürzen und damit Basisargumente erlauben."}
-  - {title: "Abbildung zu lineare Abbildung", en: "function to linear map", source: "MafI1 VL02 / VL12", sentence: "Eine lineare Abbildung ist eine Abbildung zwischen Vektorräumen, die die Struktur erhält, statt nur Elemente zuzuordnen."}
-  - {title: "Äquivalenzrelation zu Quotientenraum", en: "equivalence relation to quotient space", source: "MafI1 VL03a / VL13", sentence: "Ein Quotientenraum ist die Menge der Äquivalenzklassen eines Untervektorraums, und die Vektorraumstruktur überträgt sich auf die Klassen."}
+  - {title: "Abbildung zu lineare Abbildung", en: "function to linear map", source: "MafI1 VL02 / VL10", sentence: "Eine lineare Abbildung ist eine Abbildung zwischen Vektorräumen, die die Struktur erhält, statt nur Elemente zuzuordnen."}
+  - {title: "Äquivalenzrelation zu Quotientenraum", en: "equivalence relation to quotient space", source: "Standard-LA — nicht in MafI1", sentence: "Ein Quotientenraum ist die Menge der Äquivalenzklassen eines Untervektorraums, und die Vektorraumstruktur überträgt sich auf die Klassen."}
   - {title: "Menge zu Wahrscheinlichkeitsraum", en: "set to probability space", source: "MafI1 VL01 / WRUMS", sentence: "Ein Wahrscheinlichkeitsraum ist eine Menge mit einer Ereignisalgebra und einem Maß, das die Mengenoperationen respektiert."}
   - {title: "Induktion zu Rekurrenz", en: "induction to recurrence", source: "MafI1 VL03b / DAP1", sentence: "Eine geschlossene Form einer Rekurrenz beweist man per Induktion, weil die Rekurrenz selbst schon induktiv definiert ist."}
   - {title: "Gruppe zu Vektorraum", en: "group to vector space", source: "MafI1 VL07 / VL04", sentence: "Ein Vektorraum ist zuerst eine abelsche Gruppe, und die Skalarmultiplikation kommt als zweite Struktur hinzu."}
-  - {title: "Ring zu Körper", en: "ring to field", source: "MafI1 VL07", sentence: "Ein Körper ist ein kommutativer Ring, in dem jedes Element außer 0 ein multiplikatives Inverses hat."}
+  - {title: "Ring zu Körper", en: "ring to field", source: "MafI1 VL07 (K1–K9)", sentence: "Ein Körper ist ein kommutativer Ring, in dem jedes Element außer 0 ein multiplikatives Inverses hat."}
   - {title: "Kombinatorik zu Wahrscheinlichkeit", en: "combinatorics to probability", source: "WRUMS / MafI1", sentence: "Beim Laplace-Experiment ist Wahrscheinlichkeit nur Zählen: $P(A) = \\lvert A \\rvert / \\lvert \\Omega \\rvert$."}
-  - {title: "Skalarprodukt zu Norm", en: "inner product to norm", source: "MafI1 VL20", sentence: "Eine Norm entsteht aus einem Skalarprodukt durch $\\lVert \\mathbf{v} \\rVert = \\sqrt{\\langle \\mathbf{v},\\mathbf{v}\\rangle}$."}
+  - {title: "Skalarprodukt zu Norm", en: "inner product to norm", source: "MafI1 WS25/26, VL23", sentence: "Eine Norm entsteht aus einem Skalarprodukt durch $\\lVert \\mathbf{v} \\rVert = \\sqrt{\\langle \\mathbf{v},\\mathbf{v}\\rangle}$."}
   - {title: "O-Notation zu Laufzeit", en: "big-O to runtime", source: "DAP1", sentence: "Die O-Notation macht Laufzeiten unabhängig von Hardware und Implementierung vergleichbar."}
