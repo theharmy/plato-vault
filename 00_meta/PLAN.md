@@ -12,7 +12,7 @@ status: checked
 > Innerhalb eines Clusters wird von oben nach unten geschrieben: jede Notiz darf
 > auf alles darüber verlinken.
 
-**167 Notizen** · 47 mit Body · 120 Stubs · 0 offen
+**167 Notizen** · 84 mit Body · 83 Stubs · 0 offen
 
 | Strang | Cluster | Notizen | Quelle |
 |---|---|---|---|
@@ -122,58 +122,58 @@ status: checked
 
 ### Zahlen und Strukturen
 
-1. ◻ [[Natürliche Zahlen]]
-2. ◻ [[Teilbarkeit]]
-3. ◻ [[Größter gemeinsamer Teiler]]
-4. ◻ [[Primzahl]]
-5. ◻ [[Modulare Arithmetik]]
-6. ◻ [[Gruppe]]
-7. ◻ [[Ring]]
-8. ◻ [[Körper]]
-9. ◻ [[Komplexe Zahlen]]
+1. ✓ [[Natürliche Zahlen]]
+2. ✓ [[Teilbarkeit]]
+3. ✓ [[Größter gemeinsamer Teiler]]
+4. ✓ [[Primzahl]]
+5. ✓ [[Modulare Arithmetik]]
+6. ✓ [[Gruppe]]
+7. ✓ [[Ring]]
+8. ✓ [[Körper]]
+9. ✓ [[Komplexe Zahlen]]
 
 ### Elementare Algebra
 
-1. ◻ [[Bruchrechnung]]
-2. ◻ [[Potenzen und Wurzeln]]
-3. ◻ [[Logarithmen]]
-4. ◻ [[Betrag]]
-5. ◻ [[Ungleichungen]]
-6. ◻ [[Binomische Formeln]]
-7. ◻ [[Polynomdivision]]
+1. ✓ [[Bruchrechnung]]
+2. ✓ [[Potenzen und Wurzeln]]
+3. ✓ [[Logarithmen]]
+4. ✓ [[Betrag]]
+5. ✓ [[Ungleichungen]]
+6. ✓ [[Binomische Formeln]]
+7. ✓ [[Polynomdivision]]
 
 ### Summen und Produkte
 
-1. ◻ [[Summenzeichen]]
-2. ◻ [[Produktzeichen]]
-3. ◻ [[Indexshift]]
-4. ◻ [[Teleskopsumme]]
-5. ◻ [[Doppelsumme]]
+1. ✓ [[Summenzeichen]]
+2. ✓ [[Produktzeichen]]
+3. ✓ [[Indexshift]]
+4. ✓ [[Teleskopsumme]]
+5. ✓ [[Doppelsumme]]
 
 ### Kombinatorik
 
-1. ◻ [[Zählprinzip]]
-2. ◻ [[Permutation]]
-3. ◻ [[Kombination]]
-4. ◻ [[Binomialkoeffizient]]
-5. ◻ [[Inklusion-Exklusion]]
+1. ✓ [[Zählprinzip]]
+2. ✓ [[Permutation]]
+3. ✓ [[Kombination]]
+4. ✓ [[Binomialkoeffizient]]
+5. ✓ [[Inklusion-Exklusion]]
 
 ### Graphen
 
-1. ◻ [[Graph]]
-2. ◻ [[Grad]]
-3. ◻ [[Weg und Zyklus]]
-4. ◻ [[Baum]]
-5. ◻ [[Spannbaum]]
-6. ◻ [[Kürzeste Wege]]
-7. ◻ [[Zusammenhang]]
+1. ✓ [[Graph]]
+2. ✓ [[Grad]]
+3. ✓ [[Weg und Zyklus]]
+4. ✓ [[Baum]]
+5. ✓ [[Spannbaum]]
+6. ✓ [[Kürzeste Wege]]
+7. ✓ [[Zusammenhang]]
 
 ### Algorithmen-Grundlagen
 
-1. ◻ [[O-Notation]]
-2. ◻ [[Landau-Familien]]
-3. ◻ [[Rekurrenz]]
-4. ◻ [[Master-Theorem]]
+1. ✓ [[O-Notation]]
+2. ✓ [[Landau-Familien]]
+3. ✓ [[Rekurrenz]]
+4. ✓ [[Master-Theorem]]
 
 ## Lineare Algebra
 

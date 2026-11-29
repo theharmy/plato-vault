@@ -80,15 +80,15 @@ clusters:
     label: Zahlen und Strukturen
     source: "MafI1 VL07"
     notes:
-      - {title: "Natürliche Zahlen", en: natural numbers, sentence: "Die natürlichen Zahlen sind $0, 1, 2, \\dots$ mit Addition und Multiplikation."}
-      - {title: "Teilbarkeit", en: divisibility, sentence: "Teilbarkeit: $a$ teilt $b$, wenn es ein $k$ mit $b = ka$ gibt."}
-      - {title: "Größter gemeinsamer Teiler", en: greatest common divisor, sentence: "Der GGT zweier Zahlen ist der größte gemeinsame Teiler."}
-      - {title: "Primzahl", en: prime, sentence: "Eine Primzahl ist eine natürliche Zahl größer 1, die nur durch 1 und sich selbst teilbar ist."}
-      - {title: "Modulare Arithmetik", en: modular arithmetic, sentence: "In der modularen Arithmetik rechnet man mit Resten, wobei $a \\equiv b \\pmod m$ gilt, wenn $m$ die Differenz teilt."}
-      - {title: "Gruppe", en: group, sentence: "Eine Gruppe ist eine Menge mit einer assoziativen Verknüpfung, einem neutralen Element und inversen Elementen."}
-      - {title: "Ring", en: ring, sentence: "Ein Ring ist eine Menge mit Addition und Multiplikation, in der die Addition eine Gruppe bildet und die Distributivgesetze gelten."}
-      - {title: "Körper", en: field, sentence: "Ein Körper ist eine Menge mit zwei Verknüpfungen, in der man addieren, subtrahieren, multiplizieren und — außer durch 0 — dividieren kann."}
-      - {title: "Komplexe Zahlen", en: complex numbers, sentence: "Die komplexen Zahlen sind $\\mathbb{C} = \\{a + bi \\mid a,b \\in \\mathbb{R}\\}$ mit $i^2 = -1$."}
+      - {title: "Natürliche Zahlen", en: natural numbers, sentence: "Die natürlichen Zahlen sind $0, 1, 2, \\dots$ mit Addition und Multiplikation.", source: "Schulstoff / MafI1 VL07"}
+      - {title: "Teilbarkeit", en: divisibility, sentence: "Teilbarkeit: $a$ teilt $b$, wenn es ein $k$ mit $b = ka$ gibt.", source: "Schulstoff (nicht in MafI1 VL01–07)"}
+      - {title: "Größter gemeinsamer Teiler", en: greatest common divisor, sentence: "Der GGT zweier Zahlen ist der größte gemeinsame Teiler.", source: "Schulstoff (nicht in MafI1 VL01–07)"}
+      - {title: "Primzahl", en: prime, sentence: "Eine Primzahl ist eine natürliche Zahl größer 1, die nur durch 1 und sich selbst teilbar ist.", source: "Schulstoff (nicht in MafI1 VL01–07)"}
+      - {title: "Modulare Arithmetik", en: modular arithmetic, sentence: "In der modularen Arithmetik rechnet man mit Resten, wobei $a \\equiv b \\pmod m$ gilt, wenn $m$ die Differenz teilt.", source: "Schulstoff / Kryptografie-Grundlagen"}
+      - {title: "Gruppe", en: group, sentence: "Eine Gruppe ist eine Menge mit einer assoziativen Verknüpfung, einem neutralen Element und inversen Elementen.", source: "MafI1 VL07"}
+      - {title: "Ring", en: ring, sentence: "Ein Ring ist eine Menge mit Addition und Multiplikation, in der die Addition eine Gruppe bildet und die Distributivgesetze gelten.", source: "MafI1 VL07"}
+      - {title: "Körper", en: field, sentence: "Ein Körper ist eine Menge mit zwei Verknüpfungen, in der man addieren, subtrahieren, multiplizieren und — außer durch 0 — dividieren kann.", source: "MafI1 VL07"}
+      - {title: "Komplexe Zahlen", en: complex numbers, sentence: "Die komplexen Zahlen sind $\\mathbb{C} = \\{a + bi \\mid a,b \\in \\mathbb{R}\\}$ mit $i^2 = -1$.", source: "MafI1 VL05"}
 
   - key: algebra
     label: Elementare Algebra
