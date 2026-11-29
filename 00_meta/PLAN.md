@@ -12,7 +12,7 @@ status: checked
 > Innerhalb eines Clusters wird von oben nach unten geschrieben: jede Notiz darf
 > auf alles darüber verlinken.
 
-**167 Notizen** · 24 mit Body · 143 Stubs · 0 offen
+**167 Notizen** · 47 mit Body · 120 Stubs · 0 offen
 
 | Strang | Cluster | Notizen | Quelle |
 |---|---|---|---|
@@ -87,38 +87,38 @@ status: checked
 
 ### Mengen
 
-1. ◻ [[Menge]]
-2. ◻ [[Mengenoperation]]
-3. ◻ [[Potenzmenge]]
-4. ◻ [[Kartesisches Produkt]]
-5. ◻ [[Tupel]]
-6. ◻ [[Mengenfamilie]]
-7. ◻ [[Mengengesetze]]
+1. ✓ [[Menge]]
+2. ✓ [[Mengenoperation]]
+3. ✓ [[Potenzmenge]]
+4. ✓ [[Kartesisches Produkt]]
+5. ✓ [[Tupel]]
+6. ✓ [[Mengenfamilie]]
+7. ✓ [[Mengengesetze]]
 
 ### Relationen
 
-1. ◻ [[Relation]]
-2. ◻ [[Äquivalenzrelation]]
-3. ◻ [[Äquivalenzklasse]]
-4. ◻ [[Ordnungsrelation]]
-5. ◻ [[Hüllen]]
+1. ✓ [[Relation]]
+2. ✓ [[Äquivalenzrelation]]
+3. ✓ [[Äquivalenzklasse]]
+4. ✓ [[Ordnungsrelation]]
+5. ✓ [[Hüllen]]
 
 ### Abbildungen
 
-1. ◻ [[Abbildung]]
-2. ◻ [[Injektiv]]
-3. ◻ [[Surjektiv]]
-4. ◻ [[Bijektiv]]
-5. ◻ [[Komposition]]
-6. ◻ [[Umkehrabbildung]]
-7. ◻ [[Bild und Urbild]]
+1. ✓ [[Abbildung]]
+2. ✓ [[Injektiv]]
+3. ✓ [[Surjektiv]]
+4. ✓ [[Bijektiv]]
+5. ✓ [[Komposition]]
+6. ✓ [[Umkehrabbildung]]
+7. ✓ [[Bild und Urbild]]
 
 ### Mächtigkeit
 
-1. ◻ [[Mächtigkeit]]
-2. ◻ [[Abzählbarkeit]]
-3. ◻ [[Cantors Diagonalargument]]
-4. ◻ [[Hilberts Hotel]]
+1. ✓ [[Mächtigkeit]]
+2. ✓ [[Abzählbarkeit]]
+3. ✓ [[Cantors Diagonalargument]]
+4. ✓ [[Hilberts Hotel]]
 
 ### Zahlen und Strukturen
 

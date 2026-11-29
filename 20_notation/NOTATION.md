@@ -19,7 +19,7 @@ source: "MafI1 VL01–07 / Logik-Skript / WRUMS / DAP1"
 ## Die fünf teuersten Verwechslungen
 
 1. **$\Rightarrow$ vs. $\Leftrightarrow$** — „daraus folgt“ ist keine Äquivalenz. Wer $\Leftrightarrow$ schreibt, muss beide Richtungen gezeigt haben.
-2. **$\subseteq$ vs. $\subset$** — in MafI1 ist $\subset$ meist **echt**; in vielen Büchern ist es dasselbe wie $\subseteq$. Immer nachschlagen, nie raten.
+2. **$\subseteq$ vs. $\subset$** — MafI1 benutzt nur $\subset$, und zwar **inklusive** Gleichheit. Viele Bücher meinen mit $\subset$ dagegen die echte Teilmenge. Immer nachschlagen, nie raten.
 3. **$|M|$ vs. $a \mid b$ vs. $|x|$** — Mächtigkeit, Teilbarkeit, Betrag. Drei Bedeutungen, ein Strich.
 4. **$g \circ f$** — rechts steht zuerst: $(g \circ f)(x) = g(f(x))$.
 5. **$[\mathbf{v}]_B$** — das ist **nicht** der Vektor, sondern seine Koordinaten. Der Vektor lebt in $V$, der Koordinatenvektor in $\mathbb{K}^n$.
@@ -42,8 +42,8 @@ source: "MafI1 VL01–07 / Logik-Skript / WRUMS / DAP1"
 | $\top$, $\bot$ | „wahr“, „falsch“ | Wahrheitswerte | $\bot$ auch: Widerspruch |
 | $\in$ | „ist Element von“ | Zugehörigkeit | $\in$ verbindet Element und Menge, nicht Mengen |
 | $\notin$ | „ist kein Element von“ | | |
-| $\subseteq$ | „ist Teilmenge von“ | auch Gleichheit erlaubt | ⚠ Abgrenzung zu $\subset$ |
-| $\subset$ | „ist echte Teilmenge von“ | in MafI1: echt | ⚠ andere Autoren meinen $\subseteq$ |
+| $\subseteq$ | „ist Teilmenge von“ | auch Gleichheit erlaubt | in MafI1 nicht benutzt |
+| $\subset$ | „ist Teilmenge von“ | in MafI1 **inklusive** Gleichheit | ⚠ viele Bücher meinen echt; echt schreibt man $\subsetneq$ |
 | $\cup$ | „vereinigt mit“ | Vereinigung | |
 | $\cap$ | „geschnitten mit“ | Schnitt | |
 | $\setminus$ | „ohne“ | Mengendifferenz | nicht kommutativ |
