@@ -12,7 +12,7 @@ status: checked
 > Innerhalb eines Clusters wird von oben nach unten geschrieben: jede Notiz darf
 > auf alles darüber verlinken.
 
-**165 Notizen** · 3 mit Body · 162 Stubs · 0 offen
+**165 Notizen** · 13 mit Body · 152 Stubs · 0 offen
 
 | Strang | Cluster | Notizen | Quelle |
 |---|---|---|---|
@@ -60,16 +60,16 @@ status: checked
 
 ### Aussagenlogik
 
-1. ◻ [[Aussage]]
-2. ◻ [[Junktor]]
-3. ◻ [[Wahrheitstabelle]]
-4. ◻ [[Tautologie]]
-5. ◻ [[Äquivalenz von Formeln]]
-6. ◻ [[Implikation]]
-7. ◻ [[Kontraposition]]
-8. ◻ [[Normalform]]
-9. ◻ [[Erfüllbarkeit]]
-10. ◻ [[Resolution]]
+1. ✓ [[Aussage]]
+2. ✓ [[Junktor]]
+3. ✓ [[Wahrheitstabelle]]
+4. ✓ [[Tautologie]]
+5. ✓ [[Äquivalenz von Formeln]]
+6. ✓ [[Implikation]]
+7. ✓ [[Kontraposition]]
+8. ✓ [[Normalform]]
+9. ✓ [[Erfüllbarkeit]]
+10. ✓ [[Resolution]]
 
 ### Beweistechniken
 
