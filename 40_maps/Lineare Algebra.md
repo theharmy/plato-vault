@@ -1,0 +1,80 @@
+---
+title: Lineare Algebra
+aliases: ["LA", "MafI1", "Linear Algebra"]
+tags: [math/linalg, moc]
+status: draft
+source: "MafI1 Themenplan / Vorlesungs-PDFs VL01–07"
+---
+
+> [!warning]- Ungeprüft · draft
+> Gerüst für den Pilot. Verlinkte Notizen ohne eigene Datei sind geplant, nicht kaputt.
+
+# Lineare Algebra — Einstiegskarte
+
+> [!info] Wie du diese Karte benutzt
+> Nicht von oben nach unten lesen. Such in der Tabelle dein Symptom, öffne die Notiz. Hilft sie nicht, geh eine Stufe tiefer — fast jedes „ich verstehe das nicht“ ist ein fehlendes Voraussetzungsstück.
+
+## Wenn du hier hängst
+
+| Symptom | Öffne |
+|---|---|
+| „Was ist ein Vektor eigentlich, und warum hat er drei Definitionen?“ | [[Vektor]] |
+| „Ich kann $\mathbb{R}^n$, $\in$, $\operatorname{span}$ nicht lesen“ | [[span]], [[Vektor]] |
+| „Warum braucht ein Vektorraum einen Körper?“ | [[Körper zu Vektorraum]] |
+| „Woran erkenne ich einen Untervektorraum?“ | [[Untervektorraum]] |
+| „Was heißt ‚linear unabhängig‘ anschaulich?“ | [[Lineare Unabhängigkeit]] |
+| „Ich weiß nie, ob etwas eine Basis ist“ | [[Basis]], [[Zwei Vektoren als Basis]] |
+| „Dimension — ich kann es ausrechnen, aber was ist es?“ | [[Dimension]] |
+| „Ich verwechsle einen Vektor mit seinen Koordinaten“ | [[Koordinaten bezüglich einer Basis]] |
+| „Gauß kann ich, aber ich weiß nicht, was ich damit beantworte“ | [[Lineares Gleichungssystem]], [[Gauß-Verfahren]] |
+| „Matrix mal Vektor — ich rechne, verstehe aber nichts“ | [[Matrix]], [[Lineare Abbildung]] |
+| „Kern und Bild sagen mir nichts“ | [[Kern]], [[Bild]] |
+| „Determinante — wozu überhaupt?“ | [[Determinante]] |
+| „Eigenwerte fühlen sich wie Zauberei an“ | [[Eigenwert]] |
+
+## Die Stufen
+
+**Stufe 0 — Zahlen und Geometrie.** Womit gerechnet wird, bevor das Wort „Vektorraum“ fällt.
+- [[Tupel]] · [[Komplexe Zahlen]]
+
+**Stufe 1 — Die Bühne.** Was ein Vektorraum ist und warum die Axiome genau so aussehen.
+- [[Vektor]] · [[Vektorraum]] · [[Untervektorraum]] · [[Körper zu Vektorraum]]
+
+**Stufe 2 — Erzeugen.** Aus wenigen Vektoren viele machen, und merken, wann das nichts Neues liefert.
+- [[Linearkombination]] · [[Spann]] · [[Erzeugendensystem]] · [[Lineare Unabhängigkeit]]
+
+**Stufe 3 — Struktur.** Wie viel Information ein Raum wirklich hat.
+- [[Basis]] · [[Dimension]] · [[Koordinaten bezüglich einer Basis]] · [[Basiswechsel]]
+
+**Stufe 4 — Rechnen.** Statt Räume zu beschreiben, Gleichungen lösen.
+- [[Lineares Gleichungssystem]] · [[Gauß-Verfahren]] · [[Matrix]] · [[Matrizenmultiplikation]] · [[Inverse Matrix]]
+
+**Stufe 5 — Abbilden.** Der eigentliche Gegenstand der Vorlesung: lineare Abbildungen.
+- [[Lineare Abbildung]] · [[Darstellungsmatrix]] · [[Kern]] · [[Bild]] · [[Rang]] · [[Rangsatz]]
+
+**Stufe 6 — Messen.** Eine Zahl, die Invertierbarkeit und Volumen zusammenfasst.
+- [[Determinante]]
+
+**Stufe 7 — Zerlegen.** Richtungen, die eine Abbildung nur streckt.
+- [[Eigenwert]] · [[Eigenvektor]] · [[Charakteristisches Polynom]] · [[Diagonalisierbarkeit]]
+
+**Stufe 8 — Geometrie.** Länge, Winkel, Orthogonalität.
+- [[Skalarprodukt]] · [[Norm]] · [[Orthogonalität]] · [[Gram-Schmidt]] · [[Projektion]]
+
+## Stand der Vorlesung
+
+> [!info] MafI1, Stand VL07
+> **Behandelt:** Mengen, Abbildungen, Relationen, Formeln/Junktoren/Quantoren, reelle Vektorräume (Def 2.12, V1–V8), komplexe Zahlen, Untervektorräume (Def 2.18, U1–U3), Körper (Def 2.23, K1–K9).
+>
+> **Damit abgedeckt:** Stufe 0 und Stufe 1, Teile von Stufe 2.
+>
+> **Als Nächstes:** Erzeugendensystem, Spann, Basis, Dimension, Gauß, Matrizen, Determinante, Eigenwerte, Hauptachsen.
+
+## Der eine Satz
+
+Alles in dieser Vorlesung ist eine Antwort auf dieselbe Frage: **Wie viel Information braucht man, um einen Vektorraum vollständig zu beschreiben?** Basis und Dimension antworten darauf. Alles danach beschreibt Abbildungen zwischen solchen Räumen und sucht Richtungen, die dabei erhalten bleiben.
+
+> [!info] Legende
+> - Notiz verlinkt, aber nicht vorhanden = geplant (Spine-Phase), kein Fehler.
+> - `status: draft` = ungeprüft, Banner oben in der Notiz.
+> - Diese Karte selbst ist ein Entwurf; die Reihenfolge folgt der Vorlesung, nicht dem Buch.

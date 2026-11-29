@@ -1,0 +1,64 @@
+---
+title: Quellen
+aliases: [Sources, Literatur]
+tags: [meta]
+status: draft
+---
+
+> [!warning]- Ungeprüft · draft
+> Pfade und Links aus Sisyphus übernommen, noch nicht einzeln aufgerufen.
+
+# Quellen
+
+> [!info] Rangordnung
+> 1. **Vorlesung / Skript** — verbindlich für Definitionen, Notation und Reihenfolge.
+> 2. **Lehrbuch** — für zweite Formulierung, Gegenbeispiele, Aufgaben.
+> 3. **Web** — nur für Intuition und zusätzliche Beispiele, mit Link.
+>
+> Weicht 2. von 1. ab, gilt 1.; die Abweichung kommt in `[!info] Varianten`.
+
+## Vorlesungen (ws26)
+
+| Kurs | Quelle | Pfad / Link |
+|---|---|---|
+| MafI1 (LA) | Vorlesungs-PDFs VL01–07 | `sisyphus/ws26/MafI1/Vorlesungen/` |
+| MafI1 (LA) | Slides | https://decker.cs.tu-dortmund.de/decks/harmeling/lecture-linear-algebra/ |
+| Logik | Folienskript | https://moodle.tu-dortmund.de/pluginfile.php/3739227/mod_resource/content/2/24WS-logik-folienskript.pdf |
+| DAP1 | Slides | https://decker.cs.tu-dortmund.de/decks/howar/dap1ws2627/ |
+| RS | Skript Teil 1 | https://moodle.tu-dortmund.de/pluginfile.php/3714494/mod_resource/content/1/rs-skript1.pdf |
+| RvS | Kurose/Ross, *Computer Networking* | Moodle-Literaturliste |
+| WRUMS | Vorlesung + Übungsblätter | Moodle |
+
+## Bücher
+
+| Gebiet | Buch |
+|---|---|
+| Lineare Algebra | Bosch, *Lineare Algebra* |
+| Lineare Algebra | Fischer, *Lineare Algebra* |
+| Lineare Algebra (anschaulich) | Lay, *Linear Algebra and Its Applications* |
+| Analysis | Forster, *Analysis 1* |
+| Stochastik | Georgii, *Stochastik* |
+| Diskrete Mathematik | Matousek/Nešetřil, *Invitation to Discrete Mathematics* |
+
+## Web
+
+| Seite | Erlaubt für |
+|---|---|
+| ProofWiki | Beweisideen, Gegenbeispiele |
+| Paul's Online Math Notes | zusätzliche Rechnungen |
+| 3Blue1Brown | Intuition (nie als Quelle) |
+| Wikipedia | erster Überblick, nie Definition |
+
+## Konvention für `source`
+
+```
+MafI1 VL06, Def 2.18            ← Vorlesung, mit Nummer
+Bosch, Kap. 2                    ← Buch, Kapitel
+Bosch, Kap. 2 / MafI1 VL06      ← beides, Vorlesung zuerst
+```
+
+Ist ein Thema in der Vorlesung noch nicht dran, steht das ausdrücklich drin:
+
+```
+source: "Bosch, Kap. 2 — in MafI1 noch nicht behandelt (nach VL06)"
+```
