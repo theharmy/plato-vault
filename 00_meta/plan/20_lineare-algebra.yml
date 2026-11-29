@@ -1,0 +1,91 @@
+strand: linalg
+label: Lineare Algebra
+tag: math/linalg
+clusters:
+  - key: vektorraeume
+    label: Vektorräume
+    source: "MafI1 VL04–06"
+    notes:
+      - {title: "Vektor", en: vector, sentence: "Ein Vektor ist ein Element eines Vektorraums."}
+      - {title: "Vektorraum", en: vector space, sentence: "Ein Vektorraum ist eine abelsche Gruppe, auf der zusätzlich ein Körper skalar multipliziert, verträglich mit den Körpergesetzen."}
+      - {title: "Untervektorraum", en: subspace, sentence: "Ein Untervektorraum ist eine Teilmenge eines Vektorraums, die den Nullvektor enthält und unter Addition und Skalarmultiplikation abgeschlossen ist."}
+
+  - key: erzeugen
+    label: Erzeugen
+    source: "MafI1 VL08"
+    notes:
+      - {title: "Linearkombination", en: linear combination, sentence: "Eine Linearkombination von $\\mathbf{v}_1,\\dots,\\mathbf{v}_k$ ist $\\lambda_1\\mathbf{v}_1 + \\dots + \\lambda_k\\mathbf{v}_k$ mit Skalaren $\\lambda_i$."}
+      - {title: "Spann", en: span, sentence: "Der Spann einer Menge $S$ ist die Menge aller endlichen Linearkombinationen von Vektoren aus $S$."}
+      - {title: "Erzeugendensystem", en: generating set, sentence: "Ein Erzeugendensystem eines Vektorraums ist eine Menge, deren Spann der ganze Raum ist."}
+      - {title: "Lineare Unabhängigkeit", en: linear independence, sentence: "Die Vektoren $\\mathbf{v}_1,\\dots,\\mathbf{v}_k$ sind linear unabhängig, wenn $\\lambda_1\\mathbf{v}_1+\\dots+\\lambda_k\\mathbf{v}_k=\\mathbf{0}$ nur mit allen $\\lambda_i=0$ gilt."}
+
+  - key: basis
+    label: Basis und Dimension
+    source: "MafI1 VL09"
+    notes:
+      - {title: "Basis", en: basis, sentence: "Eine Basis ist ein linear unabhängiges Erzeugendensystem."}
+      - {title: "Dimension", en: dimension, sentence: "Die Dimension ist die Anzahl der Vektoren in einer Basis."}
+      - {title: "Koordinaten bezüglich einer Basis", en: coordinates relative to a basis, sentence: "Die Koordinaten eines Vektors bezüglich einer Basis sind die eindeutigen Skalare, mit denen er als Linearkombination der Basisvektoren dargestellt wird."}
+      - {title: "Basiswechsel", en: change of basis, sentence: "Ein Basiswechsel rechnet Koordinaten von einer Basis in eine andere um."}
+      - {title: "Austauschsatz", en: Steinitz exchange lemma, sentence: "Der Austauschsatz besagt, dass man Vektoren eines Erzeugendensystems gegen linear unabhängige Vektoren austauschen kann, ohne die Erzeugendeneigenschaft zu verlieren."}
+
+  - key: lgs
+    label: Lineare Gleichungssysteme
+    source: "MafI1 VL10"
+    notes:
+      - {title: "Lineares Gleichungssystem", en: system of linear equations, sentence: "Ein lineares Gleichungssystem ist eine Menge linearer Gleichungen in denselben Unbekannten."}
+      - {title: "Gauß-Verfahren", en: Gaussian elimination, sentence: "Das Gauß-Verfahren formt ein Gleichungssystem durch elementare Zeilenumformungen in Stufenform um, ohne die Lösungsmenge zu ändern."}
+      - {title: "Lösungsmenge", en: solution set, sentence: "Die Lösungsmenge eines linearen Gleichungssystems ist entweder leer, ein einzelner Punkt oder ein affiner Unterraum."}
+      - {title: "Homogenes System", en: homogeneous system, sentence: "Ein homogenes System hat die rechte Seite 0, und seine Lösungsmenge ist ein Untervektorraum."}
+
+  - key: matrix
+    label: Matrizen
+    source: "MafI1 VL11"
+    notes:
+      - {title: "Matrix", en: matrix, sentence: "Eine Matrix ist ein rechteckiges Schema von Skalaren, das eine lineare Abbildung beschreibt."}
+      - {title: "Matrizenmultiplikation", en: matrix multiplication, sentence: "Die Matrizenmultiplikation verknüpft Abbildungen: $(AB)\\mathbf{v} = A(B\\mathbf{v})$."}
+      - {title: "Inverse Matrix", en: inverse matrix, sentence: "Die inverse Matrix $A^{-1}$ macht die Abbildung rückgängig; sie existiert genau dann, wenn $\\det A \\neq 0$."}
+      - {title: "Transponierte", en: transpose, sentence: "Die Transponierte $A^{\\mathsf{T}}$ vertauscht Zeilen und Spalten."}
+      - {title: "Elementarmatrix", en: elementary matrix, sentence: "Eine Elementarmatrix entsteht aus der Einheitsmatrix durch eine einzelne Zeilenumformung."}
+
+  - key: abbildung
+    label: Lineare Abbildungen
+    source: "MafI1 VL12–13"
+    notes:
+      - {title: "Lineare Abbildung", en: linear map, sentence: "Eine lineare Abbildung ist eine Abbildung zwischen Vektorräumen, die Addition und Skalarmultiplikation erhält."}
+      - {title: "Darstellungsmatrix", en: representation matrix, sentence: "Die Darstellungsmatrix einer linearen Abbildung enthält die Bilder der Basisvektoren als Spalten."}
+      - {title: "Kern", en: kernel, sentence: "Der Kern einer linearen Abbildung ist die Menge der Vektoren, die auf den Nullvektor abgebildet werden."}
+      - {title: "Bild", en: image, sentence: "Das Bild einer linearen Abbildung ist die Menge aller Werte, die tatsächlich angenommen werden."}
+      - {title: "Rang", en: rank, sentence: "Der Rang einer Matrix ist die Dimension ihres Bildes."}
+      - {title: "Rangsatz", en: rank-nullity theorem, sentence: "Der Rangsatz besagt $\\dim V = \\dim \\ker f + \\dim \\operatorname{im} f$."}
+      - {title: "Isomorphismus", en: isomorphism, sentence: "Ein Isomorphismus ist eine bijektive lineare Abbildung."}
+
+  - key: determinante
+    label: Determinante
+    source: "MafI1 VL15"
+    notes:
+      - {title: "Determinante", en: determinant, sentence: "Die Determinante ist diejenige Zahl, die angibt, ob eine quadratische Matrix invertierbar ist und wie sie das Volumen skaliert."}
+      - {title: "Entwicklungssatz", en: cofactor expansion, sentence: "Der Entwicklungssatz berechnet die Determinante durch Entwicklung nach einer Zeile oder Spalte."}
+      - {title: "Determinantenregeln", en: determinant rules, sentence: "Die Determinante ist multilinear und alternierend, verschwindet bei linearer Abhängigkeit und multipliziert sich bei Produkten."}
+
+  - key: eigen
+    label: Eigenwerte
+    source: "MafI1 VL17–19"
+    notes:
+      - {title: "Eigenwert", en: eigenvalue, sentence: "Ein Eigenwert von $A$ ist ein $\\lambda$, für das $A\\mathbf{v} = \\lambda\\mathbf{v}$ mit $\\mathbf{v} \\neq \\mathbf{0}$ gilt."}
+      - {title: "Eigenvektor", en: eigenvector, sentence: "Ein Eigenvektor zu $\\lambda$ ist ein Vektor $\\mathbf{v} \\neq \\mathbf{0}$ mit $A\\mathbf{v} = \\lambda\\mathbf{v}$."}
+      - {title: "Charakteristisches Polynom", en: characteristic polynomial, sentence: "Das charakteristische Polynom ist $\\det(A - \\lambda I)$; seine Nullstellen sind die Eigenwerte."}
+      - {title: "Diagonalisierbarkeit", en: diagonalizability, sentence: "Eine Matrix ist diagonalisierbar, wenn sie eine Basis aus Eigenvektoren besitzt."}
+      - {title: "Vielfachheiten", en: algebraic and geometric multiplicity, sentence: "Die algebraische Vielfachheit ist die Nullstellenordnung im charakteristischen Polynom, die geometrische die Dimension des Eigenraums."}
+
+  - key: skalarprodukt
+    label: Skalarprodukt und Geometrie
+    source: "MafI1 VL20–22"
+    notes:
+      - {title: "Skalarprodukt", en: dot product, sentence: "Das Skalarprodukt ordnet zwei Vektoren einen Skalar zu, der Längen und Winkel kodiert."}
+      - {title: "Norm", en: norm, sentence: "Die Norm eines Vektors ist seine Länge."}
+      - {title: "Orthogonalität", en: orthogonality, sentence: "Zwei Vektoren sind orthogonal, wenn ihr Skalarprodukt 0 ist."}
+      - {title: "Orthonormalbasis", en: orthonormal basis, sentence: "Eine Orthonormalbasis ist eine Basis aus paarweise orthogonalen Vektoren der Länge 1."}
+      - {title: "Gram-Schmidt", en: Gram-Schmidt process, sentence: "Gram-Schmidt erzeugt aus einer Basis schrittweise eine Orthonormalbasis."}
+      - {title: "Projektion", en: projection, sentence: "Die Projektion eines Vektors auf einen Unterraum ist der nächstgelegene Punkt dieses Unterraums."}
+      - {title: "Orthogonale Matrix", en: orthogonal matrix, sentence: "Eine orthogonale Matrix erhält Längen und Winkel; ihre Spalten bilden eine Orthonormalbasis."}

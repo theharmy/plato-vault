@@ -1,6 +1,6 @@
 ---
 title: Konventionen
-aliases: [Conventions, Styleguide, Regeln]
+aliases: [Conventions, Styleguide, Regeln, Konventionen]
 tags: [meta]
 status: checked
 ---
@@ -46,6 +46,7 @@ status: checked
 | `10_concepts/` | ein Begriff pro Notiz | Konzept |
 | `15_bridges/` | „X zu Y“ — Voraussetzung wird Spezialfall | Brücke |
 | `20_notation/` | ein Symbol / eine Symbolfamilie | Notation |
+| `20_notation/NOTATION.md` | Symbolverzeichnis, alle Familien | Index |
 | `30_examples/` | wiederverwendete Beispiele | Beispiel |
 | `35_traps/` | Verwechslungen, die eine eigene Notiz verdienen | Falle |
 | `40_maps/` | Einstiegskarten pro Strang | Karte |

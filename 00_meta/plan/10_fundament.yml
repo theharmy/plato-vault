@@ -1,0 +1,142 @@
+strand: fundament
+label: Fundament
+tag: math/discrete
+clusters:
+  - key: logik
+    label: Aussagenlogik
+    source: "Logik, Kap. A.1–A.2"
+    notes:
+      - {title: "Aussage", en: proposition, sentence: "Eine Aussage ist ein Satz, der entweder wahr oder falsch ist."}
+      - {title: "Junktor", en: connective, sentence: "Ein Junktor verknüpft Aussagen zu einer neuen Aussage."}
+      - {title: "Wahrheitstabelle", en: truth table, sentence: "Eine Wahrheitstabelle listet für jede Belegung der Variablen den Wahrheitswert auf."}
+      - {title: "Tautologie", en: tautology, sentence: "Eine Tautologie ist eine Formel, die unter jeder Belegung wahr ist."}
+      - {title: "Äquivalenz von Formeln", en: logical equivalence, sentence: "Zwei Formeln sind äquivalent, wenn sie unter jeder Belegung denselben Wahrheitswert haben."}
+      - {title: "Implikation", en: implication, sentence: "Die Implikation $A \\Rightarrow B$ ist nur falsch, wenn $A$ wahr und $B$ falsch ist."}
+      - {title: "Kontraposition", en: contrapositive, sentence: "Die Kontraposition von $A \\Rightarrow B$ ist $\\neg B \\Rightarrow \\neg A$ und ist dazu äquivalent."}
+      - {title: "Normalform", en: normal form, sentence: "Eine Normalform ist eine standardisierte Darstellung einer Formel als Konjunktion von Disjunktionen oder umgekehrt."}
+      - {title: "Erfüllbarkeit", en: satisfiability, sentence: "Eine Formel ist erfüllbar, wenn es mindestens eine Belegung gibt, unter der sie wahr ist."}
+      - {title: "Resolution", en: resolution, sentence: "Resolution ist ein Beweisverfahren, das aus zwei Klauseln eine Resolvente bildet, bis die leere Klausel entsteht."}
+
+  - key: beweis
+    label: Beweistechniken
+    source: "MafI1 VL03b / Logik, Kap. A.3"
+    notes:
+      - {title: "Beweis", en: proof, sentence: "Ein Beweis ist eine lückenlose Kette von Schlüssen von den Voraussetzungen zur Behauptung."}
+      - {title: "Direkter Beweis", en: direct proof, sentence: "Ein direkter Beweis leitet die Behauptung Schritt für Schritt aus den Voraussetzungen ab."}
+      - {title: "Widerspruchsbeweis", en: proof by contradiction, sentence: "Ein Widerspruchsbeweis zeigt, dass die Negation der Behauptung zu einem Widerspruch führt."}
+      - {title: "Vollständige Induktion", en: induction, sentence: "Vollständige Induktion beweist eine Aussage für alle natürlichen Zahlen durch Induktionsanfang und Induktionsschritt."}
+      - {title: "Starke Induktion", en: strong induction, sentence: "Starke Induktion darf im Induktionsschritt alle kleineren Fälle verwenden, nicht nur den unmittelbaren Vorgänger."}
+      - {title: "Strukturelle Induktion", en: structural induction, sentence: "Strukturelle Induktion beweist Aussagen über rekursiv aufgebaute Objekte entlang ihres Aufbaus."}
+      - {title: "Wohlordnung", en: well-ordering, sentence: "Das Wohlordnungsprinzip besagt, dass jede nichtleere Menge natürlicher Zahlen ein kleinstes Element hat."}
+      - {title: "Schubfachprinzip", en: pigeonhole principle, sentence: "Das Schubfachprinzip besagt, dass bei mehr Objekten als Fächern mindestens ein Fach zwei Objekte enthält."}
+      - {title: "Diagonalisierung", en: diagonal argument, sentence: "Diagonalisierung konstruiert ein Objekt, das sich von jedem Element einer abzählbaren Liste in mindestens einer Stelle unterscheidet."}
+
+  - key: mengen
+    label: Mengen
+    source: "MafI1 VL01"
+    notes:
+      - {title: "Menge", en: set, sentence: "Eine Menge ist eine Zusammenfassung unterscheidbarer Objekte, ohne Reihenfolge und ohne Mehrfachzählung."}
+      - {title: "Mengenoperation", en: set operation, sentence: "Schnitt, Vereinigung und Differenz verknüpfen Mengen elementweise."}
+      - {title: "Potenzmenge", en: power set, sentence: "Die Potenzmenge von $M$ ist die Menge aller Teilmengen von $M$."}
+      - {title: "Kartesisches Produkt", en: cartesian product, sentence: "Das kartesische Produkt $A \\times B$ ist die Menge aller geordneten Paare $(a,b)$ mit $a \\in A$ und $b \\in B$."}
+      - {title: "Tupel", en: tuple, sentence: "Ein $n$-Tupel ist eine geordnete Liste von $n$ Objekten; $(1,2) \\neq (2,1)$."}
+      - {title: "Mengenfamilie", en: family of sets, sentence: "Eine Mengenfamilie ist eine durch eine Indexmenge beschriftete Sammlung von Mengen."}
+      - {title: "Mengengesetze", en: set identities, sentence: "De Morgan, Distributivität und Assoziativität gelten für Mengenoperationen wie für Junktoren."}
+
+  - key: relationen
+    label: Relationen
+    source: "MafI1 VL03a"
+    notes:
+      - {title: "Relation", en: relation, sentence: "Eine Relation auf $A$ ist eine Teilmenge von $A \\times A$."}
+      - {title: "Äquivalenzrelation", en: equivalence relation, sentence: "Eine Äquivalenzrelation ist reflexiv, symmetrisch und transitiv."}
+      - {title: "Äquivalenzklasse", en: equivalence class, sentence: "Die Äquivalenzklasse von $a$ ist die Menge aller Elemente, die zu $a$ äquivalent sind."}
+      - {title: "Ordnungsrelation", en: partial order, sentence: "Eine Ordnungsrelation ist reflexiv, antisymmetrisch und transitiv."}
+      - {title: "Hüllen", en: closure, sentence: "Die Hülle einer Relation ist die kleinste Relation, die die geforderte Eigenschaft hat."}
+
+  - key: abbildungen
+    label: Abbildungen
+    source: "MafI1 VL02"
+    notes:
+      - {title: "Abbildung", en: function, sentence: "Eine Abbildung $f \\colon A \\to B$ ordnet jedem $a \\in A$ genau ein $f(a) \\in B$ zu."}
+      - {title: "Injektiv", en: injective, sentence: "Injektiv heißt: aus $f(a) = f(a')$ folgt $a = a'$."}
+      - {title: "Surjektiv", en: surjective, sentence: "Surjektiv heißt: jedes $b \\in B$ wird von mindestens einem $a \\in A$ getroffen."}
+      - {title: "Bijektiv", en: bijective, sentence: "Bijektiv heißt injektiv und surjektiv, also umkehrbar."}
+      - {title: "Komposition", en: composition, sentence: "Die Komposition $g \\circ f$ wendet zuerst $f$ und dann $g$ an."}
+      - {title: "Umkehrabbildung", en: inverse function, sentence: "Die Umkehrabbildung $f^{-1}$ existiert genau dann, wenn $f$ bijektiv ist."}
+      - {title: "Bild und Urbild", en: image and preimage, sentence: "Das Bild einer Menge ist die Menge der Funktionswerte, das Urbild die Menge der Argumente, die in sie abbilden."}
+
+  - key: maechtigkeit
+    label: Mächtigkeit
+    source: "MafI1 VL01–03"
+    notes:
+      - {title: "Mächtigkeit", en: cardinality, sentence: "Die Mächtigkeit einer Menge ist die Anzahl ihrer Elemente."}
+      - {title: "Abzählbarkeit", en: countability, sentence: "Eine Menge ist abzählbar, wenn sie endlich ist oder sich bijektiv auf die natürlichen Zahlen abbilden lässt."}
+      - {title: "Cantors Diagonalargument", en: Cantor's diagonal argument, sentence: "Cantors Diagonalargument zeigt, dass die reellen Zahlen nicht abzählbar sind."}
+      - {title: "Hilberts Hotel", en: Hilbert's hotel, sentence: "Hilberts Hotel zeigt, dass eine unendliche Menge echt zu einer echten Teilmenge gleichmächtig sein kann."}
+
+  - key: zahlen
+    label: Zahlen und Strukturen
+    source: "MafI1 VL07"
+    notes:
+      - {title: "Natürliche Zahlen", en: natural numbers, sentence: "Die natürlichen Zahlen sind $0, 1, 2, \\dots$ mit Addition und Multiplikation."}
+      - {title: "Teilbarkeit", en: divisibility, sentence: "Teilbarkeit: $a$ teilt $b$, wenn es ein $k$ mit $b = ka$ gibt."}
+      - {title: "Größter gemeinsamer Teiler", en: greatest common divisor, sentence: "Der GGT zweier Zahlen ist der größte gemeinsame Teiler."}
+      - {title: "Primzahl", en: prime, sentence: "Eine Primzahl ist eine natürliche Zahl größer 1, die nur durch 1 und sich selbst teilbar ist."}
+      - {title: "Modulare Arithmetik", en: modular arithmetic, sentence: "In der modularen Arithmetik rechnet man mit Resten, wobei $a \\equiv b \\pmod m$ gilt, wenn $m$ die Differenz teilt."}
+      - {title: "Gruppe", en: group, sentence: "Eine Gruppe ist eine Menge mit einer assoziativen Verknüpfung, einem neutralen Element und inversen Elementen."}
+      - {title: "Ring", en: ring, sentence: "Ein Ring ist eine Menge mit Addition und Multiplikation, in der die Addition eine Gruppe bildet und die Distributivgesetze gelten."}
+      - {title: "Körper", en: field, sentence: "Ein Körper ist eine Menge mit zwei Verknüpfungen, in der man addieren, subtrahieren, multiplizieren und — außer durch 0 — dividieren kann."}
+      - {title: "Komplexe Zahlen", en: complex numbers, sentence: "Die komplexen Zahlen sind $\\mathbb{C} = \\{a + bi \\mid a,b \\in \\mathbb{R}\\}$ mit $i^2 = -1$."}
+
+  - key: algebra
+    label: Elementare Algebra
+    source: "Schulstoff / Brückenstoff"
+    notes:
+      - {title: "Bruchrechnung", en: fractions, sentence: "Brüche werden durch Erweitern auf einen Nenner gebracht und durch Multiplikation von Zähler und Nenner multipliziert."}
+      - {title: "Potenzen und Wurzeln", en: powers and roots, sentence: "Potenzgesetze fassen wiederholte Multiplikation zusammen, Wurzeln sind ihre Umkehrung."}
+      - {title: "Logarithmen", en: logarithm, sentence: "Der Logarithmus beantwortet die Frage, mit welchem Exponenten man die Basis potenzieren muss."}
+      - {title: "Betrag", en: absolute value, sentence: "Der Betrag einer Zahl ist ihr Abstand zur Null."}
+      - {title: "Ungleichungen", en: inequalities, sentence: "Ungleichungen löst man wie Gleichungen, aber die Richtung dreht sich bei Multiplikation mit einer negativen Zahl."}
+      - {title: "Binomische Formeln", en: binomial formulas, sentence: "Die binomischen Formeln sind $(a+b)^2 = a^2+2ab+b^2$, $(a-b)^2 = a^2-2ab+b^2$ und $(a+b)(a-b) = a^2-b^2$."}
+      - {title: "Polynomdivision", en: polynomial division, sentence: "Polynomdivision zerlegt ein Polynom in ein Vielfaches des Teilers plus einen Rest."}
+
+  - key: summen
+    label: Summen und Produkte
+    source: "MafI1 / DAP1"
+    notes:
+      - {title: "Summenzeichen", en: sigma notation, sentence: "Das Summenzeichen $\\sum_{i=1}^{n} a_i$ schreibt die Summe $a_1 + \\dots + a_n$ abkürzend."}
+      - {title: "Produktzeichen", en: product notation, sentence: "Das Produktzeichen $\\prod_{i=1}^{n} a_i$ schreibt das Produkt $a_1 \\cdots a_n$ abkürzend."}
+      - {title: "Indexshift", en: index shift, sentence: "Ein Indexshift benennt den Laufindex um, ohne die Summe zu ändern."}
+      - {title: "Teleskopsumme", en: telescoping sum, sentence: "Eine Teleskopsumme ist eine Summe, in der sich aufeinanderfolgende Terme gegenseitig aufheben."}
+      - {title: "Doppelsumme", en: double sum, sentence: "Eine Doppelsumme summiert über zwei Indizes; bei endlichen Grenzen ist die Reihenfolge egal."}
+
+  - key: kombinatorik
+    label: Kombinatorik
+    source: "WRUMS / DAP1"
+    notes:
+      - {title: "Zählprinzip", en: counting principle, sentence: "Das Zählprinzip besagt, dass bei unabhängigen Entscheidungen die Anzahlen multipliziert werden."}
+      - {title: "Permutation", en: permutation, sentence: "Eine Permutation ist eine Anordnung von $n$ unterscheidbaren Objekten; es gibt $n!$ davon."}
+      - {title: "Kombination", en: combination, sentence: "Eine Kombination ist eine Auswahl ohne Reihenfolge; es gibt $\\binom{n}{k}$ davon."}
+      - {title: "Binomialkoeffizient", en: binomial coefficient, sentence: "Der Binomialkoeffizient $\\binom{n}{k}$ zählt die $k$-elementigen Teilmengen einer $n$-elementigen Menge."}
+      - {title: "Inklusion-Exklusion", en: inclusion-exclusion, sentence: "Inklusion-Exklusion zählt Vereinigungen, indem Überlappungen abgezogen und mehrfache Überlappungen wieder addiert werden."}
+
+  - key: graphen
+    label: Graphen
+    source: "RvS / DAP1"
+    notes:
+      - {title: "Graph", en: graph, sentence: "Ein Graph besteht aus Knoten und Kanten zwischen ihnen."}
+      - {title: "Grad", en: degree, sentence: "Der Grad eines Knotens ist die Anzahl der Kanten, die ihn berühren."}
+      - {title: "Weg und Zyklus", en: path and cycle, sentence: "Ein Weg ist eine Folge benachbarter Knoten, ein Zyklus ein Weg, der zum Start zurückkehrt."}
+      - {title: "Baum", en: tree, sentence: "Ein Baum ist ein zusammenhängender Graph ohne Zyklus."}
+      - {title: "Spannbaum", en: spanning tree, sentence: "Ein Spannbaum ist ein Baum, der alle Knoten des Graphen enthält."}
+      - {title: "Kürzeste Wege", en: shortest paths, sentence: "Kürzeste Wege berechnen den minimalen Abstand zwischen Knoten, etwa mit dem Algorithmus von Dijkstra."}
+      - {title: "Zusammenhang", en: connectivity, sentence: "Ein Graph ist zusammenhängend, wenn zwischen je zwei Knoten ein Weg existiert."}
+
+  - key: algo
+    label: Algorithmen-Grundlagen
+    source: "DAP1"
+    notes:
+      - {title: "O-Notation", en: big-O notation, sentence: "Die O-Notation beschreibt eine obere Schranke für das Wachstum einer Funktion bis auf konstante Faktoren."}
+      - {title: "Landau-Familien", en: Landau symbols, sentence: "$\\Omega$, $\\Theta$ und $o$ beschreiben untere Schranken, exaktes Wachstum und echtes Kleinersein."}
+      - {title: "Rekurrenz", en: recurrence, sentence: "Eine Rekurrenz definiert eine Folge durch frühere Glieder."}
+      - {title: "Master-Theorem", en: master theorem, sentence: "Das Master-Theorem löst Rekurrenzen der Form $T(n) = aT(n/b) + f(n)$ in drei Fällen."}

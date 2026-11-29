@@ -1,0 +1,8 @@
+strand: karten
+label: Karten
+tag: moc
+folder: 40_maps
+notes:
+  - {title: "Fundament", en: "foundations map", source: "MafI1-Themenplan / Logik / DAP1"}
+  - {title: "Lineare Algebra", en: "linear algebra map", source: "MafI1 VL01–07, Themenplan"}
+  - {title: "Stochastik", en: "stochastics map", source: "WRUMS Vorlesungsplan"}

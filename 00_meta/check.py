@@ -13,7 +13,7 @@ from collections import defaultdict
 import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-META = {"CONVENTIONS.md", "GLOSSARY.md", "Note-Skelett.md", "SOURCES.md"}
+META = {"CONVENTIONS.md", "GLOSSARY.md", "Note-Skelett.md", "SOURCES.md", "PLAN.md"}
 CAPS = {"10_concepts": (450, 900), "20_notation": (200, 500),
         "15_bridges": (300, 650), "30_examples": (350, 700)}
 BANNED = re.compile(r'[<>{}|\\:*?"]')
@@ -35,7 +35,13 @@ def main():
     strict = "--strict" in sys.argv
     files = sorted(p for p in ROOT.rglob("*.md")
                    if not {".obsidian", ".trash", ".git"} & set(p.parts))
-    stems = {p.stem for p in files}
+    known = set()
+    for p in files:
+        known.add(p.stem.lower())
+        fm, _ = frontmatter(p.read_text(encoding="utf-8"))
+        if isinstance(fm, dict):
+            for alias in fm.get("aliases") or []:
+                known.add(str(alias).lower())
     errors, warnings, planned = [], [], defaultdict(set)
 
     glossary = {}
@@ -75,7 +81,8 @@ def main():
                 errors.append(f"{rel}: draft ohne Banner")
 
         cap = CAPS.get(rel.parts[0])
-        if cap and not cap[0] <= words <= cap[1]:
+        index = path.name in {"NOTATION.md", "PLAN.md"}
+        if cap and not index and not fm.get("stub") and not cap[0] <= words <= cap[1]:
             warnings.append(f"{rel}: {words} Wörter, erwartet {cap[0]}–{cap[1]}")
 
         if rel.parts[0] == "10_concepts":
@@ -95,7 +102,7 @@ def main():
                     if m:
                         targets.add(m.group(1))
             for target in targets:
-                if target.strip() not in stems:
+                if target.strip().lower() not in known:
                     planned[target.strip()].add(str(rel))
 
     for p, sources in sorted(planned.items(), key=lambda kv: (-len(kv[1]), kv[0])):

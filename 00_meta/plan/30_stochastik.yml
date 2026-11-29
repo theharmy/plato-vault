@@ -1,0 +1,63 @@
+strand: stochastik
+label: Stochastik
+tag: math/stochastik
+clusters:
+  - key: wgrund
+    label: Wahrscheinlichkeit
+    source: "WRUMS, Vorlesung"
+    notes:
+      - {title: "Wahrscheinlichkeitsraum", en: probability space, sentence: "Ein Wahrscheinlichkeitsraum ist ein Tripel $(\\Omega, \\mathcal{F}, P)$ aus Ergebnismenge, Ereignisalgebra und Wahrscheinlichkeitsmaß."}
+      - {title: "Ereignis", en: event, sentence: "Ein Ereignis ist eine Teilmenge der Ergebnismenge."}
+      - {title: "Laplace-Experiment", en: Laplace experiment, sentence: "Ein Laplace-Experiment hat endlich viele gleich wahrscheinliche Ergebnisse; dann ist $P(A) = |A|/|\\Omega|$."}
+      - {title: "Kolmogorov-Axiome", en: Kolmogorov axioms, sentence: "Die Kolmogorov-Axiome fordern Nichtnegativität, Normiertheit und Additivität für disjunkte Ereignisse."}
+      - {title: "Gegenereignis", en: complement event, sentence: "Das Gegenereignis $\\bar{A}$ tritt genau dann ein, wenn $A$ nicht eintritt, und es gilt $P(\\bar{A}) = 1 - P(A)$."}
+
+  - key: bedingt
+    label: Bedingte Wahrscheinlichkeit
+    source: "WRUMS, Vorlesung"
+    notes:
+      - {title: "Bedingte Wahrscheinlichkeit", en: conditional probability, sentence: "Die bedingte Wahrscheinlichkeit $P(A \\mid B)$ ist die Wahrscheinlichkeit von $A$ unter der Information, dass $B$ eingetreten ist."}
+      - {title: "Unabhängigkeit", en: independence, sentence: "Zwei Ereignisse sind unabhängig, wenn $P(A \\cap B) = P(A)P(B)$."}
+      - {title: "Satz von Bayes", en: Bayes' theorem, sentence: "Der Satz von Bayes dreht die Bedingung um: $P(A \\mid B) = P(B \\mid A)P(A)/P(B)$."}
+      - {title: "Totale Wahrscheinlichkeit", en: law of total probability, sentence: "Die totale Wahrscheinlichkeit zerlegt $P(B)$ in die Summe über eine vollständige Fallunterscheidung."}
+
+  - key: zufall
+    label: Zufallsvariablen
+    source: "WRUMS, Vorlesung"
+    notes:
+      - {title: "Zufallsvariable", en: random variable, sentence: "Eine Zufallsvariable ordnet jedem Ergebnis eine reelle Zahl zu."}
+      - {title: "Verteilung", en: distribution, sentence: "Die Verteilung einer Zufallsvariable beschreibt, mit welcher Wahrscheinlichkeit sie welche Werte annimmt."}
+      - {title: "Verteilungsfunktion", en: cumulative distribution function, sentence: "Die Verteilungsfunktion $F(x) = P(X \\le x)$ gibt die aufsummierte Wahrscheinlichkeit bis $x$ an."}
+      - {title: "Dichte", en: probability density, sentence: "Eine Dichte $f$ beschreibt eine stetige Verteilung über $P(a \\le X \\le b) = \\int_a^b f(x)\\,dx$."}
+      - {title: "Erwartungswert", en: expected value, sentence: "Der Erwartungswert ist der mit den Wahrscheinlichkeiten gewichtete Mittelwert."}
+      - {title: "Varianz", en: variance, sentence: "Die Varianz ist der Erwartungswert der quadrierten Abweichung vom Erwartungswert."}
+      - {title: "Kovarianz", en: covariance, sentence: "Die Kovarianz misst, ob zwei Zufallsvariablen gemeinsam über oder unter ihrem Erwartungswert liegen."}
+
+  - key: verteilungen
+    label: Verteilungen
+    source: "WRUMS, Vorlesung"
+    notes:
+      - {title: "Bernoulli-Verteilung", en: Bernoulli distribution, sentence: "Die Bernoulli-Verteilung beschreibt einen einzelnen Versuch mit Erfolgswahrscheinlichkeit $p$."}
+      - {title: "Binomialverteilung", en: binomial distribution, sentence: "Die Binomialverteilung zählt Erfolge in $n$ unabhängigen Bernoulli-Versuchen."}
+      - {title: "Geometrische Verteilung", en: geometric distribution, sentence: "Die geometrische Verteilung beschreibt die Wartezeit bis zum ersten Erfolg."}
+      - {title: "Poisson-Verteilung", en: Poisson distribution, sentence: "Die Poisson-Verteilung beschreibt seltene Ereignisse in einem festen Zeit- oder Raumintervall."}
+      - {title: "Gleichverteilung", en: uniform distribution, sentence: "Die Gleichverteilung gibt jedem Wert eines Intervalls dieselbe Dichte."}
+      - {title: "Normalverteilung", en: normal distribution, sentence: "Die Normalverteilung ist die Glockenkurve mit Parametern $\\mu$ und $\\sigma^2$."}
+      - {title: "Exponentialverteilung", en: exponential distribution, sentence: "Die Exponentialverteilung beschreibt Wartezeiten ohne Gedächtnis."}
+
+  - key: grenz
+    label: Grenzwertsätze
+    source: "WRUMS, Vorlesung"
+    notes:
+      - {title: "Gesetz der großen Zahlen", en: law of large numbers, sentence: "Das Gesetz der großen Zahlen besagt, dass der Mittelwert vieler unabhängiger Versuche gegen den Erwartungswert strebt."}
+      - {title: "Zentraler Grenzwertsatz", en: central limit theorem, sentence: "Der zentrale Grenzwertsatz besagt, dass Summen unabhängiger Zufallsvariablen approximativ normalverteilt sind."}
+
+  - key: statistik
+    label: Statistik
+    source: "WRUMS, Vorlesung"
+    notes:
+      - {title: "Deskriptive Statistik", en: descriptive statistics, sentence: "Deskriptive Statistik fasst Daten durch Lage- und Streuungsmaße zusammen."}
+      - {title: "Schätzer", en: estimator, sentence: "Ein Schätzer ist eine Statistik, die einen unbekannten Parameter aus Stichprobendaten schätzt."}
+      - {title: "Konfidenzintervall", en: confidence interval, sentence: "Ein Konfidenzintervall ist ein Bereich, der den wahren Parameter mit vorgegebener Wahrscheinlichkeit überdeckt."}
+      - {title: "Hypothesentest", en: hypothesis test, sentence: "Ein Hypothesentest entscheidet anhand von Stichprobendaten zwischen Null- und Alternativhypothese."}
+      - {title: "p-Wert", en: p-value, sentence: "Der p-Wert ist die Wahrscheinlichkeit, unter der Nullhypothese ein mindestens so extremes Ergebnis zu beobachten."}
