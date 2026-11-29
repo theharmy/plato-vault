@@ -3,16 +3,16 @@ title: span
 aliases: ["Spann", "Spanne", "lineare Hülle", "lineare Huelle", "linear span", "aufspannen", "<S>", "[S]"]
 tags: [math/linalg, notation]
 status: draft
-source: "Bosch, Kap. 2 — in MafI1 noch nicht behandelt (nach VL06)"
-sisyphus: "ws26/MafI1/Vorlesungen/06_Untervektorräume_Platzhalter.md"
+source: "MafI1 WS25/26, 08-lineare-unabhaengigkeit-deck.pdf, Def 3.2"
+sisyphus: ""
 requires: ["[[Spann]]", "[[Linearkombination]]"]
 leads_to: ["[[Erzeugendensystem]]", "[[Basis]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: Bosch, Kap. 2 — in MafI1 noch nicht behandelt (nach VL06)
+> Quelle: MafI1 WS25/26, 08-lineare-unabhaengigkeit-deck.pdf, Def 3.2 (in WS26 noch nicht gehalten)
 
-# $\operatorname{span}(S)$
+# $\operatorname{span}(S)$ · $L(\mathbf{v}_1,\dots,\mathbf{v}_r)$
 
 **In einem Satz.** Der Spann einer Menge $S$ ist die Menge aller endlichen Linearkombinationen von Vektoren aus $S$.
 
@@ -20,14 +20,22 @@ leads_to: ["[[Erzeugendensystem]]", "[[Basis]]"]
 
 - Liest man: „der Spann von $S$“, „die lineare Hülle von $S$“, „der von $S$ aufgespannte Unterraum“
 - Symbole: $\operatorname{span}(S)$ · $\langle S \rangle$ · $\operatorname{lin}(S)$ · $[S]$
+- **MafI1 schreibt:** $L(\mathbf{v}_1,\dots,\mathbf{v}_r)$ für ein $r$-Tupel; „lineare Hülle“ ist dort der Vorlesungsterm. $L(\cdot)$ und $\operatorname{span}(\cdot)$ meinen dasselbe.
+- Konvention: $L() := \{\mathbf{0}\}$.
 - Mehrere Vektoren statt Menge: $\operatorname{span}(\mathbf{v}_1,\dots,\mathbf{v}_k) := \operatorname{span}(\{\mathbf{v}_1,\dots,\mathbf{v}_k\})$
 - Englisch: span, linear span
 - Nicht verwechseln mit: [[Basis]] — der Spann ist die ganze Menge, eine Basis ist ein *minimales* Erzeugendensystem
 
 ## Definition
 
-> [!abstract] Spann
-> Sei $V$ ein $\mathbb{K}$-Vektorraum und $S \subseteq V$. Dann ist
+> [!abstract] Spann — Def 3.2
+> Für ein $r$-Tupel $(\mathbf{v}_1,\dots,\mathbf{v}_r)$ von Vektoren aus $V$ ist
+> $$
+> L(\mathbf{v}_1,\dots,\mathbf{v}_r) := \left\{ \sum_{i=1}^{r} \lambda_i \mathbf{v}_i \;\middle|\; \lambda_1,\dots,\lambda_r \in \mathbb{K} \right\},
+> \qquad L() := \{\mathbf{0}\}.
+> $$
+>
+> Für Mengen $S \subseteq V$:
 > $$
 > \operatorname{span}(S) := \left\{ \sum_{i=1}^{k} \lambda_i \mathbf{s}_i \;\middle|\; k \in \mathbb{N}_0,\ \lambda_i \in \mathbb{K},\ \mathbf{s}_i \in S \right\}.
 > $$

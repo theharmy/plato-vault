@@ -3,14 +3,14 @@ title: Vektor
 aliases: ["vector", "Vektoren", "Spaltenvektor", "Zeilenvektor"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 VL04, Def 2.12 / VL06, Def 2.18"
+source: "MafI1 VL04, Def 2.12"
 sisyphus: "ws26/MafI1/Vorlesungen/04_reelle Vektorräume.md"
 requires: ["[[Körper]]", "[[Tupel]]"]
 leads_to: ["[[Vektorraum]]", "[[Linearkombination]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL04, Def 2.12 · VL06, Def 2.18
+> Quelle: MafI1 VL04, Def 2.12
 
 # Vektor
 

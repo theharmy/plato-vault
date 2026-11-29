@@ -78,4 +78,5 @@ Alles in dieser Vorlesung ist eine Antwort auf dieselbe Frage: **Wie viel Inform
 > [!info] Legende
 > - Notiz verlinkt, aber nicht vorhanden = geplant (Spine-Phase), kein Fehler.
 > - `status: draft` = ungeprüft, Banner oben in der Notiz.
+> - Notizen ab Stufe 2 sind aus den WS25/26-Decks **vorausgearbeitet** und in WS26 noch nicht gehalten.
 > - Diese Karte selbst ist ein Entwurf; die Reihenfolge folgt der Vorlesung, nicht dem Buch.

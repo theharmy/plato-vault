@@ -12,7 +12,7 @@ status: checked
 > Innerhalb eines Clusters wird von oben nach unten geschrieben: jede Notiz darf
 > auf alles darüber verlinken.
 
-**167 Notizen** · 84 mit Body · 83 Stubs · 0 offen
+**167 Notizen** · 126 mit Body · 41 Stubs · 0 offen
 
 | Strang | Cluster | Notizen | Quelle |
 |---|---|---|---|
@@ -29,14 +29,14 @@ status: checked
 | Fundament | Graphen | 7 | RvS / DAP1 |
 | Fundament | Algorithmen-Grundlagen | 4 | DAP1 |
 | Lineare Algebra | Vektorräume | 3 | MafI1 VL04–06 |
-| Lineare Algebra | Erzeugen | 4 | MafI1 VL08 |
-| Lineare Algebra | Basis und Dimension | 5 | MafI1 VL09 |
-| Lineare Algebra | Lineare Gleichungssysteme | 4 | MafI1 VL10 |
-| Lineare Algebra | Matrizen | 5 | MafI1 VL11 |
-| Lineare Algebra | Lineare Abbildungen | 7 | MafI1 VL12–13 |
-| Lineare Algebra | Determinante | 3 | MafI1 VL15 |
-| Lineare Algebra | Eigenwerte | 5 | MafI1 VL17–19 |
-| Lineare Algebra | Skalarprodukt und Geometrie | 7 | MafI1 VL20–22 |
+| Lineare Algebra | Erzeugen | 4 | MafI1 (folgt nach VL07) |
+| Lineare Algebra | Basis und Dimension | 5 | MafI1 (folgt nach VL07) |
+| Lineare Algebra | Lineare Gleichungssysteme | 4 | MafI1 (folgt nach VL07) |
+| Lineare Algebra | Matrizen | 5 | MafI1 (folgt nach VL07) |
+| Lineare Algebra | Lineare Abbildungen | 7 | MafI1 (folgt nach VL07) |
+| Lineare Algebra | Determinante | 3 | MafI1 (folgt) / Standard-LA |
+| Lineare Algebra | Eigenwerte | 5 | MafI1 (folgt) / Standard-LA |
+| Lineare Algebra | Skalarprodukt und Geometrie | 7 | MafI1 (folgt) / Standard-LA |
 | Stochastik | Wahrscheinlichkeit | 5 | WRUMS, Vorlesung |
 | Stochastik | Bedingte Wahrscheinlichkeit | 4 | WRUMS, Vorlesung |
 | Stochastik | Zufallsvariablen | 7 | WRUMS, Vorlesung |
@@ -180,72 +180,72 @@ status: checked
 ### Vektorräume
 
 1. ✓ [[Vektor]]
-2. ◻ [[Vektorraum]]
-3. ◻ [[Untervektorraum]]
+2. ✓ [[Vektorraum]]
+3. ✓ [[Untervektorraum]]
 
 ### Erzeugen
 
-1. ◻ [[Linearkombination]]
-2. ◻ [[Spann]]
-3. ◻ [[Erzeugendensystem]]
-4. ◻ [[Lineare Unabhängigkeit]]
+1. ✓ [[Linearkombination]]
+2. ✓ [[Spann]]
+3. ✓ [[Erzeugendensystem]]
+4. ✓ [[Lineare Unabhängigkeit]]
 
 ### Basis und Dimension
 
-1. ◻ [[Basis]]
-2. ◻ [[Dimension]]
-3. ◻ [[Koordinaten bezüglich einer Basis]]
-4. ◻ [[Basiswechsel]]
-5. ◻ [[Austauschsatz]]
+1. ✓ [[Basis]]
+2. ✓ [[Dimension]]
+3. ✓ [[Koordinaten bezüglich einer Basis]]
+4. ✓ [[Basiswechsel]]
+5. ✓ [[Austauschsatz]]
 
 ### Lineare Gleichungssysteme
 
-1. ◻ [[Lineares Gleichungssystem]]
-2. ◻ [[Gauß-Verfahren]]
-3. ◻ [[Lösungsmenge]]
-4. ◻ [[Homogenes System]]
+1. ✓ [[Lineares Gleichungssystem]]
+2. ✓ [[Gauß-Verfahren]]
+3. ✓ [[Lösungsmenge]]
+4. ✓ [[Homogenes System]]
 
 ### Matrizen
 
-1. ◻ [[Matrix]]
-2. ◻ [[Matrizenmultiplikation]]
-3. ◻ [[Inverse Matrix]]
-4. ◻ [[Transponierte]]
-5. ◻ [[Elementarmatrix]]
+1. ✓ [[Matrix]]
+2. ✓ [[Matrizenmultiplikation]]
+3. ✓ [[Inverse Matrix]]
+4. ✓ [[Transponierte]]
+5. ✓ [[Elementarmatrix]]
 
 ### Lineare Abbildungen
 
-1. ◻ [[Lineare Abbildung]]
-2. ◻ [[Darstellungsmatrix]]
-3. ◻ [[Kern]]
-4. ◻ [[Bild]]
-5. ◻ [[Rang]]
-6. ◻ [[Rangsatz]]
-7. ◻ [[Isomorphismus]]
+1. ✓ [[Lineare Abbildung]]
+2. ✓ [[Darstellungsmatrix]]
+3. ✓ [[Kern]]
+4. ✓ [[Bild]]
+5. ✓ [[Rang]]
+6. ✓ [[Rangsatz]]
+7. ✓ [[Isomorphismus]]
 
 ### Determinante
 
-1. ◻ [[Determinante]]
-2. ◻ [[Entwicklungssatz]]
-3. ◻ [[Determinantenregeln]]
+1. ✓ [[Determinante]]
+2. ✓ [[Entwicklungssatz]]
+3. ✓ [[Determinantenregeln]]
 
 ### Eigenwerte
 
-1. ◻ [[Eigenwert]]
-2. ◻ [[Eigenvektor]]
-3. ◻ [[Charakteristisches Polynom]]
-4. ◻ [[Diagonalisierbarkeit]]
-5. ◻ [[Vielfachheiten]]
+1. ✓ [[Eigenwert]]
+2. ✓ [[Eigenvektor]]
+3. ✓ [[Charakteristisches Polynom]]
+4. ✓ [[Diagonalisierbarkeit]]
+5. ✓ [[Vielfachheiten]]
 
 ### Skalarprodukt und Geometrie
 
-1. ◻ [[Skalarprodukt]]
-2. ◻ [[Norm]]
-3. ◻ [[Orthogonalität]]
-4. ◻ [[Orthonormalbasis]]
-5. ◻ [[Gram-Schmidt]]
-6. ◻ [[Projektion]]
-7. ◻ [[Orthogonale Matrix]]
+1. ✓ [[Skalarprodukt]]
+2. ✓ [[Norm]]
+3. ✓ [[Orthogonalität]]
+4. ✓ [[Orthonormalbasis]]
+5. ✓ [[Gram-Schmidt]]
+6. ✓ [[Projektion]]
+7. ✓ [[Orthogonale Matrix]]
 
 ## Stochastik
 
