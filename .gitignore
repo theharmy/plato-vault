@@ -1,0 +1,11 @@
+# Obsidian workspace state — changes constantly, never worth committing
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian caches / trash
+.obsidian/cache
+.trash/
+
+# OS noise
+.DS_Store
+Thumbs.db
