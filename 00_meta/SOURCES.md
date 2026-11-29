@@ -29,6 +29,22 @@ status: draft
 | RvS | Kurose/Ross, *Computer Networking* | Moodle-Literaturliste |
 | WRUMS | Vorlesung + Übungsblätter | Moodle |
 
+## Vorlesungsdecks (lokal, WS25/26)
+
+Die Folien der LA-Vorlesung liegen als PDF in GodTierUniWork. Sie sind dieselbe Deck-Serie wie im aktuellen Semester (gleiche Seitenzahl, gleicher Aufbau), nur der Semester-Footer unterscheidet sich.
+
+| Thema | Datei |
+|---|---|
+| UVR, lin. Unabhängigkeit, Dimension | `GodTierUniWork/50_files/06-…`, `08-…`, `09-…-deck.pdf` |
+| Lin. Abbildungen, Matrizen | `50_files/10-lineare-abbildungen-deck.pdf`, `12-matrizen-deck.pdf`, `13-matrizenmultiplikation-deck.pdf` |
+| LGS, Cramersche Regel, Gauß | `20_Projects/WS25_MaFI1/Files/MAFI_VL19.pdf`, `VL20`, `VL21`, `VL22` |
+| Skalarprodukt, Orthogonalität | `…/MAFI_VL23_skalarprodukte.pdf`, `VL24`, `VL25` |
+| Eigenwerte, char. Polynom | `…/MAFI_VL26-eigenwerte-vektoren.pdf`, `VL27` |
+| Hauptachsen, R² | `…/MAFI_VL28`–`VL31`, `VL32_Zusammenfassung.pdf` |
+
+> [!info] Regel für vorausgearbeitete Notizen
+> `source: "MafI1 WS25/26, <Dateiname>"` und im Banner der Zusatz **„in WS26 noch nicht gehalten“**. Def- und Satznummern nur übernehmen, wenn sie auf der Folie stehen. Die aktuellen WS26-Folien sind nur im TU-Netz erreichbar; lokal gilt der WS25-Stand.
+
 ## Bücher
 
 | Gebiet | Buch |
