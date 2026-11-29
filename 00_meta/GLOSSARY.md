@@ -15,7 +15,7 @@ status: draft
 > *In einem Satz* ist dieser Satz, wörtlich. Weicht eine Notiz ab, ist die Notiz
 > falsch — nicht das Glossar.
 >
-> 152 Einträge. Quelle: `00_meta/plan/`.
+> 154 Einträge. Quelle: `00_meta/plan/`.
 
 ## Fundament
 
@@ -33,7 +33,9 @@ status: draft
 | [[Resolution]] | Resolution ist ein Beweisverfahren, das aus zwei Klauseln eine Resolvente bildet, bis die leere Klausel entsteht. |
 | [[Beweis]] | Ein Beweis ist eine lückenlose Kette von Schlüssen von den Voraussetzungen zur Behauptung. |
 | [[Direkter Beweis]] | Ein direkter Beweis leitet die Behauptung Schritt für Schritt aus den Voraussetzungen ab. |
+| [[Fallunterscheidung]] | Eine Fallunterscheidung beweist eine Aussage, indem sie alle möglichen Fälle abdeckt und jeden einzeln beweist. |
 | [[Widerspruchsbeweis]] | Ein Widerspruchsbeweis zeigt, dass die Negation der Behauptung zu einem Widerspruch führt. |
+| [[Ringschluss]] | Ein Ringschluss beweist mehrere äquivalente Aussagen, indem er die Implikationen einmal im Kreis zeigt. |
 | [[Vollständige Induktion]] | Vollständige Induktion beweist eine Aussage für alle natürlichen Zahlen durch Induktionsanfang und Induktionsschritt. |
 | [[Starke Induktion]] | Starke Induktion darf im Induktionsschritt alle kleineren Fälle verwenden, nicht nur den unmittelbaren Vorgänger. |
 | [[Strukturelle Induktion]] | Strukturelle Induktion beweist Aussagen über rekursiv aufgebaute Objekte entlang ihres Aufbaus. |

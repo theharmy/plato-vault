@@ -23,7 +23,9 @@ clusters:
     notes:
       - {title: "Beweis", en: proof, sentence: "Ein Beweis ist eine lückenlose Kette von Schlüssen von den Voraussetzungen zur Behauptung."}
       - {title: "Direkter Beweis", en: direct proof, sentence: "Ein direkter Beweis leitet die Behauptung Schritt für Schritt aus den Voraussetzungen ab."}
+      - {title: "Fallunterscheidung", en: proof by cases, sentence: "Eine Fallunterscheidung beweist eine Aussage, indem sie alle möglichen Fälle abdeckt und jeden einzeln beweist."}
       - {title: "Widerspruchsbeweis", en: proof by contradiction, sentence: "Ein Widerspruchsbeweis zeigt, dass die Negation der Behauptung zu einem Widerspruch führt."}
+      - {title: "Ringschluss", en: cyclic proof of equivalence, sentence: "Ein Ringschluss beweist mehrere äquivalente Aussagen, indem er die Implikationen einmal im Kreis zeigt."}
       - {title: "Vollständige Induktion", en: induction, sentence: "Vollständige Induktion beweist eine Aussage für alle natürlichen Zahlen durch Induktionsanfang und Induktionsschritt."}
       - {title: "Starke Induktion", en: strong induction, sentence: "Starke Induktion darf im Induktionsschritt alle kleineren Fälle verwenden, nicht nur den unmittelbaren Vorgänger."}
       - {title: "Strukturelle Induktion", en: structural induction, sentence: "Strukturelle Induktion beweist Aussagen über rekursiv aufgebaute Objekte entlang ihres Aufbaus."}

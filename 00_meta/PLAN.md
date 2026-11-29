@@ -12,12 +12,12 @@ status: checked
 > Innerhalb eines Clusters wird von oben nach unten geschrieben: jede Notiz darf
 > auf alles darüber verlinken.
 
-**165 Notizen** · 13 mit Body · 152 Stubs · 0 offen
+**167 Notizen** · 24 mit Body · 143 Stubs · 0 offen
 
 | Strang | Cluster | Notizen | Quelle |
 |---|---|---|---|
 | Fundament | Aussagenlogik | 10 | Logik, Kap. A.1–A.2 |
-| Fundament | Beweistechniken | 9 | MafI1 VL03b / Logik, Kap. A.3 |
+| Fundament | Beweistechniken | 11 | MafI1 VL03b / Logik, Kap. A.3 |
 | Fundament | Mengen | 7 | MafI1 VL01 |
 | Fundament | Relationen | 5 | MafI1 VL03a |
 | Fundament | Abbildungen | 7 | MafI1 VL02 |
@@ -73,15 +73,17 @@ status: checked
 
 ### Beweistechniken
 
-1. ◻ [[Beweis]]
-2. ◻ [[Direkter Beweis]]
-3. ◻ [[Widerspruchsbeweis]]
-4. ◻ [[Vollständige Induktion]]
-5. ◻ [[Starke Induktion]]
-6. ◻ [[Strukturelle Induktion]]
-7. ◻ [[Wohlordnung]]
-8. ◻ [[Schubfachprinzip]]
-9. ◻ [[Diagonalisierung]]
+1. ✓ [[Beweis]]
+2. ✓ [[Direkter Beweis]]
+3. ✓ [[Fallunterscheidung]]
+4. ✓ [[Widerspruchsbeweis]]
+5. ✓ [[Ringschluss]]
+6. ✓ [[Vollständige Induktion]]
+7. ✓ [[Starke Induktion]]
+8. ✓ [[Strukturelle Induktion]]
+9. ✓ [[Wohlordnung]]
+10. ✓ [[Schubfachprinzip]]
+11. ✓ [[Diagonalisierung]]
 
 ### Mengen
 

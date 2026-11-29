@@ -30,8 +30,8 @@ source: "MafI1 VL01–07 / Logik-Skript / WRUMS / DAP1"
 |---|---|---|---|
 | $:=$ | „ist definiert als“ | Festlegung, keine Behauptung | Nicht mit $=$ in Beweisen verwechseln |
 | $\equiv$ | „kongruent modulo“ / „äquivalent“ | zwei Bedeutungen je nach Kontext | Bei Zahlen: Rest; bei Formeln: gleichwertig |
-| $\Rightarrow$ | „daraus folgt“, „wenn … dann“ | Implikation | ⚠ keine Umkehrbarkeit |
-| $\Leftrightarrow$ | „genau dann, wenn“ | Äquivalenz | ⚠ beide Richtungen nötig |
+| $\Rightarrow$ | „daraus folgt“, „wenn … dann“ | Implikation | ⚠ keine Umkehrbarkeit; MafI1 schreibt $\Rightarrow$, Logik $\to$ |
+| $\Leftrightarrow$ | „genau dann, wenn“ | Äquivalenz | ⚠ beide Richtungen nötig; Logik schreibt $\leftrightarrow$ |
 | $\neg$ | „nicht“ | Negation | $\neg(A \land B) \equiv \neg A \lor \neg B$ |
 | $\land$ | „und“ | Konjunktion | |
 | $\lor$ | „oder“ | Disjunktion, **inklusiv** | ⚠ nicht „entweder oder“ |
