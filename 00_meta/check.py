@@ -13,6 +13,7 @@ from collections import defaultdict
 import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+SISYPHUS = pathlib.Path("/home/harmy/Uni/sisyphus")
 META = {"CONVENTIONS.md", "GLOSSARY.md", "Note-Skelett.md", "SOURCES.md", "PLAN.md"}
 CAPS = {"10_concepts": (450, 900), "20_notation": (200, 500),
         "15_bridges": (300, 650), "30_examples": (350, 700)}
@@ -79,6 +80,9 @@ def main():
                 errors.append(f"{rel}: status={fm.get('status')!r}")
             if fm.get("status") == "draft" and "Ungeprüft" not in text:
                 errors.append(f"{rel}: draft ohne Banner")
+            sis = str(fm.get("sisyphus") or "").strip()
+            if sis and not (SISYPHUS / sis).exists():
+                warnings.append(f"{rel}: sisyphus-Pfad existiert nicht: {sis}")
 
         cap = CAPS.get(rel.parts[0])
         index = path.name in {"NOTATION.md", "PLAN.md"}

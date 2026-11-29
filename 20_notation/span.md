@@ -4,7 +4,7 @@ aliases: ["Spann", "Spanne", "lineare Hülle", "lineare Huelle", "linear span", 
 tags: [math/linalg, notation]
 status: draft
 source: "Bosch, Kap. 2 — in MafI1 noch nicht behandelt (nach VL06)"
-sisyphus: "ws26/MafI1/Vorlesungen/06_Untervektorraeume.md"
+sisyphus: "ws26/MafI1/Vorlesungen/06_Untervektorräume_Platzhalter.md"
 requires: ["[[Spann]]", "[[Linearkombination]]"]
 leads_to: ["[[Erzeugendensystem]]", "[[Basis]]"]
 ---
@@ -71,4 +71,4 @@ leads_to: ["[[Erzeugendensystem]]", "[[Basis]]"]
 
 - Braucht: [[Spann]], [[Linearkombination]]
 - Führt zu: [[Erzeugendensystem]], [[Basis]], [[Lineare Unabhängigkeit]]
-- In Sisyphus: `ws26/MafI1/Vorlesungen/06_Untervektorraeume.md`
+- In Sisyphus: `ws26/MafI1/Vorlesungen/06_Untervektorräume_Platzhalter.md`

@@ -4,7 +4,7 @@ aliases: ["field to vector space", "Warum braucht ein Vektorraum einen Körper"]
 tags: [math/linalg, fundament]
 status: draft
 source: "MafI1 VL07, Def 2.23 / VL04, Def 2.12"
-sisyphus: "ws26/MafI1/Vorlesungen/07_Körper.pdf"
+sisyphus: "ws26/MafI1/Vorlesungen/07_koerper.pdf"
 requires: ["[[Körper]]", "[[Gruppe]]"]
 leads_to: ["[[Vektorraum]]", "[[Lineare Unabhängigkeit]]", "[[Dimension]]"]
 ---
@@ -78,4 +78,4 @@ Dasselbe Argument zeigt, warum der Körper die [[Dimension]] mitbestimmt: $\{1, 
 
 - Braucht: [[Körper]], [[Gruppe]]
 - Führt zu: [[Vektorraum]], [[Lineare Unabhängigkeit]], [[Dimension]]
-- In Sisyphus: `ws26/MafI1/Vorlesungen/07_Körper.pdf`
+- In Sisyphus: `ws26/MafI1/Vorlesungen/07_koerper.pdf`
