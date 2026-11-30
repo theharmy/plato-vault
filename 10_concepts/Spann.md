@@ -1,6 +1,6 @@
 ---
 title: Spann
-aliases: ["span", "lineare Hülle", "Aufspann", "linear span"]
+aliases: ["Spann", "lineare Hülle", "Aufspann", "linear span"]
 tags: [math/linalg]
 status: draft
 source: "MafI1 WS25/26, 08-lineare-unabhaengigkeit-deck.pdf"

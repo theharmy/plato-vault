@@ -1,6 +1,6 @@
 ---
 title: span
-aliases: ["Spann", "Spanne", "lineare Hülle", "lineare Huelle", "linear span", "aufspannen", "<S>", "[S]"]
+aliases: ["span", "lineare Hülle", "lineare Huelle", "linear span", "aufspannen", "L()", "<S>", "[S]"]
 tags: [math/linalg, notation]
 status: draft
 source: "MafI1 WS25/26, 08-lineare-unabhaengigkeit-deck.pdf, Def 3.2"
