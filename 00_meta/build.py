@@ -124,7 +124,7 @@ def write_glossary(glossary):
     out = [
         "---",
         "title: Glossar",
-        "aliases: [Glossary, Definitionen]",
+        "aliases: [Glossary, Definitionen, Glossar]",
         "tags: [meta]",
         "status: draft",
         "---",

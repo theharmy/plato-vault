@@ -3,6 +3,7 @@ title: Plato
 aliases: [Start, Home]
 tags: [meta]
 status: draft
+source: "eigene Startseite"
 ---
 
 > [!warning]- Ungeprüft · draft
