@@ -12,7 +12,7 @@ clusters:
 
   - key: erzeugen
     label: Erzeugen
-    source: "MafI1 VL08"
+    source: "MafI1 (folgt nach VL07)"
     notes:
       - {title: "Linearkombination", en: linear combination, sentence: "Eine Linearkombination von $\\mathbf{v}_1,\\dots,\\mathbf{v}_k$ ist $\\lambda_1\\mathbf{v}_1 + \\dots + \\lambda_k\\mathbf{v}_k$ mit Skalaren $\\lambda_i$."}
       - {title: "Spann", en: span, sentence: "Der Spann einer Menge $S$ ist die Menge aller endlichen Linearkombinationen von Vektoren aus $S$."}
@@ -21,7 +21,7 @@ clusters:
 
   - key: basis
     label: Basis und Dimension
-    source: "MafI1 VL09"
+    source: "MafI1 (folgt nach VL07)"
     notes:
       - {title: "Basis", en: basis, sentence: "Eine Basis ist ein linear unabhängiges Erzeugendensystem."}
       - {title: "Dimension", en: dimension, sentence: "Die Dimension ist die Anzahl der Vektoren in einer Basis."}
@@ -31,7 +31,7 @@ clusters:
 
   - key: lgs
     label: Lineare Gleichungssysteme
-    source: "MafI1 VL10"
+    source: "MafI1 (folgt nach VL07)"
     notes:
       - {title: "Lineares Gleichungssystem", en: system of linear equations, sentence: "Ein lineares Gleichungssystem ist eine Menge linearer Gleichungen in denselben Unbekannten."}
       - {title: "Gauß-Verfahren", en: Gaussian elimination, sentence: "Das Gauß-Verfahren formt ein Gleichungssystem durch elementare Zeilenumformungen in Stufenform um, ohne die Lösungsmenge zu ändern."}
@@ -40,7 +40,7 @@ clusters:
 
   - key: matrix
     label: Matrizen
-    source: "MafI1 VL11"
+    source: "MafI1 (folgt nach VL07)"
     notes:
       - {title: "Matrix", en: matrix, sentence: "Eine Matrix ist ein rechteckiges Schema von Skalaren, das eine lineare Abbildung beschreibt."}
       - {title: "Matrizenmultiplikation", en: matrix multiplication, sentence: "Die Matrizenmultiplikation verknüpft Abbildungen: $(AB)\\mathbf{v} = A(B\\mathbf{v})$."}
@@ -50,7 +50,7 @@ clusters:
 
   - key: abbildung
     label: Lineare Abbildungen
-    source: "MafI1 VL12–13"
+    source: "MafI1 (folgt nach VL07)"
     notes:
       - {title: "Lineare Abbildung", en: linear map, sentence: "Eine lineare Abbildung ist eine Abbildung zwischen Vektorräumen, die Addition und Skalarmultiplikation erhält."}
       - {title: "Darstellungsmatrix", en: representation matrix, sentence: "Die Darstellungsmatrix einer linearen Abbildung enthält die Bilder der Basisvektoren als Spalten."}
@@ -62,7 +62,7 @@ clusters:
 
   - key: determinante
     label: Determinante
-    source: "MafI1 VL15"
+    source: "MafI1 (folgt) / Standard-LA"
     notes:
       - {title: "Determinante", en: determinant, sentence: "Die Determinante ist diejenige Zahl, die angibt, ob eine quadratische Matrix invertierbar ist und wie sie das Volumen skaliert."}
       - {title: "Entwicklungssatz", en: cofactor expansion, sentence: "Der Entwicklungssatz berechnet die Determinante durch Entwicklung nach einer Zeile oder Spalte."}
@@ -70,7 +70,7 @@ clusters:
 
   - key: eigen
     label: Eigenwerte
-    source: "MafI1 VL17–19"
+    source: "MafI1 (folgt) / Standard-LA"
     notes:
       - {title: "Eigenwert", en: eigenvalue, sentence: "Ein Eigenwert von $A$ ist ein $\\lambda$, für das $A\\mathbf{v} = \\lambda\\mathbf{v}$ mit $\\mathbf{v} \\neq \\mathbf{0}$ gilt."}
       - {title: "Eigenvektor", en: eigenvector, sentence: "Ein Eigenvektor zu $\\lambda$ ist ein Vektor $\\mathbf{v} \\neq \\mathbf{0}$ mit $A\\mathbf{v} = \\lambda\\mathbf{v}$."}
@@ -80,7 +80,7 @@ clusters:
 
   - key: skalarprodukt
     label: Skalarprodukt und Geometrie
-    source: "MafI1 VL20–22"
+    source: "MafI1 (folgt) / Standard-LA"
     notes:
       - {title: "Skalarprodukt", en: dot product, sentence: "Das Skalarprodukt ordnet zwei Vektoren einen Skalar zu, der Längen und Winkel kodiert."}
       - {title: "Norm", en: norm, sentence: "Die Norm eines Vektors ist seine Länge."}

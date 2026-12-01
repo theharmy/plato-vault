@@ -12,7 +12,7 @@ status: checked
 > Innerhalb eines Clusters wird von oben nach unten geschrieben: jede Notiz darf
 > auf alles darüber verlinken.
 
-**201 Notizen** · 175 mit Body · 26 Stubs · 0 offen
+**201 Notizen** · 176 mit Body · 25 Stubs · 0 offen
 
 | Strang | Cluster | Notizen | Quelle |
 |---|---|---|---|
@@ -380,7 +380,7 @@ status: checked
 
 1. ✓ [[Fundament]]
 2. ✓ [[Lineare Algebra]]
-3. ◻ [[Stochastik]]
+3. ✓ [[Stochastik]]
 
 ## Legende
 
