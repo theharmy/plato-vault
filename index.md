@@ -36,7 +36,7 @@ Jede Notiz trägt einen Status:
 | `checked` | gegen Vorlesung oder Buch gelesen |
 | `verified` | selbst nachgerechnet oder in einer Übung benutzt |
 
-Der Banner oben in jeder Notiz sagt, woher der Inhalt kommt. Wenn etwas falsch aussieht: korrigieren ist erwünscht — das ist der Sinn der Seite.
+Der Banner oben in jeder Notiz sagt, woher der Inhalt kommt. Wie geprüft wird, steht im [[Review-Leitfaden]]; die aktuelle Queue in [[OFFEN]]. Wenn etwas falsch aussieht: korrigieren ist erwünscht — das ist der Sinn der Seite.
 
 ## Warum „Plato“
 

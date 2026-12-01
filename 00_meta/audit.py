@@ -176,7 +176,7 @@ def main():
     lines = [
         "---",
         "title: Vollständigkeitsbericht",
-        "aliases: [Report, Audit]",
+        "aliases: [Report, Audit, Vollständigkeitsbericht]",
         "status: checked",
         'source: "00_meta/audit.py"',
         "---",
