@@ -1,6 +1,6 @@
 ---
 title: Review-Leitfaden
-aliases: [Review, Prüfleitfaden, T1]
+aliases: [Review, Prüfleitfaden, T1, Review-Leitfaden]
 tags: [meta]
 status: checked
 source: "eigene Arbeitsanleitung"
