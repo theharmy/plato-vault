@@ -56,8 +56,10 @@ leads_to: []
 
 - [[UE01]] — Mengen, Potenzmenge, Mächtigkeit
 - [[UE02]] — Abbildungen, Injektivität, Wahrheitstafeln
-- UE03 — Relationen, Induktion, Beweistechniken *(folgt)*
-- UE04–UE07 — Lineare Algebra *(folgen)*
+- [[UE03]] — Relationen, Induktion, Beweistechniken
+- [[UE04]] — Vektorräume, Untervektorräume, Produkträume
+- UE05 — Scan einer bearbeiteten Abgabe (keine Aufgaben extrahierbar)
+- UE06–UE07 — Lineare Algebra *(folgen)*
 
 ## Verknüpfungen
 
