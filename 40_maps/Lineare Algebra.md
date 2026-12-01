@@ -33,6 +33,8 @@ source: "MafI1 Themenplan / Vorlesungs-PDFs VL01–07"
 | „Determinante — wozu überhaupt?“ | [[Determinante]] |
 | „Eigenwerte fühlen sich wie Zauberei an“ | [[Eigenwert]] |
 
+**Übungen:** [[Übungsmatrix MafI1]] — welches Blatt welches Konzept braucht.
+
 ## Die Stufen
 
 **Stufe 0 — Zahlen und Geometrie.** Womit gerechnet wird, bevor das Wort „Vektorraum“ fällt.

@@ -50,6 +50,7 @@ status: checked
 | `30_examples/` | wiederverwendete Beispiele | Beispiel |
 | `35_traps/` | Verwechslungen, die eine eigene Notiz verdienen | Falle |
 | `40_maps/` | Einstiegskarten pro Strang | Karte |
+| `50_exercises/` | Übungsblätter: Aufgaben, gefaltete Lösungen, Matrix | Übung |
 | `90_inbox/` | Rohentwürfe, unverlinkt | — |
 
 ## 5. Frontmatter
