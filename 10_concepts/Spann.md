@@ -3,14 +3,14 @@ title: Spann
 aliases: ["Spann", "lineare Hülle", "Aufspann", "linear span"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, 08-lineare-unabhaengigkeit-deck.pdf"
-sisyphus: ""
+source: "MafI1 VL08 (WS26/27)"
+sisyphus: "ws26/MafI1/Vorlesungen/VL08_lineare-unabhaengigkeit.pdf"
 requires: ["[[Linearkombination]]", "[[Untervektorraum]]"]
 leads_to: ["[[Erzeugendensystem]]", "[[Basis]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, 08-lineare-unabhaengigkeit-deck.pdf (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL08 (WS26/27) (in WS26 noch nicht gehalten)
 
 # Spann
 
@@ -88,4 +88,4 @@ Der Spann ist die kleinste Bühne, auf der eine Menge spielen kann: Man gibt Vek
 - Braucht: [[Linearkombination]], [[Untervektorraum]]
 - Führt zu: [[Erzeugendensystem]], [[Basis]], [[Lineare Unabhängigkeit]]
 - Notation: [[span]]
-- In Sisyphus: — (VL08 im WS25/26, Deck `08-lineare-unabhaengigkeit-deck.pdf`)
+- In Sisyphus: — (VL08 im WS25/26, Deck `VL08 (WS26/27)`)

@@ -3,14 +3,14 @@ title: "Projektion"
 aliases: ["projection", "orthogonale Projektion", "Orthogonalprojektion", "Projektion auf einen Unterraum"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, MAFI_VL24_Orthogonale_Vektoren.pdf"
-sisyphus: ""
+source: "MafI1 VL24 (WS25)"
+sisyphus: "ws26/MafI1/Vorlesungen/WS25/VL24_Orthogonale-Vektoren.pdf"
 requires: ["[[Skalarprodukt]]", "[[Orthonormalbasis]]", "[[Untervektorraum]]"]
 leads_to: ["[[Gram-Schmidt]]", "[[Orthogonale Matrix]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, MAFI_VL24_Orthogonale_Vektoren.pdf (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL24 (WS25) (in WS26 noch nicht gehalten)
 
 # Projektion
 

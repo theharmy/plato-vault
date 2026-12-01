@@ -3,14 +3,14 @@ title: "Matrizenmultiplikation"
 aliases: ["matrix multiplication", "Matrixprodukt", "Matrizenprodukt"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, 13-matrizenmultiplikation-deck.pdf"
-sisyphus: ""
+source: "MafI1 VL12 (WS26/27)"
+sisyphus: "ws26/MafI1/Vorlesungen/VL12_matrizenmultiplikation.pdf"
 requires: ["[[Matrix]]", "[[Komposition]]"]
 leads_to: ["[[Inverse Matrix]]", "[[Darstellungsmatrix]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, 13-matrizenmultiplikation-deck.pdf (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL12 (WS26/27) (in WS26 noch nicht gehalten)
 
 # Matrizenmultiplikation
 

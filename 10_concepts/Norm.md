@@ -3,14 +3,14 @@ title: "Norm"
 aliases: ["norm", "euklidische Norm", "Länge eines Vektors", "Euclidean norm"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, MAFI_VL23_skalarprodukte.pdf"
-sisyphus: ""
+source: "MafI1 VL23 (WS25)"
+sisyphus: "ws26/MafI1/Vorlesungen/WS25/VL23_Skalarprodukte.pdf"
 requires: ["[[Skalarprodukt]]", "[[Betrag]]"]
 leads_to: ["[[Orthogonalität]]", "[[Orthonormalbasis]]", "[[Projektion]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, MAFI_VL23_skalarprodukte.pdf (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL23 (WS25) (in WS26 noch nicht gehalten)
 
 # Norm
 

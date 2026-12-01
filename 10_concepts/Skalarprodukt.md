@@ -3,14 +3,14 @@ title: "Skalarprodukt"
 aliases: ["dot product", "inner product", "inneres Produkt", "Standardskalarprodukt"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, MAFI_VL23_skalarprodukte.pdf"
-sisyphus: ""
+source: "MafI1 VL23 (WS25)"
+sisyphus: "ws26/MafI1/Vorlesungen/WS25/VL23_Skalarprodukte.pdf"
 requires: ["[[Vektor]]", "[[Transponierte]]", "[[Summenzeichen]]"]
 leads_to: ["[[Norm]]", "[[Orthogonalität]]", "[[Projektion]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, MAFI_VL23_skalarprodukte.pdf (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL23 (WS25) (in WS26 noch nicht gehalten)
 
 # Skalarprodukt
 

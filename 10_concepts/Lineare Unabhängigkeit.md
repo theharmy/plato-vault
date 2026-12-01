@@ -3,14 +3,14 @@ title: Lineare Unabhängigkeit
 aliases: ["linear independence", "linear unabhängig", "lineare Abhängigkeit", "linear dependent"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, 08-lineare-unabhaengigkeit-deck.pdf"
-sisyphus: ""
+source: "MafI1 VL08 (WS26/27)"
+sisyphus: "ws26/MafI1/Vorlesungen/VL08_lineare-unabhaengigkeit.pdf"
 requires: ["[[Linearkombination]]", "[[Vektorraum]]"]
 leads_to: ["[[Basis]]", "[[Dimension]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, 08-lineare-unabhaengigkeit-deck.pdf (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL08 (WS26/27) (in WS26 noch nicht gehalten)
 
 # Lineare Unabhängigkeit
 
@@ -82,4 +82,4 @@ Unabhängigkeit ist die Frage, ob eine Familie Informationen doppelt enthält. J
 
 - Braucht: [[Linearkombination]], [[Vektorraum]]
 - Führt zu: [[Basis]], [[Dimension]], [[Austauschsatz]]
-- In Sisyphus: — (VL08 im WS25/26, Deck `08-lineare-unabhaengigkeit-deck.pdf`)
+- In Sisyphus: — (VL08 im WS25/26, Deck `VL08 (WS26/27)`)

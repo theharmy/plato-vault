@@ -3,14 +3,14 @@ title: "Dimension"
 aliases: ["dimension", "dim", "Dimension eines Vektorraums"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, 09-der-dimensionsbegriff-deck.pdf"
-sisyphus: ""
+source: "MafI1 VL09 (WS26/27)"
+sisyphus: "ws26/MafI1/Vorlesungen/VL09_der-dimensionsbegriff.pdf"
 requires: ["[[Basis]]", "[[Vektorraum]]"]
 leads_to: ["[[Rang]]", "[[Rangsatz]]", "[[Koordinaten bezüglich einer Basis]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, 09-der-dimensionsbegriff-deck.pdf (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL09 (WS26/27) (in WS26 noch nicht gehalten)
 
 # Dimension
 

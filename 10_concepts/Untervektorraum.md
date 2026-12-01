@@ -3,14 +3,14 @@ title: Untervektorraum
 aliases: ["subspace", "Unterraum", "UVR", "linearer Teilraum", "linear subspace"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, 06-untervektorraeume-deck.pdf"
-sisyphus: ""
+source: "MafI1 VL06 (WS26/27)"
+sisyphus: "ws26/MafI1/Vorlesungen/VL06_untervektorraeume.pdf"
 requires: ["[[Vektorraum]]", "[[Menge]]"]
 leads_to: ["[[Spann]]", "[[Linearkombination]]", "[[Homogenes System]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, 06-untervektorraeume-deck.pdf (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL06 (WS26/27) (in WS26 noch nicht gehalten)
 
 # Untervektorraum
 
@@ -84,4 +84,4 @@ Ein Unterraum ist ein Vektorraum, der in einem größeren liegt und dessen Verkn
 
 - Braucht: [[Vektorraum]], [[Menge]]
 - Führt zu: [[Spann]], [[Linearkombination]], [[Homogenes System]], [[Kern]]
-- In Sisyphus: — (VL06 im WS25/26, Deck `06-untervektorraeume-deck.pdf`)
+- In Sisyphus: — (VL06 im WS25/26, Deck `VL06 (WS26/27)`)

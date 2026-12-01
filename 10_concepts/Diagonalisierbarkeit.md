@@ -3,14 +3,14 @@ title: Diagonalisierbarkeit
 aliases: ["diagonalizability", "diagonalisierbar", "Diagonalisierung einer Matrix"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, VL26-eigenwerte-vektoren"
-sisyphus: ""
+source: "MafI1 VL26 (WS25)"
+sisyphus: "ws26/MafI1/Vorlesungen/WS25/VL26_Eigenwerte-und-Eigenvektoren.pdf"
 requires: ["[[Eigenvektor]]", "[[Vielfachheiten]]", "[[Basis]]"]
 leads_to: ["[[Darstellungsmatrix]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, VL26-eigenwerte-vektoren (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL26 (WS25) (in WS26 noch nicht gehalten)
 
 # Diagonalisierbarkeit
 
@@ -82,4 +82,4 @@ Eine Basis ist eine Wahl von Koordinatenachsen. Ist jede dieser Achsen eine Eige
 - Braucht: [[Eigenvektor]], [[Vielfachheiten]], [[Basis]]
 - Führt zu: [[Darstellungsmatrix]]
 - In Sisyphus: —
-- Vorlesung: `20_Projects/WS25_MaFI1/Files/MAFI_VL26-eigenwerte-vektoren.pdf`
+- Vorlesung: `20_Projects/WS25_MaFI1/Files/MAFI_VL26 (WS25).pdf`

@@ -3,14 +3,14 @@ title: Erzeugendensystem
 aliases: ["generating set", "Erzeugendensysteme", "Erzeuger", "aufspannende Menge"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, 08-lineare-unabhaengigkeit-deck.pdf"
-sisyphus: ""
+source: "MafI1 VL08 (WS26/27)"
+sisyphus: "ws26/MafI1/Vorlesungen/VL08_lineare-unabhaengigkeit.pdf"
 requires: ["[[Spann]]", "[[Vektorraum]]"]
 leads_to: ["[[Basis]]", "[[Lineare Unabhängigkeit]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, 08-lineare-unabhaengigkeit-deck.pdf (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL08 (WS26/27) (in WS26 noch nicht gehalten)
 
 # Erzeugendensystem
 
@@ -82,4 +82,4 @@ Ein Erzeugendensystem ist ein Baukasten, aus dem sich jeder Vektor des Raums zus
 
 - Braucht: [[Spann]], [[Vektorraum]]
 - Führt zu: [[Basis]], [[Lineare Unabhängigkeit]], [[Dimension]]
-- In Sisyphus: — (VL08 im WS25/26, Deck `08-lineare-unabhaengigkeit-deck.pdf`)
+- In Sisyphus: — (VL08 im WS25/26, Deck `VL08 (WS26/27)`)

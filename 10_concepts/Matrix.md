@@ -3,14 +3,14 @@ title: "Matrix"
 aliases: ["matrix", "Matrizen", "Koeffizientenmatrix"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, 12-matrizen-deck.pdf"
-sisyphus: ""
+source: "MafI1 VL11a (WS26/27)"
+sisyphus: "ws26/MafI1/Vorlesungen/VL11a_matrizen.pdf"
 requires: ["[[Vektor]]", "[[Lineare Abbildung]]"]
 leads_to: ["[[Matrizenmultiplikation]]", "[[Darstellungsmatrix]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, 12-matrizen-deck.pdf (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL11a (WS26/27) (in WS26 noch nicht gehalten)
 
 # Matrix
 

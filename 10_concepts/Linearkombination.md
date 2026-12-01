@@ -3,14 +3,14 @@ title: Linearkombination
 aliases: ["linear combination", "Linearkombinationen", "Linearkombination von Vektoren"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, 08-lineare-unabhaengigkeit-deck.pdf"
-sisyphus: ""
+source: "MafI1 VL08 (WS26/27)"
+sisyphus: "ws26/MafI1/Vorlesungen/VL08_lineare-unabhaengigkeit.pdf"
 requires: ["[[Vektorraum]]", "[[Vektor]]"]
 leads_to: ["[[Spann]]", "[[Lineare Unabhängigkeit]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, 08-lineare-unabhaengigkeit-deck.pdf (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL08 (WS26/27) (in WS26 noch nicht gehalten)
 
 # Linearkombination
 
@@ -81,4 +81,4 @@ Eine Linearkombination ist ein Rezept mit zwei Zutaten: Vektoren, die vorgegeben
 
 - Braucht: [[Vektorraum]], [[Vektor]]
 - Führt zu: [[Spann]], [[Lineare Unabhängigkeit]], [[Basis]]
-- In Sisyphus: — (VL08 im WS25/26, Deck `08-lineare-unabhaengigkeit-deck.pdf`)
+- In Sisyphus: — (VL08 im WS25/26, Deck `VL08 (WS26/27)`)

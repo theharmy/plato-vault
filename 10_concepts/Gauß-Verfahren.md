@@ -3,14 +3,14 @@ title: "Gauß-Verfahren"
 aliases: ["Gaussian elimination", "Gauß-Algorithmus", "Gauß"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, MAFI_VL21.pdf / MAFI_VL22.pdf"
-sisyphus: ""
+source: "MafI1 VL21 (WS25) / VL22 (WS25)"
+sisyphus: "ws26/MafI1/Vorlesungen/WS25/VL21_Gauss-Algorithmus.pdf"
 requires: ["[[Lineares Gleichungssystem]]", "[[Matrix]]"]
 leads_to: ["[[Lösungsmenge]]", "[[Rang]]", "[[Homogenes System]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, MAFI_VL21.pdf / MAFI_VL22.pdf (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL21 (WS25) / VL22 (WS25) (in WS26 noch nicht gehalten)
 
 # Gauß-Verfahren
 

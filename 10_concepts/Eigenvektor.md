@@ -3,14 +3,14 @@ title: Eigenvektor
 aliases: ["eigenvector", "Eigenvektoren", "Eigenraum"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, VL26-eigenwerte-vektoren"
-sisyphus: ""
+source: "MafI1 VL26 (WS25)"
+sisyphus: "ws26/MafI1/Vorlesungen/WS25/VL26_Eigenwerte-und-Eigenvektoren.pdf"
 requires: ["[[Eigenwert]]", "[[Lineare Unabhängigkeit]]", "[[Kern]]"]
 leads_to: ["[[Diagonalisierbarkeit]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, VL26-eigenwerte-vektoren (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL26 (WS25) (in WS26 noch nicht gehalten)
 
 # Eigenvektor
 
@@ -81,4 +81,4 @@ Eine Abbildung kann Richtungen verbiegen. Ein Eigenvektor zeigt eine Richtung, d
 - Braucht: [[Eigenwert]], [[Lineare Unabhängigkeit]], [[Kern]]
 - Führt zu: [[Diagonalisierbarkeit]]
 - In Sisyphus: —
-- Vorlesung: `20_Projects/WS25_MaFI1/Files/MAFI_VL26-eigenwerte-vektoren.pdf`
+- Vorlesung: `20_Projects/WS25_MaFI1/Files/MAFI_VL26 (WS25).pdf`

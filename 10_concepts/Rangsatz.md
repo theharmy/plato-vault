@@ -3,14 +3,14 @@ title: "Rangsatz"
 aliases: ["rank-nullity theorem", "Dimensionssatz", "Rang-Nullität-Satz"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, 10-lineare-abbildungen-deck.pdf"
-sisyphus: ""
+source: "MafI1 VL10 (WS26/27)"
+sisyphus: "ws26/MafI1/Vorlesungen/VL10_lineare-abbildungen.pdf"
 requires: ["[[Kern]]", "[[Bild]]", "[[Rang]]"]
 leads_to: ["[[Isomorphismus]]", "[[Lösungsmenge]]", "[[Homogenes System]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, 10-lineare-abbildungen-deck.pdf (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL10 (WS26/27) (in WS26 noch nicht gehalten)
 
 # Rangsatz
 

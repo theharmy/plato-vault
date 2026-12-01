@@ -3,14 +3,14 @@ title: Eigenwert
 aliases: ["eigenvalue", "Eigenwerte", "Spektrum"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, VL26-eigenwerte-vektoren"
-sisyphus: ""
+source: "MafI1 VL26 (WS25)"
+sisyphus: "ws26/MafI1/Vorlesungen/WS25/VL26_Eigenwerte-und-Eigenvektoren.pdf"
 requires: ["[[Matrix]]", "[[Lineare Abbildung]]", "[[Kern]]"]
 leads_to: ["[[Eigenvektor]]", "[[Charakteristisches Polynom]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, VL26-eigenwerte-vektoren (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL26 (WS25) (in WS26 noch nicht gehalten)
 
 # Eigenwert
 
@@ -82,4 +82,4 @@ Eine lineare Abbildung zerrt, schert und dreht. Ein Eigenwert ist ein Faktor, be
 - Braucht: [[Matrix]], [[Lineare Abbildung]], [[Kern]]
 - Führt zu: [[Eigenvektor]], [[Charakteristisches Polynom]]
 - In Sisyphus: —
-- Vorlesung: `20_Projects/WS25_MaFI1/Files/MAFI_VL26-eigenwerte-vektoren.pdf`
+- Vorlesung: `20_Projects/WS25_MaFI1/Files/MAFI_VL26 (WS25).pdf`

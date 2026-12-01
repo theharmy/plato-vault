@@ -3,14 +3,14 @@ title: "Rang"
 aliases: ["rank", "Spaltenrang", "Zeilenrang", "Rang einer Matrix"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, 10-lineare-abbildungen-deck.pdf / VL13_Rang_einer_Matrix.md"
-sisyphus: ""
+source: "MafI1 VL10 (WS26/27) / VL13 (WS25)"
+sisyphus: "ws26/MafI1/Vorlesungen/VL10_lineare-abbildungen.pdf"
 requires: ["[[Bild]]", "[[Matrix]]"]
 leads_to: ["[[Rangsatz]]", "[[Inverse Matrix]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, 10-lineare-abbildungen-deck.pdf / VL13_Rang_einer_Matrix.md (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL10 (WS26/27) / VL13 (WS25) (in WS26 noch nicht gehalten)
 
 # Rang
 

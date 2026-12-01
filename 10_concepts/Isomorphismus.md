@@ -3,14 +3,14 @@ title: "Isomorphismus"
 aliases: ["isomorphism", "Vektorraumisomorphismus", "isomorphe Räume"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, 10-lineare-abbildungen-deck.pdf"
-sisyphus: ""
+source: "MafI1 VL10 (WS26/27)"
+sisyphus: "ws26/MafI1/Vorlesungen/VL10_lineare-abbildungen.pdf"
 requires: ["[[Lineare Abbildung]]", "[[Bijektiv]]"]
 leads_to: ["[[Darstellungsmatrix]]", "[[Dimension]]", "[[Basiswechsel]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, 10-lineare-abbildungen-deck.pdf (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL10 (WS26/27) (in WS26 noch nicht gehalten)
 
 # Isomorphismus
 

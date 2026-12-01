@@ -3,14 +3,14 @@ title: "Orthogonale Matrix"
 aliases: ["orthogonal matrix", "orthonormale Matrix", "orthogonale Matrizen", "Orthogonalmatrix"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, MAFI_VL25_Orthogonale_Abbildungen.pdf"
-sisyphus: ""
+source: "MafI1 VL25 (WS25)"
+sisyphus: "ws26/MafI1/Vorlesungen/WS25/VL25_Orthogonale-Abbildungen.pdf"
 requires: ["[[Orthonormalbasis]]", "[[Transponierte]]", "[[Matrizenmultiplikation]]", "[[Determinante]]"]
 leads_to: ["[[Basiswechsel]]", "[[Eigenwert]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, MAFI_VL25_Orthogonale_Abbildungen.pdf (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL25 (WS25) (in WS26 noch nicht gehalten)
 
 # Orthogonale Matrix
 

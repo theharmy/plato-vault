@@ -3,14 +3,14 @@ title: "Homogenes System"
 aliases: ["homogeneous system", "homogenes LGS", "homogenes Gleichungssystem"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, MAFI_VL19.pdf"
-sisyphus: ""
+source: "MafI1 VL19 (WS25)"
+sisyphus: "ws26/MafI1/Vorlesungen/WS25/VL19_Lineare-Gleichungssysteme.pdf"
 requires: ["[[Lineares Gleichungssystem]]", "[[Kern]]", "[[Untervektorraum]]"]
 leads_to: ["[[Lösungsmenge]]", "[[Gauß-Verfahren]]", "[[Rang]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, MAFI_VL19.pdf (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL19 (WS25) (in WS26 noch nicht gehalten)
 
 # Homogenes System
 

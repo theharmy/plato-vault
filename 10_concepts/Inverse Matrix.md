@@ -3,14 +3,14 @@ title: "Inverse Matrix"
 aliases: ["inverse matrix", "invertierbare Matrix", "reguläre Matrix", "Kehrmatrix"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, 13-matrizenmultiplikation-deck.pdf / VL15_Inverse_Matrix.md"
-sisyphus: ""
+source: "MafI1 VL12 (WS26/27) / VL15 (WS25)"
+sisyphus: "ws26/MafI1/Vorlesungen/VL12_matrizenmultiplikation.pdf"
 requires: ["[[Matrix]]", "[[Determinante]]"]
 leads_to: ["[[Isomorphismus]]", "[[Lineare Abbildung]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, 13-matrizenmultiplikation-deck.pdf / VL15_Inverse_Matrix.md (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL12 (WS26/27) / VL15 (WS25) (in WS26 noch nicht gehalten)
 
 # Inverse Matrix
 

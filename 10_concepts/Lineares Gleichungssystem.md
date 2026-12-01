@@ -3,14 +3,14 @@ title: "Lineares Gleichungssystem"
 aliases: ["system of linear equations", "LGS", "lineares Gleichungssystem"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, MAFI_VL19.pdf"
-sisyphus: ""
+source: "MafI1 VL19 (WS25)"
+sisyphus: "ws26/MafI1/Vorlesungen/WS25/VL19_Lineare-Gleichungssysteme.pdf"
 requires: ["[[Linearkombination]]", "[[Matrix]]"]
 leads_to: ["[[Gauß-Verfahren]]", "[[Lösungsmenge]]", "[[Homogenes System]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, MAFI_VL19.pdf (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL19 (WS25) (in WS26 noch nicht gehalten)
 
 # Lineares Gleichungssystem
 

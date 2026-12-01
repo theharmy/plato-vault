@@ -3,14 +3,14 @@ title: Vielfachheiten
 aliases: ["algebraic and geometric multiplicity", "algebraische und geometrische Vielfachheit", "multiplicity"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, VL26-eigenwerte-vektoren"
-sisyphus: ""
+source: "MafI1 VL26 (WS25)"
+sisyphus: "ws26/MafI1/Vorlesungen/WS25/VL26_Eigenwerte-und-Eigenvektoren.pdf"
 requires: ["[[Charakteristisches Polynom]]", "[[Eigenwert]]", "[[Kern]]"]
 leads_to: ["[[Diagonalisierbarkeit]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, VL26-eigenwerte-vektoren (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL26 (WS25) (in WS26 noch nicht gehalten)
 
 # Vielfachheiten
 
@@ -82,4 +82,4 @@ Zwei Zählweisen für dieselbe Sache. Die algebraische Vielfachheit zählt, wie 
 - Braucht: [[Charakteristisches Polynom]], [[Eigenwert]], [[Kern]]
 - Führt zu: [[Diagonalisierbarkeit]]
 - In Sisyphus: —
-- Vorlesung: `20_Projects/WS25_MaFI1/Files/MAFI_VL26-eigenwerte-vektoren.pdf`
+- Vorlesung: `20_Projects/WS25_MaFI1/Files/MAFI_VL26 (WS25).pdf`

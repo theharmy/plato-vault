@@ -3,14 +3,14 @@ title: Charakteristisches Polynom
 aliases: ["characteristic polynomial", "charakteristisches Polynom", "χA"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, VL27-char-polynom"
-sisyphus: ""
+source: "MafI1 VL27 (WS25)"
+sisyphus: "ws26/MafI1/Vorlesungen/WS25/VL27_Charakteristisches-Polynom.pdf"
 requires: ["[[Determinante]]", "[[Eigenwert]]"]
 leads_to: ["[[Vielfachheiten]]", "[[Diagonalisierbarkeit]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, VL27-char-polynom (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL27 (WS25) (in WS26 noch nicht gehalten)
 
 # Charakteristisches Polynom
 
@@ -86,4 +86,4 @@ Das charakteristische Polynom verpackt das gesamte Spektrum in einen einzigen Au
 - Braucht: [[Determinante]], [[Eigenwert]]
 - Führt zu: [[Vielfachheiten]], [[Diagonalisierbarkeit]]
 - In Sisyphus: —
-- Vorlesung: `20_Projects/WS25_MaFI1/Files/MAFI_VL27-char-polynom.pdf`
+- Vorlesung: `20_Projects/WS25_MaFI1/Files/MAFI_VL27 (WS25).pdf`

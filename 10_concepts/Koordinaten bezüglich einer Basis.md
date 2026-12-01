@@ -3,14 +3,14 @@ title: "Koordinaten bezüglich einer Basis"
 aliases: ["coordinates relative to a basis", "Koordinatenvektor", "Koordinaten"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, 08-lineare-unabhaengigkeit-deck.pdf"
-sisyphus: ""
+source: "MafI1 VL08 (WS26/27)"
+sisyphus: "ws26/MafI1/Vorlesungen/VL08_lineare-unabhaengigkeit.pdf"
 requires: ["[[Basis]]", "[[Linearkombination]]"]
 leads_to: ["[[Basiswechsel]]", "[[Darstellungsmatrix]]", "[[Isomorphismus]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, 08-lineare-unabhaengigkeit-deck.pdf (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL08 (WS26/27) (in WS26 noch nicht gehalten)
 
 # Koordinaten bezüglich einer Basis
 

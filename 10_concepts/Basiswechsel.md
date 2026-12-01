@@ -3,14 +3,14 @@ title: "Basiswechsel"
 aliases: ["change of basis", "Basiswechselmatrix", "Übergangsmatrix"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25/26, 12-matrizen-deck.pdf"
-sisyphus: ""
+source: "MafI1 VL11a (WS26/27)"
+sisyphus: "ws26/MafI1/Vorlesungen/VL11a_matrizen.pdf"
 requires: ["[[Basis]]", "[[Koordinaten bezüglich einer Basis]]", "[[Matrix]]"]
 leads_to: ["[[Darstellungsmatrix]]", "[[Lineare Abbildung]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25/26, 12-matrizen-deck.pdf (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL11a (WS26/27) (in WS26 noch nicht gehalten)
 
 # Basiswechsel
 
