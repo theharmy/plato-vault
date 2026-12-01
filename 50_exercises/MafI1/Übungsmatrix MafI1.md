@@ -20,30 +20,33 @@ leads_to: []
 
 | Konzept | 01 | 02 | 03 | 04 | 05 | 06 | 07 |
 |---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| [[Menge]] | ✓ | | ✓ | | ? | | |
-| [[Mengenoperation]] | ✓ | | ✓ | | ? | | |
-| [[Potenzmenge]] | ✓ | | | | ? | | |
-| [[Kartesisches Produkt]] | ✓ | | | | ? | | |
-| [[Mächtigkeit]] | ✓ | | | | ? | | |
-| [[Abbildung]] | | ✓ | ✓ | | ? | | |
-| [[Injektiv]] | | ✓ | ✓ | | ? | | |
-| [[Surjektiv]] | | ✓ | | | ? | | |
-| [[Bijektiv]] | | ✓ | | | ? | | |
-| [[Bild und Urbild]] | | ✓ | | | ? | | |
-| [[Wahrheitstabelle]] | | ✓ | | | ? | | |
-| [[Äquivalenzrelation]] | | | ✓ | | ? | | |
-| [[Ordnungsrelation]] | | | ✓ | | ? | | |
-| [[Vollständige Induktion]] | | | ✓ | | ? | | |
-| [[Beweis]] | ✓ | ✓ | ✓ | | ? | | |
-| [[Vektorraum]] | | | | ✓ | ? | | |
-| [[Untervektorraum]] | | | | ✓ | ? | ✓ | |
-| [[Lineare Abbildung]] | | | | | ? | ✓ | ✓ |
-| [[Kern]] | | | | | ? | | ✓ |
-| [[Basis]] | | | | | ? | | ✓ |
-| [[Dimension]] | | | | | ? | | ✓ |
-| [[Darstellungsmatrix]] | | | | | ? | | ✓ |
+| [[Menge]] | ✓ | | ✓ | | | | |
+| [[Mengenoperation]] | ✓ | | ✓ | | | | |
+| [[Potenzmenge]] | ✓ | | | | | | |
+| [[Kartesisches Produkt]] | ✓ | | | | | | |
+| [[Mächtigkeit]] | ✓ | | | | | | |
+| [[Abbildung]] | | ✓ | ✓ | | | | |
+| [[Injektiv]] | | ✓ | ✓ | | | | |
+| [[Surjektiv]] | | ✓ | | | | | |
+| [[Bijektiv]] | | ✓ | | | ✓ | | |
+| [[Bild und Urbild]] | | ✓ | | | | | |
+| [[Wahrheitstabelle]] | | ✓ | | | | | |
+| [[Äquivalenzrelation]] | | | ✓ | | | | |
+| [[Ordnungsrelation]] | | | ✓ | | | | |
+| [[Vollständige Induktion]] | | | ✓ | | | | |
+| [[Beweis]] | ✓ | ✓ | ✓ | | ✓ | | |
+| [[Gruppe]] | | | | | ✓ | | |
+| [[Körper]] | | | | | ✓ | | |
+| [[Komplexe Zahlen]] | | | | | ✓ | | |
+| [[Vektorraum]] | | | | ✓ | | | |
+| [[Untervektorraum]] | | | | ✓ | | ✓ | |
+| [[Lineare Abbildung]] | | | | | | ✓ | ✓ |
+| [[Kern]] | | | | | | | ✓ |
+| [[Basis]] | | | | | | | ✓ |
+| [[Dimension]] | | | | | | | ✓ |
+| [[Darstellungsmatrix]] | | | | | | | ✓ |
 
-**Legende:** ✓ kommt auf dem Blatt vor · leer: nicht erkennbar · **?**: Blatt 05 ist ein Scan einer bearbeiteten Abgabe, die Aufgaben sind nicht als Text extrahierbar.
+**Legende:** ✓ kommt auf dem Blatt vor · leer: nicht erkennbar. Alle Blätter liegen als Text vor.
 
 ## Was die Matrix sagt
 
@@ -58,7 +61,7 @@ leads_to: []
 - [[MafI1 UE02]] — Abbildungen, Injektivität, Wahrheitstafeln
 - [[MafI1 UE03]] — Relationen, Induktion, Beweistechniken
 - [[MafI1 UE04]] — Vektorräume, Untervektorräume, Produkträume
-- UE05 — Scan einer bearbeiteten Abgabe (keine Aufgaben extrahierbar)
+- [[MafI1 UE05]] — Gruppen, Verknüpfungstafel, Körper, $S^1$
 - [[MafI1 UE06]] — Basis, Dimension, Homomorphismen
 - [[MafI1 UE07]] — Kern, Bild, Darstellungsmatrix
 

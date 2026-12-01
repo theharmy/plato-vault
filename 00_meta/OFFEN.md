@@ -304,13 +304,16 @@ Stand: 2026-12-01. Erzeugt von `python3 00_meta/review.py --list`.
 - [ ] [[Logik UE04]]
 - [ ] [[Übungsmatrix Logik]]
 
-### MafI1 (0/7)
+### MafI1 (0/10)
 - [ ] [[MafI1 UE01]]
 - [ ] [[MafI1 UE02]]
 - [ ] [[MafI1 UE03]]
 - [ ] [[MafI1 UE04]]
+- [ ] [[MafI1 UE05]]
 - [ ] [[MafI1 UE06]]
 - [ ] [[MafI1 UE07]]
+- [ ] [[Testat03-Mock]]
+- [ ] [[Testat03]]
 - [ ] [[Übungsmatrix MafI1]]
 
 ### WRUMS (0/4)

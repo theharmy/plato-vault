@@ -81,7 +81,7 @@ python3 00_meta/review.py --progress      # Fortschritt
 | Stochastik | 0 | 40 | 40 |
 | Brücken | 0 | 10 | 10 |
 | Karten | 0 | 3 | 3 |
-| Übungen | 0 | 18 | 18 |
+| Übungen | 0 | 21 | 21 |
 
 Stand: 2026-12-01
 <!-- progress:end -->
