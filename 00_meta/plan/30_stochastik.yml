@@ -2,12 +2,27 @@ strand: stochastik
 label: Stochastik
 tag: math/stochastik
 clusters:
+  - key: deskriptiv
+    label: Deskriptive Statistik
+    source: "WRUMS, Skript Kap. 2–4 (WS26/27)"
+    notes:
+      - {title: "Merkmal und Datentyp", en: variable and data type, sentence: "Ein Merkmal ist eine Eigenschaft, die an Untersuchungseinheiten erhoben wird; sein Datentyp bestimmt, welche Auswertungen sinnvoll sind."}
+      - {title: "Häufigkeitstabelle", en: frequency table, sentence: "Eine Häufigkeitstabelle zählt, wie oft jede Ausprägung eines Merkmals vorkommt."}
+      - {title: "Grafische Darstellung", en: graphical display, sentence: "Grafische Darstellungen machen die Verteilung eines Merkmals sichtbar, etwa als Balken-, Kreis- oder Histogramm."}
+      - {title: "Lagemaß", en: measure of location, sentence: "Ein Lagemaß beschreibt, wo die Daten typischerweise liegen, etwa Mittelwert, Median oder Modus."}
+      - {title: "Streuungsmaß", en: measure of dispersion, sentence: "Ein Streuungsmaß beschreibt, wie weit die Daten um ihr Zentrum streuen, etwa Varianz, Standardabweichung oder Spannweite."}
+      - {title: "Quantil", en: quantile, sentence: "Das $p$-Quantil ist der Wert, unter dem mindestens ein Anteil $p$ der sortierten Daten liegt."}
+      - {title: "Boxplot", en: box plot, sentence: "Ein Boxplot stellt Median, Quartile und Ausreißer einer Verteilung grafisch dar."}
+      - {title: "Zusammenhangsmaß", en: association measure, sentence: "Ein Zusammenhangsmaß quantifiziert, wie stark zwei Merkmale gemeinsam variieren, etwa Korrelation oder Kontingenz."}
+      - {title: "Lineare Regression", en: linear regression, sentence: "Die lineare Regression beschreibt den Zusammenhang zweier Merkmale durch eine Gerade."}
+
   - key: wgrund
     label: Wahrscheinlichkeit
     source: "WRUMS, Vorlesung"
     notes:
       - {title: "Wahrscheinlichkeitsraum", en: probability space, sentence: "Ein Wahrscheinlichkeitsraum ist ein Tripel $(\\Omega, \\mathcal{F}, P)$ aus Ergebnismenge, Ereignisalgebra und Wahrscheinlichkeitsmaß."}
       - {title: "Ereignis", en: event, sentence: "Ein Ereignis ist eine Teilmenge der Ergebnismenge."}
+      - {title: "Wahrscheinlichkeitsmaß", en: probability measure, sentence: "Ein Wahrscheinlichkeitsmaß ordnet Ereignissen Zahlen zwischen 0 und 1 zu, additiv für disjunkte Ereignisse."}
       - {title: "Laplace-Experiment", en: Laplace experiment, sentence: "Ein Laplace-Experiment hat endlich viele gleich wahrscheinliche Ergebnisse; dann ist $P(A) = |A|/|\\Omega|$."}
       - {title: "Kolmogorov-Axiome", en: Kolmogorov axioms, sentence: "Die Kolmogorov-Axiome fordern Nichtnegativität, Normiertheit und Additivität für disjunkte Ereignisse."}
       - {title: "Gegenereignis", en: complement event, sentence: "Das Gegenereignis $\\bar{A}$ tritt genau dann ein, wenn $A$ nicht eintritt, und es gilt $P(\\bar{A}) = 1 - P(A)$."}

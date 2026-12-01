@@ -12,7 +12,7 @@ status: checked
 > Innerhalb eines Clusters wird von oben nach unten geschrieben: jede Notiz darf
 > auf alles darüber verlinken.
 
-**191 Notizen** · 160 mit Body · 31 Stubs · 0 offen
+**201 Notizen** · 175 mit Body · 26 Stubs · 0 offen
 
 | Strang | Cluster | Notizen | Quelle |
 |---|---|---|---|
@@ -43,7 +43,8 @@ status: checked
 | Lineare Algebra | Determinante | 3 | MafI1 (folgt) / Standard-LA |
 | Lineare Algebra | Eigenwerte | 5 | MafI1 (folgt) / Standard-LA |
 | Lineare Algebra | Skalarprodukt und Geometrie | 7 | MafI1 (folgt) / Standard-LA |
-| Stochastik | Wahrscheinlichkeit | 5 | WRUMS, Vorlesung |
+| Stochastik | Deskriptive Statistik | 9 | WRUMS, Skript Kap. 2–4 (WS26/27) |
+| Stochastik | Wahrscheinlichkeit | 6 | WRUMS, Vorlesung |
 | Stochastik | Bedingte Wahrscheinlichkeit | 4 | WRUMS, Vorlesung |
 | Stochastik | Zufallsvariablen | 7 | WRUMS, Vorlesung |
 | Stochastik | Verteilungen | 7 | WRUMS, Vorlesung |
@@ -297,13 +298,26 @@ status: checked
 
 ## Stochastik
 
+### Deskriptive Statistik
+
+1. ✓ [[Merkmal und Datentyp]]
+2. ✓ [[Häufigkeitstabelle]]
+3. ✓ [[Grafische Darstellung]]
+4. ✓ [[Lagemaß]]
+5. ✓ [[Streuungsmaß]]
+6. ✓ [[Quantil]]
+7. ✓ [[Boxplot]]
+8. ✓ [[Zusammenhangsmaß]]
+9. ✓ [[Lineare Regression]]
+
 ### Wahrscheinlichkeit
 
-1. ◻ [[Wahrscheinlichkeitsraum]]
-2. ◻ [[Ereignis]]
-3. ◻ [[Laplace-Experiment]]
-4. ◻ [[Kolmogorov-Axiome]]
-5. ◻ [[Gegenereignis]]
+1. ✓ [[Wahrscheinlichkeitsraum]]
+2. ✓ [[Ereignis]]
+3. ✓ [[Wahrscheinlichkeitsmaß]]
+4. ✓ [[Laplace-Experiment]]
+5. ✓ [[Kolmogorov-Axiome]]
+6. ✓ [[Gegenereignis]]
 
 ### Bedingte Wahrscheinlichkeit
 

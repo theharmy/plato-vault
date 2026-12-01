@@ -15,7 +15,7 @@ status: draft
 > *In einem Satz* ist dieser Satz, wörtlich. Weicht eine Notiz ab, ist die Notiz
 > falsch — nicht das Glossar.
 >
-> 178 Einträge. Quelle: `00_meta/plan/`.
+> 188 Einträge. Quelle: `00_meta/plan/`.
 
 ## Fundament
 
@@ -179,8 +179,18 @@ status: draft
 
 | Begriff | Kanonischer Satz |
 |---|---|
+| [[Merkmal und Datentyp]] | Ein Merkmal ist eine Eigenschaft, die an Untersuchungseinheiten erhoben wird; sein Datentyp bestimmt, welche Auswertungen sinnvoll sind. |
+| [[Häufigkeitstabelle]] | Eine Häufigkeitstabelle zählt, wie oft jede Ausprägung eines Merkmals vorkommt. |
+| [[Grafische Darstellung]] | Grafische Darstellungen machen die Verteilung eines Merkmals sichtbar, etwa als Balken-, Kreis- oder Histogramm. |
+| [[Lagemaß]] | Ein Lagemaß beschreibt, wo die Daten typischerweise liegen, etwa Mittelwert, Median oder Modus. |
+| [[Streuungsmaß]] | Ein Streuungsmaß beschreibt, wie weit die Daten um ihr Zentrum streuen, etwa Varianz, Standardabweichung oder Spannweite. |
+| [[Quantil]] | Das $p$-Quantil ist der Wert, unter dem mindestens ein Anteil $p$ der sortierten Daten liegt. |
+| [[Boxplot]] | Ein Boxplot stellt Median, Quartile und Ausreißer einer Verteilung grafisch dar. |
+| [[Zusammenhangsmaß]] | Ein Zusammenhangsmaß quantifiziert, wie stark zwei Merkmale gemeinsam variieren, etwa Korrelation oder Kontingenz. |
+| [[Lineare Regression]] | Die lineare Regression beschreibt den Zusammenhang zweier Merkmale durch eine Gerade. |
 | [[Wahrscheinlichkeitsraum]] | Ein Wahrscheinlichkeitsraum ist ein Tripel $(\Omega, \mathcal{F}, P)$ aus Ergebnismenge, Ereignisalgebra und Wahrscheinlichkeitsmaß. |
 | [[Ereignis]] | Ein Ereignis ist eine Teilmenge der Ergebnismenge. |
+| [[Wahrscheinlichkeitsmaß]] | Ein Wahrscheinlichkeitsmaß ordnet Ereignissen Zahlen zwischen 0 und 1 zu, additiv für disjunkte Ereignisse. |
 | [[Laplace-Experiment]] | Ein Laplace-Experiment hat endlich viele gleich wahrscheinliche Ergebnisse; dann ist $P(A) = |A|/|\Omega|$. |
 | [[Kolmogorov-Axiome]] | Die Kolmogorov-Axiome fordern Nichtnegativität, Normiertheit und Additivität für disjunkte Ereignisse. |
 | [[Gegenereignis]] | Das Gegenereignis $\bar{A}$ tritt genau dann ein, wenn $A$ nicht eintritt, und es gilt $P(\bar{A}) = 1 - P(A)$. |
