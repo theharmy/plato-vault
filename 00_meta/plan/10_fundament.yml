@@ -58,7 +58,7 @@ clusters:
     notes:
       - {title: "Bisimulation", en: bisimulation, sentence: "Eine Bisimulation ist eine Relation zwischen Kripkestrukturen, die Knoten mit denselben modallogischen Eigenschaften verbindet."}
       - {title: "Bisimulationsspiel", en: bisimulation game, sentence: "Das Bisimulationsspiel ist ein Spiel, in dem ein Spieler Knoten angleicht und der andere einen Unterschied nachweist."}
-      - {title: "Einfaches Modell", en: simple model, sentence: "Ein einfaches Modell ist ein Modell, in dem jeder Knoten durch die Menge der dort geltenden Formeln eindeutig beschrieben ist."}
+      - {title: "Einfaches Modell", en: simple model, sentence: "Ein einfaches Modell ist ein endliches Baummodell; jede erfüllbare modallogische Formel besitzt eines."}
 
   - key: praedikatenlogik
     label: Prädikatenlogik (C.1)

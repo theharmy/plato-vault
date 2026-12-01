@@ -48,7 +48,7 @@ status: draft
 | [[Korrektheit des Tableaukalküls]] | Korrektheit heißt: Was der Tableaukalkül als unerfüllbar ausweist, ist tatsächlich unerfüllbar. |
 | [[Bisimulation]] | Eine Bisimulation ist eine Relation zwischen Kripkestrukturen, die Knoten mit denselben modallogischen Eigenschaften verbindet. |
 | [[Bisimulationsspiel]] | Das Bisimulationsspiel ist ein Spiel, in dem ein Spieler Knoten angleicht und der andere einen Unterschied nachweist. |
-| [[Einfaches Modell]] | Ein einfaches Modell ist ein Modell, in dem jeder Knoten durch die Menge der dort geltenden Formeln eindeutig beschrieben ist. |
+| [[Einfaches Modell]] | Ein einfaches Modell ist ein endliches Baummodell; jede erfüllbare modallogische Formel besitzt eines. |
 | [[Prädikat]] | Ein Prädikat ist eine Eigenschaft oder Beziehung, die auf Objekte zutrifft oder nicht. |
 | [[Term]] | Ein Term ist ein Ausdruck, der ein Objekt des Definitionsbereichs bezeichnet. |
 | [[Prädikatenlogische Formel]] | Eine prädikatenlogische Formel ist aus Termen, Prädikaten, Junktoren und Quantoren aufgebaut. |
