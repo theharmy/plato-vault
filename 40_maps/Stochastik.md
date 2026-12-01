@@ -7,7 +7,7 @@ source: "WRUMS, Skript (WS26/27)"
 sisyphus: "ws26/WRUMS/Vorlesungen/Skript.pdf"
 ---
 
-> [!warning]- Gerüst · Stand 2026-12-01
+> [!warning]- Ungeprüft · Gerüst · Stand 2026-12-01
 > Diese Karte ist noch kein fertiger Einstieg. **15 Notizen** sind aus dem Skript geschrieben (Kap. 2–4, 5.1–5.2); **25 Themen** sind geplant, aber das Skript endet derzeit bei 5.2. Alles ist `draft` und von niemandem geprüft.
 
 # Stochastik — Einstiegskarte
