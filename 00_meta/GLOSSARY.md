@@ -15,7 +15,7 @@ status: draft
 > *In einem Satz* ist dieser Satz, wörtlich. Weicht eine Notiz ab, ist die Notiz
 > falsch — nicht das Glossar.
 >
-> 188 Einträge. Quelle: `00_meta/plan/`.
+> 197 Einträge. Quelle: `00_meta/plan/`.
 
 ## Fundament
 
@@ -174,6 +174,20 @@ status: draft
 | [[Gram-Schmidt]] | Gram-Schmidt erzeugt aus einer Basis schrittweise eine Orthonormalbasis. |
 | [[Projektion]] | Die Projektion eines Vektors auf einen Unterraum ist der nächstgelegene Punkt dieses Unterraums. |
 | [[Orthogonale Matrix]] | Eine orthogonale Matrix erhält Längen und Winkel; ihre Spalten bilden eine Orthonormalbasis. |
+
+## Rechnerstrukturen
+
+| Begriff | Kanonischer Satz |
+|---|---|
+| [[Schaltnetz]] | Ein Schaltnetz ist eine Schaltung aus Gattern, deren Ausgänge eindeutig durch die aktuellen Eingänge bestimmt sind. |
+| [[Gatter]] | Ein Gatter ist ein Bauelement, das eine boolesche Grundfunktion wie AND, OR oder NOT realisiert. |
+| [[Addierer]] | Ein Addierer ist ein Schaltnetz, das zwei Binärzahlen bitweise addiert und den Übertrag weiterreicht. |
+| [[Karnaugh-Veitch-Diagramm]] | Ein Karnaugh-Veitch-Diagramm ist eine tabellarische Anordnung der Wahrheitstabelle, in der benachbarte Einsen zu Blöcken zusammengefasst werden. |
+| [[Quine-McCluskey]] | Das Verfahren von Quine-McCluskey minimiert boolesche Funktionen systematisch durch wiederholtes Zusammenfassen von Termen, die sich in genau einem Bit unterscheiden. |
+| [[Programmierbare Bausteine]] | Programmierbare Bausteine sind Chips, deren interne AND-/OR-Verknüpfungen nachträglich festgelegt werden können. |
+| [[Schaltwerk]] | Ein Schaltwerk ist eine Schaltung mit Speicherzuständen, deren Ausgänge von Eingängen und aktuellem Zustand abhängen. |
+| [[Bistabile Kippstufe]] | Eine bistabile Kippstufe ist eine Schaltung mit zwei stabilen Zuständen, die ein Bit speichert. |
+| [[Zustandsautomat]] | Ein Zustandsautomat beschreibt ein Schaltwerk durch Zustände, Eingaben, Ausgaben und Übergänge. |
 
 ## Stochastik
 

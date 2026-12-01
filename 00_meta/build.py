@@ -142,7 +142,7 @@ def write_glossary(glossary):
         f"> {sum(len(v) for v in by_strand.values()) + 0} Einträge. Quelle: `00_meta/plan/`.",
         "",
     ]
-    for strand in ("fundament", "linalg", "stochastik"):
+    for strand in dict.fromkeys(g[0] for g in glossary):
         if strand not in by_strand:
             continue
         out += [f"## {labels[strand]}", "", "| Begriff | Kanonischer Satz |", "|---|---|"]

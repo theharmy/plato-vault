@@ -1,0 +1,37 @@
+strand: rs
+label: Rechnerstrukturen
+tag: rs
+clusters:
+  - key: schaltnetze
+    label: Boolesche Funktionen und Schaltnetze (Kap. 4)
+    source: "RS, VL03 (WS26/27)"
+    notes:
+      - {title: "Schaltnetz", en: combinational circuit, sentence: "Ein Schaltnetz ist eine Schaltung aus Gattern, deren Ausgänge eindeutig durch die aktuellen Eingänge bestimmt sind."}
+      - {title: "Gatter", en: logic gate, sentence: "Ein Gatter ist ein Bauelement, das eine boolesche Grundfunktion wie AND, OR oder NOT realisiert."}
+
+  - key: rechenarithmetik
+    label: Rechnerarithmetik (Kap. 5)
+    source: "RS, VL04 (WS26/27) / VL04 Floating Point"
+    notes:
+      - {title: "Addierer", en: adder, sentence: "Ein Addierer ist ein Schaltnetz, das zwei Binärzahlen bitweise addiert und den Übertrag weiterreicht."}
+
+  - key: optimierung
+    label: Optimierung von Schaltnetzen (Kap. 6)
+    source: "RS, VL05 (WS26/27)"
+    notes:
+      - {title: "Karnaugh-Veitch-Diagramm", en: Karnaugh map, sentence: "Ein Karnaugh-Veitch-Diagramm ist eine tabellarische Anordnung der Wahrheitstabelle, in der benachbarte Einsen zu Blöcken zusammengefasst werden."}
+      - {title: "Quine-McCluskey", en: Quine-McCluskey algorithm, sentence: "Das Verfahren von Quine-McCluskey minimiert boolesche Funktionen systematisch durch wiederholtes Zusammenfassen von Termen, die sich in genau einem Bit unterscheiden."}
+
+  - key: bausteine
+    label: Programmierbare Bausteine (Kap. 7)
+    source: "RS, VL06 (WS26/27)"
+    notes:
+      - {title: "Programmierbare Bausteine", en: programmable logic device, sentence: "Programmierbare Bausteine sind Chips, deren interne AND-/OR-Verknüpfungen nachträglich festgelegt werden können."}
+
+  - key: schaltwerke
+    label: Synchrone Schaltwerke (Kap. 8)
+    source: "RS, VL07 (WS26/27)"
+    notes:
+      - {title: "Schaltwerk", en: sequential circuit, sentence: "Ein Schaltwerk ist eine Schaltung mit Speicherzuständen, deren Ausgänge von Eingängen und aktuellem Zustand abhängen."}
+      - {title: "Bistabile Kippstufe", en: flip-flop, sentence: "Eine bistabile Kippstufe ist eine Schaltung mit zwei stabilen Zuständen, die ein Bit speichert."}
+      - {title: "Zustandsautomat", en: finite state machine, sentence: "Ein Zustandsautomat beschreibt ein Schaltwerk durch Zustände, Eingaben, Ausgaben und Übergänge."}

@@ -12,7 +12,7 @@ status: checked
 > Innerhalb eines Clusters wird von oben nach unten geschrieben: jede Notiz darf
 > auf alles darüber verlinken.
 
-**201 Notizen** · 176 mit Body · 25 Stubs · 0 offen
+**210 Notizen** · 185 mit Body · 25 Stubs · 0 offen
 
 | Strang | Cluster | Notizen | Quelle |
 |---|---|---|---|
@@ -43,6 +43,11 @@ status: checked
 | Lineare Algebra | Determinante | 3 | MafI1 (folgt) / Standard-LA |
 | Lineare Algebra | Eigenwerte | 5 | MafI1 (folgt) / Standard-LA |
 | Lineare Algebra | Skalarprodukt und Geometrie | 7 | MafI1 (folgt) / Standard-LA |
+| Rechnerstrukturen | Boolesche Funktionen und Schaltnetze (Kap. 4) | 2 | RS, VL03 (WS26/27) |
+| Rechnerstrukturen | Rechnerarithmetik (Kap. 5) | 1 | RS, VL04 (WS26/27) / VL04 Floating Point |
+| Rechnerstrukturen | Optimierung von Schaltnetzen (Kap. 6) | 2 | RS, VL05 (WS26/27) |
+| Rechnerstrukturen | Programmierbare Bausteine (Kap. 7) | 1 | RS, VL06 (WS26/27) |
+| Rechnerstrukturen | Synchrone Schaltwerke (Kap. 8) | 3 | RS, VL07 (WS26/27) |
 | Stochastik | Deskriptive Statistik | 9 | WRUMS, Skript Kap. 2–4 (WS26/27) |
 | Stochastik | Wahrscheinlichkeit | 6 | WRUMS, Vorlesung |
 | Stochastik | Bedingte Wahrscheinlichkeit | 4 | WRUMS, Vorlesung |
@@ -295,6 +300,32 @@ status: checked
 5. ✓ [[Gram-Schmidt]]
 6. ✓ [[Projektion]]
 7. ✓ [[Orthogonale Matrix]]
+
+## Rechnerstrukturen
+
+### Boolesche Funktionen und Schaltnetze (Kap. 4)
+
+1. ✓ [[Schaltnetz]]
+2. ✓ [[Gatter]]
+
+### Rechnerarithmetik (Kap. 5)
+
+1. ✓ [[Addierer]]
+
+### Optimierung von Schaltnetzen (Kap. 6)
+
+1. ✓ [[Karnaugh-Veitch-Diagramm]]
+2. ✓ [[Quine-McCluskey]]
+
+### Programmierbare Bausteine (Kap. 7)
+
+1. ✓ [[Programmierbare Bausteine]]
+
+### Synchrone Schaltwerke (Kap. 8)
+
+1. ✓ [[Schaltwerk]]
+2. ✓ [[Bistabile Kippstufe]]
+3. ✓ [[Zustandsautomat]]
 
 ## Stochastik
 
