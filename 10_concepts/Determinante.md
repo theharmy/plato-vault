@@ -3,14 +3,15 @@ title: Determinante
 aliases: ["determinant", "Determinante einer Matrix", "det"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 VL16 (WS25)"
-sisyphus: "ws26/MafI1/Vorlesungen/WS25/Notizen/VL16_Determinante.md"
+source: "MafI1 WS25, VL16 (GTUW-Notiz, wird neu geschrieben)"
+sisyphus: ""
+provenance: GodTierUniWork/20_Projects/WS25_MaFI1/Vorlesung/VL16_Determinante.md
 requires: ["[[Matrix]]", "[[Lineare Abbildung]]"]
 leads_to: ["[[Entwicklungssatz]]", "[[Determinantenregeln]]", "[[Inverse Matrix]]", "[[Eigenwert]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL16 (WS25) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 WS25, VL16 (GTUW-Notiz, wird neu geschrieben)
 
 # Determinante
 
@@ -89,4 +90,4 @@ Die Spalten von $A$ spannen ein Parallelotop auf. Sein Volumen ist $|\det(A)|$ �
 - Braucht: [[Matrix]], [[Lineare Abbildung]]
 - Führt zu: [[Entwicklungssatz]], [[Determinantenregeln]], [[Inverse Matrix]], [[Eigenwert]]
 - In Sisyphus: —
-- Vorlesung: `20_Projects/WS25_MaFI1/Vorlesung/VL16 (WS25).md`
+- Vorlesung: `GodTierUniWork/20_Projects/WS25_MaFI1/Vorlesung/VL16_Determinante.md`

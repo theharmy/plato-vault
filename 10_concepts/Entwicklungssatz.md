@@ -3,14 +3,15 @@ title: Entwicklungssatz
 aliases: ["cofactor expansion", "Laplace-Entwicklung", "Entwicklung nach Zeile oder Spalte"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 VL16 (WS25)"
-sisyphus: "ws26/MafI1/Vorlesungen/WS25/Notizen/VL16_Determinante.md"
+source: "MafI1 WS25, VL16 (GTUW-Notiz, wird neu geschrieben)"
+sisyphus: ""
+provenance: GodTierUniWork/20_Projects/WS25_MaFI1/Vorlesung/VL16_Determinante.md
 requires: ["[[Determinante]]", "[[Matrix]]"]
 leads_to: ["[[Determinantenregeln]]", "[[Inverse Matrix]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL16 (WS25) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 WS25, VL16 (GTUW-Notiz, wird neu geschrieben)
 
 # Entwicklungssatz
 
@@ -85,4 +86,4 @@ Der Satz zerlegt eine $n \times n$-Determinante in $n$ Stücke der Größe $(n-1
 - Braucht: [[Determinante]], [[Matrix]]
 - Führt zu: [[Determinantenregeln]], [[Inverse Matrix]]
 - In Sisyphus: —
-- Vorlesung: `20_Projects/WS25_MaFI1/Vorlesung/VL16 (WS25).md`
+- Vorlesung: `GodTierUniWork/20_Projects/WS25_MaFI1/Vorlesung/VL16_Determinante.md`

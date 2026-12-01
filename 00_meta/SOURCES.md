@@ -37,7 +37,7 @@ status: draft
 |---|---|
 | LA VL01–15 (WS26/27) | `ws26/MafI1/Vorlesungen/VL##_….pdf` |
 | LA VL19–32 (WS25) | `ws26/MafI1/Vorlesungen/WS25/VL##_….pdf` |
-| LA-Notizen VL13–18 (WS25) | `ws26/MafI1/Vorlesungen/WS25/Notizen/` |
+| LA-Notizen VL13–18 (WS25) | **nicht in Sisyphus** — GTUW-Notizen, werden neu geschrieben |
 | Alle anderen Kurse | `ws26/<Kurs>/Vorlesungen/` |
 
 > [!info] Regel für vorausgearbeitete Notizen

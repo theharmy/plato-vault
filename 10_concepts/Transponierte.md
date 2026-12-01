@@ -3,14 +3,15 @@ title: "Transponierte"
 aliases: ["transpose", "transponierte Matrix", "Transposition"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 VL15 (WS25)"
-sisyphus: "ws26/MafI1/Vorlesungen/WS25/Notizen/VL15_Inverse_Matrix.md"
+source: "MafI1 WS25, VL15 (GTUW-Notiz, wird neu geschrieben)"
+sisyphus: ""
+provenance: GodTierUniWork/20_Projects/WS25_MaFI1/Vorlesung/VL15_Inverse_Matrix.md
 requires: ["[[Matrix]]"]
 leads_to: ["[[Skalarprodukt]]", "[[Orthogonale Matrix]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL15 (WS25) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 WS25, VL15 (GTUW-Notiz, wird neu geschrieben)
 
 # Transponierte
 

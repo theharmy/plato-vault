@@ -3,14 +3,15 @@ title: Determinantenregeln
 aliases: ["determinant rules", "Rechenregeln für Determinanten", "Multiplikativität"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 VL16 (WS25) / VL17 (WS25) / VL18 (WS25)"
-sisyphus: "ws26/MafI1/Vorlesungen/WS25/Notizen/VL16_Determinante.md"
+source: "MafI1 WS25, VL16 / VL17 / VL18 (GTUW-Notizen, werden neu geschrieben)"
+sisyphus: ""
+provenance: ["GodTierUniWork/20_Projects/WS25_MaFI1/Vorlesung/VL16_Determinante.md", "GodTierUniWork/20_Projects/WS25_MaFI1/Vorlesung/VL17_Berechnung_Determinanten.md", "GodTierUniWork/20_Projects/WS25_MaFI1/Vorlesung/VL18_Determinante_Produkt.md"]
 requires: ["[[Determinante]]", "[[Entwicklungssatz]]", "[[Rang]]"]
 leads_to: ["[[Eigenwert]]", "[[Inverse Matrix]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL16 (WS25) / VL17 (WS25) / VL18 (WS25) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 WS25, VL16 / VL17 / VL18 (GTUW-Notizen, werden neu geschrieben)
 
 # Determinantenregeln
 
@@ -87,4 +88,4 @@ Eine Determinante misst einen Volumenfaktor. Hintereinander ausgeführte Abbildu
 - Braucht: [[Determinante]], [[Entwicklungssatz]], [[Rang]]
 - Führt zu: [[Eigenwert]], [[Inverse Matrix]]
 - In Sisyphus: —
-- Vorlesung: `20_Projects/WS25_MaFI1/Vorlesung/VL16 (WS25).md`, `VL17 (WS25).md`, `VL18 (WS25).md`
+- Vorlesung: `GodTierUniWork/20_Projects/WS25_MaFI1/Vorlesung/VL16_Determinante.md`, `GodTierUniWork/20_Projects/WS25_MaFI1/Vorlesung/VL17_Berechnung_Determinanten.md`, `GodTierUniWork/20_Projects/WS25_MaFI1/Vorlesung/VL18_Determinante_Produkt.md`
