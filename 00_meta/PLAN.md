@@ -12,11 +12,17 @@ status: checked
 > Innerhalb eines Clusters wird von oben nach unten geschrieben: jede Notiz darf
 > auf alles darüber verlinken.
 
-**167 Notizen** · 136 mit Body · 31 Stubs · 0 offen
+**191 Notizen** · 160 mit Body · 31 Stubs · 0 offen
 
 | Strang | Cluster | Notizen | Quelle |
 |---|---|---|---|
 | Fundament | Aussagenlogik | 10 | Logik, Kap. A.1–A.2 |
+| Fundament | Erfüllbarkeit (A.3) | 3 | Logik, Kap. A.3 (WS26/27) |
+| Fundament | Folgerung und Vollständigkeit (A.4) | 4 | Logik, Kap. A.4 (WS26/27) |
+| Fundament | Modallogik (B.1) | 5 | Logik, Kap. B.1 (WS26/27) |
+| Fundament | Tableaukalkül (B.2) | 3 | Logik, Kap. B.2 (WS26/27) |
+| Fundament | Bisimulation (B.3) | 3 | Logik, Kap. B.3 (WS26/27) |
+| Fundament | Prädikatenlogik (C.1) | 6 | Logik, Kap. C.1 (WS26/27) |
 | Fundament | Beweistechniken | 11 | MafI1 VL03b / Logik, Kap. A.3 |
 | Fundament | Mengen | 7 | MafI1 VL01 |
 | Fundament | Relationen | 5 | MafI1 VL03a |
@@ -70,6 +76,48 @@ status: checked
 8. ✓ [[Normalform]]
 9. ✓ [[Erfüllbarkeit]]
 10. ✓ [[Resolution]]
+
+### Erfüllbarkeit (A.3)
+
+1. ✓ [[Erfüllbarkeitsäquivalente Umformung]]
+2. ✓ [[Hornformel]]
+3. ✓ [[Markierungsalgorithmus]]
+
+### Folgerung und Vollständigkeit (A.4)
+
+1. ✓ [[Folgerung]]
+2. ✓ [[Beweisbarkeit]]
+3. ✓ [[Vollständigkeitssatz]]
+4. ✓ [[Endlichkeitssatz]]
+
+### Modallogik (B.1)
+
+1. ✓ [[Modallogik]]
+2. ✓ [[Kripkestruktur]]
+3. ✓ [[Modaloperator]]
+4. ✓ [[Modallogische Äquivalenz]]
+5. ✓ [[Modallogische Normalform]]
+
+### Tableaukalkül (B.2)
+
+1. ✓ [[Tableaukalkül]]
+2. ✓ [[Modallogisches Tableau]]
+3. ✓ [[Korrektheit des Tableaukalküls]]
+
+### Bisimulation (B.3)
+
+1. ✓ [[Bisimulation]]
+2. ✓ [[Bisimulationsspiel]]
+3. ✓ [[Einfaches Modell]]
+
+### Prädikatenlogik (C.1)
+
+1. ✓ [[Prädikat]]
+2. ✓ [[Term]]
+3. ✓ [[Prädikatenlogische Formel]]
+4. ✓ [[Struktur]]
+5. ✓ [[Freie und gebundene Variablen]]
+6. ✓ [[Substitution]]
 
 ### Beweistechniken
 

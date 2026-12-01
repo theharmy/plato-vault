@@ -15,7 +15,7 @@ status: draft
 > *In einem Satz* ist dieser Satz, wörtlich. Weicht eine Notiz ab, ist die Notiz
 > falsch — nicht das Glossar.
 >
-> 154 Einträge. Quelle: `00_meta/plan/`.
+> 178 Einträge. Quelle: `00_meta/plan/`.
 
 ## Fundament
 
@@ -31,6 +31,30 @@ status: draft
 | [[Normalform]] | Eine Normalform ist eine standardisierte Darstellung einer Formel als Konjunktion von Disjunktionen oder umgekehrt. |
 | [[Erfüllbarkeit]] | Eine Formel ist erfüllbar, wenn es mindestens eine Belegung gibt, unter der sie wahr ist. |
 | [[Resolution]] | Resolution ist ein Beweisverfahren, das aus zwei Klauseln eine Resolvente bildet, bis die leere Klausel entsteht. |
+| [[Erfüllbarkeitsäquivalente Umformung]] | Zwei Formeln sind erfüllbarkeitsäquivalent, wenn sie unter denselben Belegungen erfüllbar sind. |
+| [[Hornformel]] | Eine Hornformel ist eine KNF, in der jede Klausel höchstens ein positives Literal enthält. |
+| [[Markierungsalgorithmus]] | Der Markierungsalgorithmus testet Erfüllbarkeit von Hornformeln, indem er aus Fakten schrittweise alle erzwingbaren Variablen markiert. |
+| [[Folgerung]] | Eine Formel $\varphi$ folgt aus einer Formelmenge $\Gamma$, wenn jede Belegung, die $\Gamma$ erfüllt, auch $\varphi$ erfüllt. |
+| [[Beweisbarkeit]] | Eine Formel ist beweisbar, wenn sie sich mit den Regeln eines Kalküls aus den Axiomen herleiten lässt. |
+| [[Vollständigkeitssatz]] | Der Vollständigkeitssatz besagt, dass jede allgemeingültige Formel auch beweisbar ist. |
+| [[Endlichkeitssatz]] | Der Endlichkeitssatz besagt, dass eine Formelmenge genau dann erfüllbar ist, wenn jede endliche Teilmenge erfüllbar ist. |
+| [[Modallogik]] | Die Modallogik erweitert die Aussagenlogik um Operatoren für Notwendigkeit und Möglichkeit. |
+| [[Kripkestruktur]] | Eine Kripkestruktur ist ein gerichteter Graph mit einer Bewertung der Knoten durch Aussagenvariablen. |
+| [[Modaloperator]] | Ein Modaloperator drückt aus, ob eine Aussage in allen oder in mindestens einem erreichbaren Zustand gilt. |
+| [[Modallogische Äquivalenz]] | Zwei modallogische Formeln sind äquivalent, wenn sie in jeder Kripkestruktur an jedem Knoten denselben Wahrheitswert haben. |
+| [[Modallogische Normalform]] | Eine modallogische Normalform bringt eine Formel in eine standardisierte Gestalt aus Literalen sowie Box- und Diamond-Ausdrücken. |
+| [[Tableaukalkül]] | Ein Tableaukalkül ist ein Beweisverfahren, das eine Formel durch systematisches Zerlegen in Zweige auf Unerfüllbarkeit prüft. |
+| [[Modallogisches Tableau]] | Das modallogische Tableau erweitert den Tableaukalkül um Regeln für Box und Diamond und arbeitet über erreichbare Knoten. |
+| [[Korrektheit des Tableaukalküls]] | Korrektheit heißt: Was der Tableaukalkül als unerfüllbar ausweist, ist tatsächlich unerfüllbar. |
+| [[Bisimulation]] | Eine Bisimulation ist eine Relation zwischen Kripkestrukturen, die Knoten mit denselben modallogischen Eigenschaften verbindet. |
+| [[Bisimulationsspiel]] | Das Bisimulationsspiel ist ein Spiel, in dem ein Spieler Knoten angleicht und der andere einen Unterschied nachweist. |
+| [[Einfaches Modell]] | Ein einfaches Modell ist ein Modell, in dem jeder Knoten durch die Menge der dort geltenden Formeln eindeutig beschrieben ist. |
+| [[Prädikat]] | Ein Prädikat ist eine Eigenschaft oder Beziehung, die auf Objekte zutrifft oder nicht. |
+| [[Term]] | Ein Term ist ein Ausdruck, der ein Objekt des Definitionsbereichs bezeichnet. |
+| [[Prädikatenlogische Formel]] | Eine prädikatenlogische Formel ist aus Termen, Prädikaten, Junktoren und Quantoren aufgebaut. |
+| [[Struktur]] | Eine Struktur legt fest, welche Objekte es gibt und wie Prädikate und Funktionen auf ihnen interpretiert werden. |
+| [[Freie und gebundene Variablen]] | Eine Variable ist gebunden, wenn sie in einem Quantor steht, sonst frei. |
+| [[Substitution]] | Eine Substitution ersetzt freie Variablen durch Terme, wobei gebundene Variablen unberührt bleiben. |
 | [[Beweis]] | Ein Beweis ist eine lückenlose Kette von Schlüssen von den Voraussetzungen zur Behauptung. |
 | [[Direkter Beweis]] | Ein direkter Beweis leitet die Behauptung Schritt für Schritt aus den Voraussetzungen ab. |
 | [[Fallunterscheidung]] | Eine Fallunterscheidung beweist eine Aussage, indem sie alle möglichen Fälle abdeckt und jeden einzeln beweist. |

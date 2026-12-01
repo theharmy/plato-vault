@@ -4,7 +4,7 @@ aliases: ["group", "Gruppen", "abelsche Gruppe", "kommutative Gruppe"]
 tags: [math/discrete]
 status: draft
 source: "MafI1 VL07"
-sisyphus: "ws26/MafI1/Vorlesungen/07_koerper.pdf"
+sisyphus: "ws26/MafI1/Vorlesungen/VL07_koerper.pdf"
 requires: ["[[Menge]]", "[[Abbildung]]"]
 leads_to: ["[[Ring]]", "[[Körper]]", "[[Vektorraum]]"]
 ---
@@ -83,4 +83,4 @@ Eine Gruppe ist eine Menge von **Aktionen**, die man hintereinander ausführen d
 
 - Braucht: [[Menge]], [[Abbildung]]
 - Führt zu: [[Ring]], [[Körper]], [[Vektorraum]]
-- In Sisyphus: `ws26/MafI1/Vorlesungen/07_koerper.pdf`
+- In Sisyphus: `ws26/MafI1/Vorlesungen/VL07_koerper.pdf`

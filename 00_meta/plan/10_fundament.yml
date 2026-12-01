@@ -17,6 +17,61 @@ clusters:
       - {title: "Erfüllbarkeit", en: satisfiability, sentence: "Eine Formel ist erfüllbar, wenn es mindestens eine Belegung gibt, unter der sie wahr ist."}
       - {title: "Resolution", en: resolution, sentence: "Resolution ist ein Beweisverfahren, das aus zwei Klauseln eine Resolvente bildet, bis die leere Klausel entsteht."}
 
+  - key: erfuellbarkeit
+    label: Erfüllbarkeit (A.3)
+    source: "Logik, Kap. A.3 (WS26/27)"
+    notes:
+      - {title: "Erfüllbarkeitsäquivalente Umformung", en: equisatisfiable transformation, sentence: "Zwei Formeln sind erfüllbarkeitsäquivalent, wenn sie unter denselben Belegungen erfüllbar sind."}
+      - {title: "Hornformel", en: Horn formula, sentence: "Eine Hornformel ist eine KNF, in der jede Klausel höchstens ein positives Literal enthält."}
+      - {title: "Markierungsalgorithmus", en: marking algorithm, sentence: "Der Markierungsalgorithmus testet Erfüllbarkeit von Hornformeln, indem er aus Fakten schrittweise alle erzwingbaren Variablen markiert."}
+
+  - key: folgerung
+    label: Folgerung und Vollständigkeit (A.4)
+    source: "Logik, Kap. A.4 (WS26/27)"
+    notes:
+      - {title: "Folgerung", en: logical consequence, sentence: "Eine Formel $\\varphi$ folgt aus einer Formelmenge $\\Gamma$, wenn jede Belegung, die $\\Gamma$ erfüllt, auch $\\varphi$ erfüllt."}
+      - {title: "Beweisbarkeit", en: provability, sentence: "Eine Formel ist beweisbar, wenn sie sich mit den Regeln eines Kalküls aus den Axiomen herleiten lässt."}
+      - {title: "Vollständigkeitssatz", en: completeness theorem, sentence: "Der Vollständigkeitssatz besagt, dass jede allgemeingültige Formel auch beweisbar ist."}
+      - {title: "Endlichkeitssatz", en: compactness theorem, sentence: "Der Endlichkeitssatz besagt, dass eine Formelmenge genau dann erfüllbar ist, wenn jede endliche Teilmenge erfüllbar ist."}
+
+  - key: modal
+    label: Modallogik (B.1)
+    source: "Logik, Kap. B.1 (WS26/27)"
+    notes:
+      - {title: "Modallogik", en: modal logic, sentence: "Die Modallogik erweitert die Aussagenlogik um Operatoren für Notwendigkeit und Möglichkeit."}
+      - {title: "Kripkestruktur", en: Kripke structure, sentence: "Eine Kripkestruktur ist ein gerichteter Graph mit einer Bewertung der Knoten durch Aussagenvariablen."}
+      - {title: "Modaloperator", en: modal operator, sentence: "Ein Modaloperator drückt aus, ob eine Aussage in allen oder in mindestens einem erreichbaren Zustand gilt."}
+      - {title: "Modallogische Äquivalenz", en: modal equivalence, sentence: "Zwei modallogische Formeln sind äquivalent, wenn sie in jeder Kripkestruktur an jedem Knoten denselben Wahrheitswert haben."}
+      - {title: "Modallogische Normalform", en: modal normal form, sentence: "Eine modallogische Normalform bringt eine Formel in eine standardisierte Gestalt aus Literalen sowie Box- und Diamond-Ausdrücken."}
+
+  - key: modal_tableau
+    label: Tableaukalkül (B.2)
+    source: "Logik, Kap. B.2 (WS26/27)"
+    notes:
+      - {title: "Tableaukalkül", en: tableau calculus, sentence: "Ein Tableaukalkül ist ein Beweisverfahren, das eine Formel durch systematisches Zerlegen in Zweige auf Unerfüllbarkeit prüft."}
+      - {title: "Modallogisches Tableau", en: modal tableau, sentence: "Das modallogische Tableau erweitert den Tableaukalkül um Regeln für Box und Diamond und arbeitet über erreichbare Knoten."}
+      - {title: "Korrektheit des Tableaukalküls", en: soundness of the tableau calculus, sentence: "Korrektheit heißt: Was der Tableaukalkül als unerfüllbar ausweist, ist tatsächlich unerfüllbar."}
+
+  - key: bisimulation
+    label: Bisimulation (B.3)
+    source: "Logik, Kap. B.3 (WS26/27)"
+    notes:
+      - {title: "Bisimulation", en: bisimulation, sentence: "Eine Bisimulation ist eine Relation zwischen Kripkestrukturen, die Knoten mit denselben modallogischen Eigenschaften verbindet."}
+      - {title: "Bisimulationsspiel", en: bisimulation game, sentence: "Das Bisimulationsspiel ist ein Spiel, in dem ein Spieler Knoten angleicht und der andere einen Unterschied nachweist."}
+      - {title: "Einfaches Modell", en: simple model, sentence: "Ein einfaches Modell ist ein Modell, in dem jeder Knoten durch die Menge der dort geltenden Formeln eindeutig beschrieben ist."}
+
+  - key: praedikatenlogik
+    label: Prädikatenlogik (C.1)
+    source: "Logik, Kap. C.1 (WS26/27)"
+    notes:
+      - {title: "Prädikat", en: predicate, sentence: "Ein Prädikat ist eine Eigenschaft oder Beziehung, die auf Objekte zutrifft oder nicht."}
+      - {title: "Term", en: term, sentence: "Ein Term ist ein Ausdruck, der ein Objekt des Definitionsbereichs bezeichnet."}
+      - {title: "Prädikatenlogische Formel", en: first-order formula, sentence: "Eine prädikatenlogische Formel ist aus Termen, Prädikaten, Junktoren und Quantoren aufgebaut."}
+      - {title: "Struktur", en: structure, sentence: "Eine Struktur legt fest, welche Objekte es gibt und wie Prädikate und Funktionen auf ihnen interpretiert werden."}
+      - {title: "Freie und gebundene Variablen", en: free and bound variables, sentence: "Eine Variable ist gebunden, wenn sie in einem Quantor steht, sonst frei."}
+      - {title: "Substitution", en: substitution, sentence: "Eine Substitution ersetzt freie Variablen durch Terme, wobei gebundene Variablen unberührt bleiben."}
+
+
   - key: beweis
     label: Beweistechniken
     source: "MafI1 VL03b / Logik, Kap. A.3"

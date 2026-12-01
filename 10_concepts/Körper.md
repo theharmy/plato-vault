@@ -4,7 +4,7 @@ aliases: ["field", "Körperaxiome", "kommutativer Schiefkörper"]
 tags: [math/discrete]
 status: draft
 source: "MafI1 VL07"
-sisyphus: "ws26/MafI1/Vorlesungen/07_koerper.pdf"
+sisyphus: "ws26/MafI1/Vorlesungen/VL07_koerper.pdf"
 requires: ["[[Ring]]"]
 leads_to: ["[[Vektorraum]]", "[[Komplexe Zahlen]]"]
 ---
@@ -89,4 +89,4 @@ Ein Körper ist der kleinste Rechenbereich, in dem die vier Grundrechenarten unb
 - Braucht: [[Ring]]
 - Führt zu: [[Vektorraum]], [[Komplexe Zahlen]]
 - Brücke: [[Körper zu Vektorraum]]
-- In Sisyphus: `ws26/MafI1/Vorlesungen/07_koerper.pdf`
+- In Sisyphus: `ws26/MafI1/Vorlesungen/VL07_koerper.pdf`

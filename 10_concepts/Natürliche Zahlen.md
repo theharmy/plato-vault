@@ -4,7 +4,7 @@ aliases: ["natural numbers", "natürliche Zahl", "ℕ"]
 tags: [math/discrete]
 status: draft
 source: "Schulstoff / MafI1 VL07"
-sisyphus: "ws26/MafI1/Vorlesungen/07_koerper.pdf"
+sisyphus: "ws26/MafI1/Vorlesungen/VL07_koerper.pdf"
 requires: ["[[Menge]]", "[[Vollständige Induktion]]"]
 leads_to: ["[[Teilbarkeit]]", "[[Primzahl]]", "[[Gruppe]]"]
 ---
@@ -90,4 +90,4 @@ Man stelle sich eine Zählleiste vor, auf der man nur einen Schritt nach rechts 
 
 - Braucht: [[Menge]], [[Vollständige Induktion]]
 - Führt zu: [[Teilbarkeit]], [[Primzahl]], [[Gruppe]]
-- In Sisyphus: `ws26/MafI1/Vorlesungen/07_koerper.pdf`
+- In Sisyphus: `ws26/MafI1/Vorlesungen/VL07_koerper.pdf`
