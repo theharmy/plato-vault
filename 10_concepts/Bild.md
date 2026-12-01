@@ -10,7 +10,7 @@ leads_to: ["[[Rang]]", "[[Surjektiv]]", "[[Rangsatz]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL10 (WS26/27) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL10 (WS26/27)
 
 # Bild
 
@@ -32,7 +32,7 @@ leads_to: ["[[Rang]]", "[[Surjektiv]]", "[[Rangsatz]]"]
 > Bestandteile:
 > - $\operatorname{im} f$ ist ein [[Untervektorraum]] von $W$ (Satz 4.8): Es enthält $\mathbf{0}_W$ und ist unter Addition und Skalarmultiplikation abgeschlossen.
 > - Sind $\mathbf{b}_1,\dots,\mathbf{b}_n$ eine Basis von $V$, so ist $\operatorname{im} f = \operatorname{span}\{f(\mathbf{b}_1),\dots,f(\mathbf{b}_n)\}$.
-> - $f$ ist genau dann surjektiv, wenn $\operatorname{im} f = W$ gilt (Satz 4.10).
+> - $f$ ist genau dann surjektiv, wenn $\operatorname{im} f = W$ gilt (Satz 4.11).
 > - Für $f(\mathbf{v}) = A\mathbf{v}$ ist $\operatorname{im} A$ der Spann der Spalten von $A$, also der Spaltenraum.
 
 ## Bild

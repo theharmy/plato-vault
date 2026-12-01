@@ -3,15 +3,14 @@ title: "Transponierte"
 aliases: ["transpose", "transponierte Matrix", "Transposition"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 WS25, VL15 (GTUW-Notiz, wird neu geschrieben)"
-sisyphus: ""
-provenance: GodTierUniWork/20_Projects/WS25_MaFI1/Vorlesung/VL15_Inverse_Matrix.md
+source: "MafI1 VL15 (WS26/27), Def 5.27 / Satz 5.28"
+sisyphus: "ws26/MafI1/Vorlesungen/VL15_inverse-matrix.pdf"
 requires: ["[[Matrix]]"]
 leads_to: ["[[Skalarprodukt]]", "[[Orthogonale Matrix]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 WS25, VL15 (GTUW-Notiz, wird neu geschrieben)
+> Quelle: MafI1 VL15 (WS26/27), Def 5.27 / Satz 5.28
 
 # Transponierte
 
@@ -26,7 +25,7 @@ leads_to: ["[[Skalarprodukt]]", "[[Orthogonale Matrix]]"]
 
 ## Definition
 
-> [!abstract] Transponierte
+> [!abstract] Transponierte — Def 5.27
 > Sei $A = (a_{ij}) \in \mathbb{K}^{m \times n}$. Die **Transponierte** $A^{\mathsf{T}} \in \mathbb{K}^{n \times m}$ ist definiert durch
 > $$ (A^{\mathsf{T}})_{ij} = a_{ji}, \qquad i = 1,\dots,n, \quad j = 1,\dots,m. $$
 >
@@ -34,8 +33,9 @@ leads_to: ["[[Skalarprodukt]]", "[[Orthogonale Matrix]]"]
 > - Zeile $i$ von $A^{\mathsf{T}}$ ist Spalte $i$ von $A$; Spalte $j$ von $A^{\mathsf{T}}$ ist Zeile $j$ von $A$.
 > - $(A^{\mathsf{T}})^{\mathsf{T}} = A$ und $(A+B)^{\mathsf{T}} = A^{\mathsf{T}} + B^{\mathsf{T}}$.
 > - $(\lambda A)^{\mathsf{T}} = \lambda A^{\mathsf{T}}$ für $\lambda \in \mathbb{K}$.
-> - $(AB)^{\mathsf{T}} = B^{\mathsf{T}} A^{\mathsf{T}}$; die Reihenfolge dreht sich.
-> - $A$ heißt **symmetrisch**, wenn $A^{\mathsf{T}} = A$; das geht nur bei quadratischem $A$.
+> - $(AB)^{\mathsf{T}} = B^{\mathsf{T}} A^{\mathsf{T}}$; die Reihenfolge dreht sich (Satz 5.28).
+> - Ist $A$ invertierbar, so ist $(A^{\mathsf{T}})^{-1} = (A^{-1})^{\mathsf{T}}$.
+> - $A$ heißt **symmetrisch**, wenn $A^{\mathsf{T}} = A$; das geht nur bei quadratischem $A$ (Def 5.29).
 
 ## Bild
 

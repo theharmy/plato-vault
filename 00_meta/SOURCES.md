@@ -40,6 +40,9 @@ status: draft
 | LA-Notizen VL13–18 (WS25) | **nicht in Sisyphus** — GTUW-Notizen, werden neu geschrieben |
 | Alle anderen Kurse | `ws26/<Kurs>/Vorlesungen/` |
 
+> [!info] Grenze (Stand 2026-12-01)
+> Gehalten ist VL01–VL15 (bis Inverse Matrix). Die Notizen zu VL08–VL15 wurden gegen die **aktuellen WS26/27-PDFs** abgeglichen. Ab VL16 (LGS, Determinante, Eigenwerte, Skalarprodukt) sind die Notizen Vorlauf aus den WS25-Folien und tragen den Banner „in WS26 noch nicht gehalten“.
+
 > [!info] Regel für vorausgearbeitete Notizen
 > `source` nennt die VL und das Semester, `sisyphus` den Pfad **in Sisyphus**. Vorausgearbeitete Notizen tragen im Banner den Zusatz **„in WS26 noch nicht gehalten“**, solange die Vorlesung sie nicht erreicht hat. Def- und Satznummern nur übernehmen, wenn sie auf der Folie stehen.
 

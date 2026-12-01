@@ -10,7 +10,7 @@ leads_to: ["[[Spann]]", "[[Linearkombination]]", "[[Homogenes System]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL06 (WS26/27) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL06 (WS26/27)
 
 # Untervektorraum
 

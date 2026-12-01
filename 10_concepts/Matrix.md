@@ -10,7 +10,7 @@ leads_to: ["[[Matrizenmultiplikation]]", "[[Darstellungsmatrix]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL11a (WS26/27) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL11a (WS26/27), Def 4.24
 
 # Matrix
 
@@ -25,13 +25,13 @@ leads_to: ["[[Matrizenmultiplikation]]", "[[Darstellungsmatrix]]"]
 
 ## Definition
 
-> [!abstract] Matrix — Def 4.41
+> [!abstract] Matrix — Def 4.24
 > Sei $\mathbb{K}$ ein Körper und $m,n \in \mathbb{N}$. Eine **$m \times n$-Matrix** über $\mathbb{K}$ ist ein rechteckiges Schema
 > $$ A = \begin{pmatrix} a_{11} & \cdots & a_{1n} \\ \vdots & & \vdots \\ a_{m1} & \cdots & a_{mn} \end{pmatrix}, \qquad a_{ij} \in \mathbb{K}. $$
 >
 > Bestandteile:
 > - $m$ Zeilen, $n$ Spalten; $a_{ij}$ steht in Zeile $i$ und Spalte $j$. Die Einträge heißen Koeffizienten.
-> - Die $j$-te Spalte ist ein Vektor in $\mathbb{K}^m$, die $i$-te Zeile ein Zeilenvektor in $\mathbb{K}^{1 \times n}$. Die Spalten sind die Bilder der Einheitsvektoren (Satz 4.45).
+> - Die $j$-te Spalte ist ein Vektor in $\mathbb{K}^m$, die $i$-te Zeile ein Zeilenvektor in $\mathbb{K}^{1 \times n}$. Die Spalten sind die Bilder der Einheitsvektoren (Satz 4.29).
 > - $A$ definiert die Abbildung $f_A \colon \mathbb{K}^n \to \mathbb{K}^m$ durch $f_A(\mathbf{v}) = A\mathbf{v}$ mit $(A\mathbf{v})_i = \sum_{j=1}^{n} a_{ij}v_j$.
 > - $\mathbb{K}^{m \times n}$ ist mit komponentenweiser Addition und Skalarmultiplikation selbst ein Vektorraum der Dimension $mn$.
 
@@ -76,7 +76,7 @@ $$ A\mathbf{v} = v_1 \begin{pmatrix} a_{11} \\ \vdots \\ a_{m1} \end{pmatrix} + 
 > Weil $A\mathbf{v} = \sum_{j=1}^{n} v_j \mathbf{s}_j$ gilt, wobei $\mathbf{s}_j$ die $j$-te Spalte ist. Jeder Wert ist eine Linearkombination der Spalten, und jede Linearkombination entsteht durch passende Wahl von $\mathbf{v}$.
 
 > [!question]- Ist jede Matrix eine lineare Abbildung?
-> Jede Matrix definiert eine lineare Abbildung $\mathbf{v} \mapsto A\mathbf{v}$. Umgekehrt gehört zu jeder linearen Abbildung $\mathbb{K}^n \to \mathbb{K}^m$ genau eine Matrix (Satz 4.46). Zwischen beliebigen Vektorräumen braucht die Zuordnung Basen.
+> Jede Matrix definiert eine lineare Abbildung $\mathbf{v} \mapsto A\mathbf{v}$. Umgekehrt gehört zu jeder linearen Abbildung $\mathbb{K}^n \to \mathbb{K}^m$ genau eine Matrix (Satz 4.30). Zwischen beliebigen Vektorräumen braucht die Zuordnung Basen.
 
 ## Verknüpfungen
 

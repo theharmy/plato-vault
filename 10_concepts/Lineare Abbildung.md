@@ -10,7 +10,7 @@ leads_to: ["[[Darstellungsmatrix]]", "[[Kern]]", "[[Bild]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL10 (WS26/27) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL10 (WS26/27)
 
 # Lineare Abbildung
 
@@ -31,7 +31,7 @@ leads_to: ["[[Darstellungsmatrix]]", "[[Kern]]", "[[Bild]]"]
 > Bestandteile:
 > - Beide Gleichungen zusammen sind äquivalent zu $f(\lambda\mathbf{u} + \mu\mathbf{v}) = \lambda f(\mathbf{u}) + \mu f(\mathbf{v})$.
 > - Notwendig gilt $f(\mathbf{0}_V) = \mathbf{0}_W$ und $f(-\mathbf{v}) = -f(\mathbf{v})$ (Lemma 4.2).
-> - Eine lineare Abbildung ist durch die Bilder einer Basis eindeutig festgelegt (Satz 4.15).
+> - Eine lineare Abbildung ist durch die Bilder einer Basis eindeutig festgelegt (Satz 4.16).
 > - Die Menge $\operatorname{Hom}(V,W)$ aller linearen Abbildungen ist mit punktweiser Addition und Skalarmultiplikation selbst ein Vektorraum (Satz 4.6).
 > - Für endlichdimensionale Räume hat jede lineare Abbildung nach Wahl von Basen die Form $\mathbf{v} \mapsto A\mathbf{v}$, siehe [[Darstellungsmatrix]].
 > - $\ker f$ und $\operatorname{im} f$ sind Untervektorräume.

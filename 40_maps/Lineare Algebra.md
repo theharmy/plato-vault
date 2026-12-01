@@ -66,12 +66,12 @@ source: "MafI1 Themenplan / Vorlesungs-PDFs VL01–07"
 
 ## Stand der Vorlesung
 
-> [!info] MafI1, Stand VL07
-> **Behandelt:** Mengen, Abbildungen, Relationen, Formeln/Junktoren/Quantoren, reelle Vektorräume (Def 2.12, V1–V8), komplexe Zahlen, Untervektorräume (Def 2.18, U1–U3), Körper (Def 2.23, K1–K9).
+> [!info] MafI1, Stand VL15 (Inverse Matrix)
+> **Gehalten:** Mengen, Abbildungen, Relationen, Formeln/Junktoren/Quantoren, reelle Vektorräume, komplexe Zahlen, Untervektorräume, Körper, lineare Unabhängigkeit, Dimension/Basis, lineare Abbildungen, Matrizen, Rang, elementare Umformungen, Inverse Matrix.
 >
-> **Damit abgedeckt:** Stufe 0 und Stufe 1, Teile von Stufe 2.
+> **Damit abgedeckt:** Stufen 0–4 vollständig, Stufe 5 (Abbildungen) und Teile von Stufe 4 (Matrizen).
 >
-> **Als Nächstes:** Erzeugendensystem, Spann, Basis, Dimension, Gauß, Matrizen, Determinante, Eigenwerte, Hauptachsen.
+> **Noch nicht gehalten:** LGS/Gauß, Determinante, Eigenwerte, Skalarprodukt — dort sind die Notizen Vorlauf aus den WS25-Folien und tragen den Banner „in WS26 noch nicht gehalten“.
 
 ## Der eine Satz
 

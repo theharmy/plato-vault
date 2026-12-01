@@ -3,14 +3,14 @@ title: "Rang"
 aliases: ["rank", "Spaltenrang", "Zeilenrang", "Rang einer Matrix"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 VL10 (WS26/27) / VL13 (WS25)"
-sisyphus: "ws26/MafI1/Vorlesungen/VL10_lineare-abbildungen.pdf"
+source: "MafI1 VL13 (WS26/27), Def 5.14 / VL10, Def 4.20"
+sisyphus: "ws26/MafI1/Vorlesungen/VL13_rang-einer-matrix.pdf"
 requires: ["[[Bild]]", "[[Matrix]]"]
 leads_to: ["[[Rangsatz]]", "[[Inverse Matrix]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL10 (WS26/27) / VL13 (WS25) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL13 (WS26/27), Def 5.14 / VL10, Def 4.20
 
 # Rang
 
@@ -25,14 +25,14 @@ leads_to: ["[[Rangsatz]]", "[[Inverse Matrix]]"]
 
 ## Definition
 
-> [!abstract] Rang — Def 4.19
+> [!abstract] Rang — Def 4.20 / Def 5.14
 > Sei $f \colon V \to W$ linear und $V$ endlichdimensional. Dann heißt
 > $$ \operatorname{rg} f = \dim \operatorname{im} f $$
 > der **Rang** von $f$. Für $A \in \mathbb{K}^{m \times n}$ ist $\operatorname{rg} A = \operatorname{rg} f_A = \dim \operatorname{span}\{\text{Spalten von } A\}$.
 >
 > Bestandteile:
 > - $\operatorname{rg} A$ ist die maximale Anzahl linear unabhängiger Spalten von $A$ (Spaltenrang).
-> - Ebenso ist $\operatorname{rg} A$ die maximale Anzahl linear unabhängiger Zeilen: Zeilenrang gleich Spaltenrang (Hauptsatz aus VL13).
+> - Ebenso ist $\operatorname{rg} A$ die maximale Anzahl linear unabhängiger Zeilen: Zeilenrang gleich Spaltenrang (Satz 5.15).
 > - Der Rang bleibt unter elementaren Zeilen- und Spaltenumformungen unverändert; er ist die Anzahl der Nichtnullzeilen in der Dreiecksform.
 > - $\operatorname{rg} A = 0$ genau dann, wenn $A$ die Nullmatrix ist.
 > - $A \in \mathbb{K}^{n \times n}$ ist invertierbar genau dann, wenn $\operatorname{rg} A = n$.

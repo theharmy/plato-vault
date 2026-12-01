@@ -10,7 +10,7 @@ leads_to: ["[[Inverse Matrix]]", "[[Darstellungsmatrix]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL12 (WS26/27) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL12 (WS26/27), Def 5.6
 
 # Matrizenmultiplikation
 

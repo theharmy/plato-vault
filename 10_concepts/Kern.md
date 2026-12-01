@@ -10,7 +10,7 @@ leads_to: ["[[Rang]]", "[[Rangsatz]]", "[[Injektiv]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL10 (WS26/27) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL10 (WS26/27)
 
 # Kern
 

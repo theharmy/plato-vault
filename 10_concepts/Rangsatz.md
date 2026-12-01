@@ -10,7 +10,7 @@ leads_to: ["[[Isomorphismus]]", "[[Lösungsmenge]]", "[[Homogenes System]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL10 (WS26/27) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL10 (WS26/27)
 
 # Rangsatz
 
@@ -25,7 +25,7 @@ leads_to: ["[[Isomorphismus]]", "[[Lösungsmenge]]", "[[Homogenes System]]"]
 
 ## Definition
 
-> [!abstract] Rangsatz — Satz 4.21 (Dimensionsformel)
+> [!abstract] Rangsatz — Satz 4.22 (Dimensionsformel)
 > Sei $f \colon V \to W$ linear und $V$ endlichdimensional. Dann gilt
 > $$ \dim V = \dim \ker f + \dim \operatorname{im} f. $$
 >
@@ -33,7 +33,7 @@ leads_to: ["[[Isomorphismus]]", "[[Lösungsmenge]]", "[[Homogenes System]]"]
 > - Die Gleichung zählt Dimensionen im Definitionsraum: Was im Kern verschwindet, fehlt im Bild, und umgekehrt.
 > - Für $f(\mathbf{v}) = A\mathbf{v}$ mit $A \in \mathbb{K}^{m \times n}$ lautet sie $n = \dim \ker A + \operatorname{rg} A$.
 > - Beweisidee: Eine Basis des Kerns wird zu einer Basis von $V$ ergänzt; die Bilder der ergänzten Vektoren bilden eine Basis des Bildes.
-> - Folgerung (Satz 4.22): Haben $V$ und $W$ dieselbe endliche Dimension, so ist $f$ genau dann surjektiv, wenn $f$ injektiv ist.
+> - Folgerung (Satz 4.23): Haben $V$ und $W$ dieselbe endliche Dimension, so ist $f$ genau dann surjektiv, wenn $f$ injektiv ist.
 
 ## Bild
 

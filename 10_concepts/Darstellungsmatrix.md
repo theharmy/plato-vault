@@ -3,14 +3,14 @@ title: "Darstellungsmatrix"
 aliases: ["representation matrix", "Abbildungsmatrix", "Matrix einer linearen Abbildung"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 VL11a (WS26/27)"
+source: "MafI1 VL11a (WS26/27), Def 4.32"
 sisyphus: "ws26/MafI1/Vorlesungen/VL11a_matrizen.pdf"
 requires: ["[[Lineare Abbildung]]", "[[Basis]]", "[[Koordinaten bezüglich einer Basis]]"]
 leads_to: ["[[Basiswechsel]]", "[[Matrizenmultiplikation]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL11a (WS26/27) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL11a (WS26/27), Def 4.32
 
 # Darstellungsmatrix
 
@@ -25,16 +25,16 @@ leads_to: ["[[Basiswechsel]]", "[[Matrizenmultiplikation]]"]
 
 ## Definition
 
-> [!abstract] Darstellungsmatrix — Def 4.48
+> [!abstract] Darstellungsmatrix — Def 4.32
 > Sei $f \colon V \to W$ linear, $B = (\mathbf{b}_1,\dots,\mathbf{b}_n)$ eine Basis von $V$ und $C = (\mathbf{c}_1,\dots,\mathbf{c}_m)$ eine Basis von $W$. Die **Darstellungsmatrix** $M_B^C(f) \in \mathbb{K}^{m \times n}$ hat als $j$-te Spalte den Koordinatenvektor von $f(\mathbf{b}_j)$ bezüglich $C$:
 > $$ M_B^C(f) = \begin{pmatrix} \big[ f(\mathbf{b}_1) \big]_C & \cdots & \big[ f(\mathbf{b}_n) \big]_C \end{pmatrix}. $$
 >
 > Bestandteile:
 > - Die $j$-te Spalte beantwortet: Wohin geht der $j$-te Basisvektor, ausgedrückt in der Zielbasis?
 > - Für jedes $\mathbf{v} \in V$ gilt $[f(\mathbf{v})]_C = M_B^C(f)\,[\mathbf{v}]_B$.
-> - Das kommutative Diagramm $\Phi_C \circ f = M_B^C(f) \circ \Phi_B$ benutzt den kanonischen Basisisomorphismus $\Phi_B \colon V \to \mathbb{K}^n$ (Def 4.47).
+> - Das kommutative Diagramm $\Phi_C \circ f = M_B^C(f) \circ \Phi_B$ benutzt den kanonischen Basisisomorphismus $\Phi_B \colon V \to \mathbb{K}^n$ (Def 4.31).
 > - Bei $V = \mathbb{K}^n$, $W = \mathbb{K}^m$ und den Standardbasen ist $M_B^C(f)$ genau die Matrix aus $f(\mathbf{v}) = A\mathbf{v}$.
-> - Für die Komposition gilt $M_B^D(g \circ f) = M_C^D(g)\, M_B^C(f)$.
+> - Für die Komposition gilt $M_B^D(g \circ f) = M_C^D(g)\, M_B^C(f)$ (Satz 5.8).
 
 ## Bild
 

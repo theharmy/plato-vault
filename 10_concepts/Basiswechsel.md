@@ -3,14 +3,14 @@ title: "Basiswechsel"
 aliases: ["change of basis", "Basiswechselmatrix", "Übergangsmatrix"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 VL11a (WS26/27)"
+source: "MafI1 VL11a (WS26/27), Def 4.32"
 sisyphus: "ws26/MafI1/Vorlesungen/VL11a_matrizen.pdf"
 requires: ["[[Basis]]", "[[Koordinaten bezüglich einer Basis]]", "[[Matrix]]"]
 leads_to: ["[[Darstellungsmatrix]]", "[[Lineare Abbildung]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL11a (WS26/27) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL11a (WS26/27), Def 4.32
 
 # Basiswechsel
 
@@ -37,7 +37,7 @@ leads_to: ["[[Darstellungsmatrix]]", "[[Lineare Abbildung]]"]
 >
 > Bestandteile:
 > - **Richtung:** $T_B^C$ bildet $B$-Koordinaten auf $C$-Koordinaten ab; unten steht die Quelle, oben das Ziel.
-> - **Darstellungsmatrix:** $T_B^C=M_B^C(\operatorname{id})$ ist die Matrix der Identität bezüglich $B$ und $C$; nach Definition 4.48 hängt sie von der Wahl beider Basen ab.
+> - **Darstellungsmatrix:** $T_B^C=M_B^C(\operatorname{id})$ ist die Matrix der Identität bezüglich $B$ und $C$; nach Definition 4.32 hängt sie von der Wahl beider Basen ab.
 > - **Invertierbarkeit:** $T_B^C$ ist invertierbar, und $(T_B^C)^{-1}=T_C^B$.
 > - **Verkettung:** Für drei Basen $B,C,D$ gilt $T_B^D=T_C^D\,T_B^C$.
 

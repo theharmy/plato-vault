@@ -3,14 +3,14 @@ title: "Inverse Matrix"
 aliases: ["inverse matrix", "invertierbare Matrix", "reguläre Matrix", "Kehrmatrix"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 VL12 (WS26/27) / VL15 (WS25)"
-sisyphus: "ws26/MafI1/Vorlesungen/VL12_matrizenmultiplikation.pdf"
+source: "MafI1 VL12, Def 5.11 / VL15, Def 5.39"
+sisyphus: "ws26/MafI1/Vorlesungen/VL15_inverse-matrix.pdf"
 requires: ["[[Matrix]]", "[[Determinante]]"]
 leads_to: ["[[Isomorphismus]]", "[[Lineare Abbildung]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL12 (WS26/27) / VL15 (WS25) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL12, Def 5.11 / VL15, Def 5.39
 
 # Inverse Matrix
 
@@ -20,7 +20,7 @@ leads_to: ["[[Isomorphismus]]", "[[Lineare Abbildung]]"]
 
 - Liest man: „$A$ invers“, „$A$ ist invertierbar“, „$A$ ist regulär“, „$A$ hoch minus eins“
 - Symbole: $A^{-1}$ · $A A^{-1} = A^{-1}A = I_n$ · $\det A \neq 0$ · $\operatorname{rg} A = n$
-- Gegenteil: singulär, nicht invertierbar, $\det A = 0$
+- Gegenteil: singulär, nicht invertierbar, $\det A = 0$ (Def 5.39)
 - Englisch: inverse matrix, invertible matrix, nonsingular · Nicht verwechseln mit: [[Umkehrabbildung]] — dieselbe Sache, aber dort als Abbildung $W \to V$ formuliert
 
 ## Definition
@@ -29,10 +29,10 @@ leads_to: ["[[Isomorphismus]]", "[[Lineare Abbildung]]"]
 > Sei $A \in \mathbb{K}^{m \times n}$. $A$ heißt **invertierbar**, wenn die zugehörige lineare Abbildung $f_A \colon \mathbb{K}^n \to \mathbb{K}^m$ ein [[Isomorphismus]] ist. Die Matrix zur Umkehrabbildung heißt dann die **inverse Matrix** $A^{-1}$.
 >
 > Bestandteile:
-> - Äquivalent: Es gibt genau eine Matrix $A^{-1}$ mit $AA^{-1} = A^{-1}A = I_n$ (Satz 5.12).
+> - Äquivalent: Es gibt genau eine Matrix $A^{-1}$ mit $AA^{-1} = A^{-1}A = I_n$ (Satz 5.12.2).
 > - Ist $A$ invertierbar, so ist $A$ quadratisch; für $m \neq n$ gibt es keine beidseitige Inverse.
 > - Äquivalent sind: $A$ invertierbar, $\det A \neq 0$, $\operatorname{rg} A = n$, $\ker f_A = \{\mathbf{0}\}$.
-> - Für $2 \times 2$ gilt $\begin{pmatrix} a & b \\ c & d \end{pmatrix}^{-1} = \frac{1}{ad-bc}\begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$, falls $ad-bc \neq 0$.
+> - Für $2 \times 2$ gilt $\begin{pmatrix} a & c \\ b & d \end{pmatrix}^{-1} = \frac{1}{ad-bc}\begin{pmatrix} d & -c \\ -b & a \end{pmatrix}$, falls $ad-bc \neq 0$.
 
 ## Bild
 
@@ -54,7 +54,7 @@ Invertierbar heißt: keine Information geht verloren. Die Abbildung ordnet jedem
 
 ## Typische Aufgaben & Fallen
 
-- **Aufgabentyp:** Inverse berechnen — bei $2 \times 2$ die Formel, sonst Gauss-Jordan auf $(A \mid I_n)$; rechts entsteht $A^{-1}$.
+- **Aufgabentyp:** Inverse berechnen — bei $2 \times 2$ die Formel, sonst Gauss-Jordan auf $(A \mid I_n)$ (Algorithmus 5.38); rechts entsteht $A^{-1}$.
 - **Aufgabentyp:** Invertierbarkeit entscheiden — Determinante berechnen oder den Rang bestimmen; nicht die Inverse ausrechnen, wenn nur die Existenz gefragt ist.
 - **Falle:** Nicht jede quadratische Matrix ist invertierbar. Quadratisch ist notwendig, $\det A \neq 0$ ist entscheidend.
 - **Falle:** $A^{-1}$ ist nicht die matrixweise Kehrwertbildung. Aus $a_{ij} \neq 0$ folgt nichts über die Invertierbarkeit.

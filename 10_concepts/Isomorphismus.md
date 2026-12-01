@@ -10,7 +10,7 @@ leads_to: ["[[Darstellungsmatrix]]", "[[Dimension]]", "[[Basiswechsel]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL10 (WS26/27) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL10 (WS26/27)
 
 # Isomorphismus
 
@@ -20,20 +20,20 @@ leads_to: ["[[Darstellungsmatrix]]", "[[Dimension]]", "[[Basiswechsel]]"]
 
 - Liest man: „$f$ ist ein Isomorphismus“, „$V$ ist isomorph zu $W$“, „$V$ und $W$ sind strukturell gleich“
 - Symbole: $f \colon V \to W$ bijektiv und linear · $V \cong W$ · Umkehrung $f^{-1} \colon W \to V$
-- Vokabeln (Def 4.11): Monomorphismus = injektiv, Epimorphismus = surjektiv, Isomorphismus = bijektiv, Endomorphismus = $V = W$, Automorphismus = bijektiv mit $V = W$
+- Vokabeln (Def 4.12): Monomorphismus = injektiv, Epimorphismus = surjektiv, Isomorphismus = bijektiv, Endomorphismus = $V = W$, Automorphismus = bijektiv mit $V = W$
 - Englisch: isomorphism · Nicht verwechseln mit: [[Bijektiv]] — Bijektivität allein genügt nicht, die Linearität kommt hinzu
 
 ## Definition
 
-> [!abstract] Isomorphismus — Def 4.11 und Def 4.14
+> [!abstract] Isomorphismus — Def 4.12 und Def 4.15
 > Sei $f \colon V \to W$ linear. $f$ heißt **Isomorphismus**, wenn $f$ bijektiv ist. Gibt es einen solchen Isomorphismus, heißen $V$ und $W$ **isomorph**, geschrieben $V \cong W$.
 >
 > Bestandteile:
 > - Bijektiv heißt injektiv und surjektiv; jedes $\mathbf{w} \in W$ hat genau ein Urbild.
-> - Die Umkehrabbildung $f^{-1} \colon W \to V$ ist dann automatisch linear (Satz 4.13).
-> - Die Verkettung zweier Isomorphismen ist wieder ein Isomorphismus (Satz 4.12).
-> - $f$ ist genau dann ein Isomorphismus, wenn das Bild einer Basis von $V$ eine Basis von $W$ ist (Satz 4.16).
-> - Über demselben Körper gilt für endlichdimensionale Räume $V \cong W \iff \dim V = \dim W$ (Satz 4.18); insbesondere ist jeder $n$-dimensionale Raum über $\mathbb{K}$ isomorph zu $\mathbb{K}^n$ (Satz 4.17).
+> - Die Umkehrabbildung $f^{-1} \colon W \to V$ ist dann automatisch linear (Satz 4.14).
+> - Die Verkettung zweier Isomorphismen ist wieder ein Isomorphismus (Satz 4.13).
+> - $f$ ist genau dann ein Isomorphismus, wenn das Bild einer Basis von $V$ eine Basis von $W$ ist (Satz 4.17).
+> - Über demselben Körper gilt für endlichdimensionale Räume $V \cong W \iff \dim V = \dim W$ (Satz 4.19); insbesondere sind je zwei $n$-dimensionale Räume über $\mathbb{K}$ isomorph, also jeder isomorph zu $\mathbb{K}^n$ (Satz 4.18).
 
 ## Bild
 
@@ -71,7 +71,7 @@ Ein Isomorphismus ist eine Umbenennung, die die Struktur mitnimmt: Addition und 
 > Seien $\mathbf{w}_1,\mathbf{w}_2 \in W$ mit Urbildern $\mathbf{v}_1,\mathbf{v}_2$. Dann ist $f(\mathbf{v}_1+\mathbf{v}_2) = \mathbf{w}_1+\mathbf{w}_2$, also $f^{-1}(\mathbf{w}_1+\mathbf{w}_2) = \mathbf{v}_1+\mathbf{v}_2 = f^{-1}(\mathbf{w}_1)+f^{-1}(\mathbf{w}_2)$. Die Skalarregel folgt genauso.
 
 > [!question]- Sind alle zweidimensionalen $\mathbb{R}$-Vektorräume isomorph?
-> Ja, nach Satz 4.17. Jeder hat eine Basis aus zwei Vektoren und ist damit isomorph zu $\mathbb{R}^2$. Der Isomorphismus ist die Koordinatenabbildung bezüglich dieser Basis.
+> Ja, nach Satz 4.18. Jeder hat eine Basis aus zwei Vektoren und ist damit isomorph zu $\mathbb{R}^2$. Der Isomorphismus ist die Koordinatenabbildung bezüglich dieser Basis.
 
 ## Verknüpfungen
 
