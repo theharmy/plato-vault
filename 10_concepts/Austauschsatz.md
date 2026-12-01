@@ -10,7 +10,7 @@ leads_to: ["[[Dimension]]", "[[Basis]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL09 (WS26/27) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL09 (WS26/27)
 
 # Austauschsatz
 
@@ -19,22 +19,23 @@ leads_to: ["[[Dimension]]", "[[Basis]]"]
 ## Lesen & Schreiben
 
 - Liest man: „Austauschsatz“, „Austauschlemma“, „Basisergänzungssatz“, „Steinitz exchange lemma“
-- Symbole: $B=(\mathbf{b}_1,\dots,\mathbf{b}_n)$ · $C=(\mathbf{c}_1,\dots,\mathbf{c}_n)$ · $k\le m$
-- Englisch: Steinitz exchange lemma · Synonyme: Austauschlemma, Basisergänzungssatz
+- Die Vorlesung nennt Satz 3.10 **Austauschlemma**; einen Satz namens „Austauschsatz“ gibt es im Deck nicht.
+- Symbole: $B=(\mathbf{b}_1,\dots,\mathbf{b}_n)$ · $C=(\mathbf{c}_1,\dots,\mathbf{c}_m)$ · $k\le m$
+- Englisch: Steinitz exchange lemma · Synonym: Austauschlemma (Satz 3.10); verwandt: Basisergänzungssatz (Satz 3.9)
 - Nicht verwechseln mit: [[Basiswechsel]] — dort tauscht man eine ganze Basis gegen eine andere, hier einzelne Vektoren
 
 ## Definition
 
 > [!abstract] Austauschlemma — Satz 3.10
-> Seien $B=(\mathbf{b}_1,\dots,\mathbf{b}_n)$ und $C=(\mathbf{c}_1,\dots,\mathbf{c}_n)$ Basen eines Vektorraums $V$ über $\mathbb{K}$. Zu jedem $\mathbf{c}_i$ gibt es ein $\mathbf{b}_j$, sodass
+> Seien $B=(\mathbf{b}_1,\dots,\mathbf{b}_n)$ und $C=(\mathbf{c}_1,\dots,\mathbf{c}_m)$ Basen eines Vektorraums $V$ über $\mathbb{K}$. Zu jedem $\mathbf{b}_i$ gibt es ein $\mathbf{c}_j$, sodass
 > $$
-> (\mathbf{b}_1,\dots,\mathbf{b}_{j-1},\mathbf{c}_i,\mathbf{b}_{j+1},\dots,\mathbf{b}_n)
+> (\mathbf{b}_1,\dots,\mathbf{b}_{i-1},\mathbf{c}_j,\mathbf{b}_{i+1},\dots,\mathbf{b}_n)
 > $$
 > wieder eine Basis von $V$ ist.
 >
 > Verwandte Aussagen:
-> - **Basisergänzungssatz (Satz 3.9):** Ist $(\mathbf{v}_1,\dots,\mathbf{v}_k)$ linear unabhängig und $k<n$, so lässt es sich durch geeignete Vektoren aus $B$ zu einer Basis von $V$ ergänzen.
-> - **Allgemeine Form:** Ist $M=\{\mathbf{w}_1,\dots,\mathbf{w}_m\}$ ein Erzeugendensystem und sind $\mathbf{v}_1,\dots,\mathbf{v}_k$ linear unabhängig, so gilt $k\le m$, und nach Umnummerierung ist $\{\mathbf{v}_1,\dots,\mathbf{v}_k,\mathbf{w}_{k+1},\dots,\mathbf{w}_m\}$ ein Erzeugendensystem.
+> - **Basisergänzungssatz (Satz 3.9):** Sei $(\mathbf{v}_1,\dots,\mathbf{v}_r)$ linear unabhängig und $L(\mathbf{v}_1,\dots,\mathbf{v}_r,\mathbf{w}_1,\dots,\mathbf{w}_s)=V$. Dann lässt es sich durch eventuelle Hinzunahme geeigneter Vektoren aus $(\mathbf{w}_1,\dots,\mathbf{w}_s)$ zu einer Basis von $V$ ergänzen.
+> - **Allgemeine Form (Ergänzung):** Ist $M=\{\mathbf{w}_1,\dots,\mathbf{w}_m\}$ ein Erzeugendensystem und sind $\mathbf{v}_1,\dots,\mathbf{v}_k$ linear unabhängig, so gilt $k\le m$, und nach Umnummerierung ist $\{\mathbf{v}_1,\dots,\mathbf{v}_k,\mathbf{w}_{k+1},\dots,\mathbf{w}_m\}$ ein Erzeugendensystem.
 > - **Satz 3.11:** Je zwei Basen von $V$ haben gleich viele Elemente.
 
 ## Bild
@@ -55,7 +56,7 @@ Der Austauschsatz beschreibt ein **Wechselspiel im Team**: Das Erzeugendensystem
 > $$
 > \det\begin{pmatrix}1&0&0\\1&1&0\\0&1&1\end{pmatrix}=1\neq0,
 > $$
-> also ist $((1,1,0),(0,1,1),\mathbf{e}_3)$ eine Basis. Aus $k=2\le m=3$ folgt zugleich, dass vier Vektoren in $\mathbb{R}^3$ nie unabhängig sein können.
+> also ist $((1,1,0),(0,1,1),\mathbf{e}_3)$ eine Basis. Nach Satz 3.14 können vier Vektoren in $\mathbb{R}^3$ nie unabhängig sein.
 
 > [!example] Beweisidee zu Satz 3.11
 > Angenommen $n<m$. Nach dem Austauschlemma ersetzt man alle $\mathbf{b}_1,\dots,\mathbf{b}_n$ durch $n$ Vektoren aus $C$ und erhält wieder eine Basis. Da $C$ mehr als $n$ Vektoren hat, gibt es ein $\mathbf{c}^*$, das nicht zu diesen $n$ Basisvektoren gehört. Als Vektor des aufgespannten Raums ist $\mathbf{c}^*$ eine Linearkombination der $n$ Basisvektoren, also gibt es eine nichttriviale Relation unter den Vektoren von $C$ — Widerspruch zur linearen Unabhängigkeit. Also $n=m$; die vertauschten Rollen liefern die andere Ungleichung.
@@ -89,4 +90,4 @@ Der Austauschsatz beschreibt ein **Wechselspiel im Team**: Das Erzeugendensystem
 - Braucht: [[Erzeugendensystem]], [[Lineare Unabhängigkeit]], [[Basis]]
 - Führt zu: [[Dimension]], [[Basis]]
 - Karte: [[Lineare Algebra]]
-- In Sisyphus: noch nichts
+- In Sisyphus: `ws26/MafI1/Vorlesungen/VL09_der-dimensionsbegriff.pdf`

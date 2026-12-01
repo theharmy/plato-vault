@@ -3,14 +3,14 @@ title: "Koordinaten bezüglich einer Basis"
 aliases: ["coordinates relative to a basis", "Koordinatenvektor", "Koordinaten"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 VL08 (WS26/27)"
+source: "MafI1 VL08, Satz 3.7 / VL11a, Def 4.31"
 sisyphus: "ws26/MafI1/Vorlesungen/VL08_lineare-unabhaengigkeit.pdf"
 requires: ["[[Basis]]", "[[Linearkombination]]"]
 leads_to: ["[[Basiswechsel]]", "[[Darstellungsmatrix]]", "[[Isomorphismus]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL08 (WS26/27) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL08 (WS26/27)
 
 # Koordinaten bezüglich einer Basis
 
@@ -39,6 +39,7 @@ leads_to: ["[[Basiswechsel]]", "[[Darstellungsmatrix]]", "[[Isomorphismus]]"]
 > - **Existenz** der Koeffizienten: $B$ ist ein Erzeugendensystem.
 > - **Eindeutigkeit:** $B$ ist linear unabhängig.
 > - **Koordinatenabbildung:** $\mathbf{v}\mapsto[\mathbf{v}]_B$ ist linear und bijektiv, also ein [[Isomorphismus]] $V\to\mathbb{K}^n$.
+> - **Einordnung (Ergänzung):** VL08 (Satz 3.7) liefert nur Existenz und Eindeutigkeit der Koeffizienten. Die Schreibweise $[\mathbf{v}]_B$ und der kanonische Basisisomorphismus $\Phi_B \colon \mathbb{K}^n \to V$ werden erst in VL11a (Def 4.31) eingeführt; $\mathbf{v}\mapsto[\mathbf{v}]_B$ ist seine Umkehrung.
 > - Die Reihenfolge der Basisvektoren gehört zur Definition; eine andere Reihenfolge permutiert die Koordinaten.
 
 ## Bild
@@ -92,4 +93,4 @@ Eine Basis ist ein **Adresssystem**, der Vektor das Haus. Dieselbe Wohnung hat j
 - Braucht: [[Basis]], [[Linearkombination]], [[Lineare Unabhängigkeit]]
 - Führt zu: [[Basiswechsel]], [[Darstellungsmatrix]], [[Isomorphismus]]
 - Karte: [[Lineare Algebra]]
-- In Sisyphus: noch nichts
+- In Sisyphus: `ws26/MafI1/Vorlesungen/VL08_lineare-unabhaengigkeit.pdf`

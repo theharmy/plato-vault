@@ -10,7 +10,7 @@ leads_to: ["[[Basis]]", "[[Dimension]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL08 (WS26/27) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL08 (WS26/27)
 
 # Lineare Unabhängigkeit
 
@@ -35,7 +35,7 @@ leads_to: ["[[Basis]]", "[[Dimension]]"]
 > - Ein einzelner Vektor $\mathbf{v}$ ist unabhängig genau dann, wenn $\mathbf{v} \neq \mathbf{0}$
 > - Satz 3.5: $(\mathbf{v}_1,\dots,\mathbf{v}_r)$ ist genau dann linear unabhängig, wenn keiner dieser Vektoren Linearkombination der übrigen ist, also $\mathbf{v}_i \notin L(\mathbf{v}_1,\dots,\mathbf{v}_{i-1},\mathbf{v}_{i+1},\dots,\mathbf{v}_r)$ für alle $i$
 > - Abhängig heißt: es gibt $\lambda_i$, nicht alle $0$, mit $\sum_i \lambda_i\mathbf{v}_i = \mathbf{0}$; bei $\lambda_i \neq 0$ folgt $\mathbf{v}_i = -\frac{1}{\lambda_i}\sum_{j \neq i}\lambda_j\mathbf{v}_j$
-> - Für eine Menge $S \subseteq V$: unabhängig, wenn jedes endliche Teil-Tupel es ist
+> - Für eine Menge $S \subseteq V$: unabhängig, wenn jedes endliche Teil-Tupel es ist (Ergänzung — die Vorlesung definiert Unabhängigkeit nur für Tupel)
 
 > [!info] Nur bei zwei Vektoren
 > Für $r = 2$ ist „linear abhängig“ gleichbedeutend mit „einer ist ein Vielfaches des anderen“. Diese Kurzfassung gilt **nicht** für $r \ge 3$: Dort kann jeder Vektor ein anderer sein als alle Vielfachen der anderen und das Tupel trotzdem abhängig. Satz 3.5 nennt die Bedingung, die für jedes $r$ stimmt: keiner liegt in der Hülle der übrigen.
@@ -82,4 +82,4 @@ Unabhängigkeit ist die Frage, ob eine Familie Informationen doppelt enthält. J
 
 - Braucht: [[Linearkombination]], [[Vektorraum]]
 - Führt zu: [[Basis]], [[Dimension]], [[Austauschsatz]]
-- In Sisyphus: — (VL08 im WS25/26, Deck `VL08 (WS26/27)`)
+- In Sisyphus: `ws26/MafI1/Vorlesungen/VL08_lineare-unabhaengigkeit.pdf`

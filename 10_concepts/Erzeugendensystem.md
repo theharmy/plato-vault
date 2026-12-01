@@ -10,7 +10,7 @@ leads_to: ["[[Basis]]", "[[Lineare Unabhängigkeit]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL08 (WS26/27) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL08 (WS26/27)
 
 # Erzeugendensystem
 
@@ -25,7 +25,7 @@ leads_to: ["[[Basis]]", "[[Lineare Unabhängigkeit]]"]
 
 ## Definition
 
-> [!abstract] Erzeugendensystem
+> [!abstract] Erzeugendensystem (Ergänzung — kein eigener Term in VL08)
 > Sei $V$ ein $\mathbb{K}$-Vektorraum und $E \subseteq V$. Dann heißt $E$ **Erzeugendensystem** von $V$, wenn
 > $$ \operatorname{span}(E) = V. $$
 > Gleichwertig: Zu jedem $\mathbf{v} \in V$ gibt es endlich viele $\mathbf{e}_1,\dots,\mathbf{e}_r \in E$ und Skalare $\lambda_1,\dots,\lambda_r$ mit $\mathbf{v} = \sum_{i=1}^{r}\lambda_i\mathbf{e}_i$. Für ein Tupel $(\mathbf{v}_1,\dots,\mathbf{v}_r)$ lautet die Bedingung $L(\mathbf{v}_1,\dots,\mathbf{v}_r) = V$.
@@ -35,7 +35,7 @@ leads_to: ["[[Basis]]", "[[Lineare Unabhängigkeit]]"]
 > - $E$ darf unendlich sein, solange jeder einzelne Vektor durch endlich viele Elemente erreicht wird
 > - $V$ selbst ist immer ein Erzeugendensystem von $V$ — nützlich als Existenzaussage, unbrauchbar zum Rechnen
 
-> [!info] Varianten
+> [!info] Varianten (Ergänzung)
 > Das Deck zu VL08 führt den Begriff nicht als eigenen Term ein, sondern formuliert direkt mit der Hülle: Eine Basis ist ein linear unabhängiges Tupel mit $L(\mathbf{v}_1,\dots,\mathbf{v}_r) = V$ (Def 3.6). „$\mathbf{v}_1,\dots,\mathbf{v}_r$ erzeugt $V$“ heißt dort also genau $L(\mathbf{v}_1,\dots,\mathbf{v}_r) = V$. Der Begriff Erzeugendensystem fasst nur diese eine Hälfte der Basisdefinition zusammen.
 
 > [!info] Endlich erzeugt
@@ -82,4 +82,4 @@ Ein Erzeugendensystem ist ein Baukasten, aus dem sich jeder Vektor des Raums zus
 
 - Braucht: [[Spann]], [[Vektorraum]]
 - Führt zu: [[Basis]], [[Lineare Unabhängigkeit]], [[Dimension]]
-- In Sisyphus: — (VL08 im WS25/26, Deck `VL08 (WS26/27)`)
+- In Sisyphus: `ws26/MafI1/Vorlesungen/VL08_lineare-unabhaengigkeit.pdf`

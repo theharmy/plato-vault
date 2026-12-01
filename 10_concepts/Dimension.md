@@ -10,7 +10,7 @@ leads_to: ["[[Rang]]", "[[Rangsatz]]", "[[Koordinaten bezüglich einer Basis]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL09 (WS26/27) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL09 (WS26/27)
 
 # Dimension
 
@@ -33,6 +33,7 @@ leads_to: ["[[Rang]]", "[[Rangsatz]]", "[[Koordinaten bezüglich einer Basis]]"]
 > die **Dimension** von $V$ über $\mathbb{K}$. Der Wert ist wohldefiniert, weil je zwei Basen von $V$ nach Satz 3.11 gleich viele Elemente haben.
 >
 > Bestandteile:
+> - **Notation (Ergänzung):** Die Folie schreibt $\dim V$; der Index $\mathbb{K}$ macht den Skalarkörper explizit, was bei $\mathbb{C}$ über $\mathbb{R}$ bzw. $\mathbb{C}$ nötig ist.
 > - $\dim\mathbb{K}^n=n$ (Satz 3.13); die kanonische Basis hat $n$ Elemente.
 > - Jeder Untervektorraum eines endlichdimensionalen Raums ist endlichdimensional (Satz 3.16), und für $U\subseteq V$ gilt $\dim U\le\dim V$, mit Gleichheit genau dann, wenn $U=V$ (Satz 3.17).
 > - Für Untervektorräume $U,W$ gilt die Dimensionsformel
@@ -89,4 +90,4 @@ Die Dimension zählt die **unabhängigen Richtungen** eines Raums — genauer: w
 - Braucht: [[Basis]], [[Vektorraum]], [[Untervektorraum]]
 - Führt zu: [[Rang]], [[Rangsatz]], [[Koordinaten bezüglich einer Basis]]
 - Karte: [[Lineare Algebra]]
-- In Sisyphus: noch nichts
+- In Sisyphus: `ws26/MafI1/Vorlesungen/VL09_der-dimensionsbegriff.pdf`

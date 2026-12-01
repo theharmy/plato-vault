@@ -10,7 +10,7 @@ leads_to: ["[[Erzeugendensystem]]", "[[Basis]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL08 (WS26/27) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL08 (WS26/27)
 
 # Spann
 
@@ -36,7 +36,7 @@ leads_to: ["[[Erzeugendensystem]]", "[[Basis]]"]
 >
 > Bestandteile:
 > - Satz 3.3: $L(\mathbf{v}_1,\dots,\mathbf{v}_r)$ ist ein Untervektorraum von $V$
-> - $\operatorname{span}(S)$ ist der kleinste Untervektorraum von $V$, der $S$ enthält: jeder Unterraum mit $S$ enthält nach (U2) und (U3) alle Linearkombinationen
+> - $\operatorname{span}(S)$ ist der kleinste Untervektorraum von $V$, der $S$ enthält (Ergänzung): jeder Unterraum mit $S$ enthält nach (U2) und (U3) alle Linearkombinationen
 > - $S \subseteq \operatorname{span}(S)$, und $\operatorname{span}(S) = \operatorname{span}(\operatorname{span}(S))$
 
 > [!info] Varianten
@@ -88,4 +88,4 @@ Der Spann ist die kleinste Bühne, auf der eine Menge spielen kann: Man gibt Vek
 - Braucht: [[Linearkombination]], [[Untervektorraum]]
 - Führt zu: [[Erzeugendensystem]], [[Basis]], [[Lineare Unabhängigkeit]]
 - Notation: [[span]]
-- In Sisyphus: — (VL08 im WS25/26, Deck `VL08 (WS26/27)`)
+- In Sisyphus: `ws26/MafI1/Vorlesungen/VL08_lineare-unabhaengigkeit.pdf`

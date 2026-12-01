@@ -10,7 +10,7 @@ leads_to: ["[[Spann]]", "[[Lineare Unabhängigkeit]]"]
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL08 (WS26/27) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL08 (WS26/27)
 
 # Linearkombination
 
@@ -81,4 +81,4 @@ Eine Linearkombination ist ein Rezept mit zwei Zutaten: Vektoren, die vorgegeben
 
 - Braucht: [[Vektorraum]], [[Vektor]]
 - Führt zu: [[Spann]], [[Lineare Unabhängigkeit]], [[Basis]]
-- In Sisyphus: — (VL08 im WS25/26, Deck `VL08 (WS26/27)`)
+- In Sisyphus: `ws26/MafI1/Vorlesungen/VL08_lineare-unabhaengigkeit.pdf`

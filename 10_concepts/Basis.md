@@ -10,7 +10,7 @@ leads_to: ["[[Dimension]]", "[[Koordinaten bezüglich einer Basis]]", "[[Austaus
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 VL08 (WS26/27) (in WS26 noch nicht gehalten)
+> Quelle: MafI1 VL08 (WS26/27)
 
 # Basis
 
@@ -28,14 +28,14 @@ leads_to: ["[[Dimension]]", "[[Koordinaten bezüglich einer Basis]]", "[[Austaus
 > [!abstract] Basis — Def 3.6
 > Sei $V$ ein Vektorraum über $\mathbb{K}$. Ein $n$-Tupel $(\mathbf{b}_1,\dots,\mathbf{b}_n)$ von Vektoren in $V$ heißt **Basis** von $V$, wenn es linear unabhängig ist und
 > $$
-> \operatorname{span}(\mathbf{b}_1,\dots,\mathbf{b}_n)=V
+> L(\mathbf{b}_1,\dots,\mathbf{b}_n)=V
 > $$
-> gilt.
+> gilt. Die Folie schreibt hier $L(\cdot)$; gleichbedeutend ist $\operatorname{span}(\cdot)$ (Def 3.2).
 >
 > Bestandteile:
 > - **Eindeutigkeit (Satz 3.7):** Ist $(\mathbf{b}_1,\dots,\mathbf{b}_n)$ eine Basis von $V$, so gibt es zu jedem $\mathbf{v}\in V$ genau ein $(\lambda_1,\dots,\lambda_n)\in\mathbb{K}^n$ mit $\mathbf{v}=\lambda_1\mathbf{b}_1+\dots+\lambda_n\mathbf{b}_n$.
 > - **Tupel, nicht Menge:** Die Reihenfolge gehört zur Basis. Als Menge geschrieben ändert sie die Basiseigenschaft nicht, wohl aber die Koordinaten.
-> - **Endlichkeit:** $n$ ist eine natürliche Zahl; ein Raum ohne solche endliche Basis heißt unendlichdimensional.
+> - **Endlichkeit:** $n$ ist eine natürliche Zahl; ein Raum ohne solche endliche Basis heißt unendlichdimensional (Ergänzung, VL09 Def 3.15).
 
 ## Bild
 
@@ -90,4 +90,4 @@ Eine Basis ist das **Gleichgewicht** zwischen zwei Fehlern: zu wenige Vektoren, 
 - Führt zu: [[Dimension]], [[Koordinaten bezüglich einer Basis]], [[Basiswechsel]], [[Austauschsatz]]
 - Beispiel: [[Zwei Vektoren als Basis]]
 - Karte: [[Lineare Algebra]]
-- In Sisyphus: noch nichts
+- In Sisyphus: `ws26/MafI1/Vorlesungen/VL08_lineare-unabhaengigkeit.pdf`
