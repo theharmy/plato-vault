@@ -59,7 +59,8 @@ leads_to: []
 - [[UE03]] — Relationen, Induktion, Beweistechniken
 - [[UE04]] — Vektorräume, Untervektorräume, Produkträume
 - UE05 — Scan einer bearbeiteten Abgabe (keine Aufgaben extrahierbar)
-- UE06–UE07 — Lineare Algebra *(folgen)*
+- [[UE06]] — Basis, Dimension, Homomorphismen
+- [[UE07]] — Kern, Bild, Darstellungsmatrix
 
 ## Verknüpfungen
 
