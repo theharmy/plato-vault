@@ -54,13 +54,13 @@ leads_to: []
 
 ## Blätter
 
-- [[UE01]] — Mengen, Potenzmenge, Mächtigkeit
-- [[UE02]] — Abbildungen, Injektivität, Wahrheitstafeln
-- [[UE03]] — Relationen, Induktion, Beweistechniken
-- [[UE04]] — Vektorräume, Untervektorräume, Produkträume
+- [[MafI1 UE01]] — Mengen, Potenzmenge, Mächtigkeit
+- [[MafI1 UE02]] — Abbildungen, Injektivität, Wahrheitstafeln
+- [[MafI1 UE03]] — Relationen, Induktion, Beweistechniken
+- [[MafI1 UE04]] — Vektorräume, Untervektorräume, Produkträume
 - UE05 — Scan einer bearbeiteten Abgabe (keine Aufgaben extrahierbar)
-- [[UE06]] — Basis, Dimension, Homomorphismen
-- [[UE07]] — Kern, Bild, Darstellungsmatrix
+- [[MafI1 UE06]] — Basis, Dimension, Homomorphismen
+- [[MafI1 UE07]] — Kern, Bild, Darstellungsmatrix
 
 ## Verknüpfungen
 

@@ -1,5 +1,5 @@
 ---
-title: "UE01"
+title: "MafI1 UE01"
 aliases: ["Übungsblatt 01", "MafI1 UE01", "Blatt 1"]
 tags: [math/linalg, uebung]
 status: draft
@@ -127,5 +127,5 @@ leads_to: []
 ## Verknüpfungen
 
 - Braucht: [[Menge]], [[Mengenoperation]], [[Potenzmenge]], [[Kartesisches Produkt]], [[Mächtigkeit]]
-- Nächstes Blatt: [[UE02]]
+- Nächstes Blatt: [[MafI1 UE02]]
 - In Sisyphus: `ws26/MafI1/Uebungen/UE01.pdf`

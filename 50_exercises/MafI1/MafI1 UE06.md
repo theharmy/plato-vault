@@ -1,5 +1,5 @@
 ---
-title: "UE06"
+title: "MafI1 UE06"
 aliases: ["Übungsblatt 06", "MafI1 UE06", "Blatt 6"]
 tags: [math/linalg, uebung]
 status: draft
@@ -108,5 +108,5 @@ leads_to: []
 ## Verknüpfungen
 
 - Braucht: [[Basis]], [[Dimension]], [[Untervektorraum]], [[Lineare Abbildung]], [[Rangsatz]]
-- Vorher: UE05 (Scan) · Nächstes: [[UE07]]
+- Vorher: UE05 (Scan) · Nächstes: [[MafI1 UE07]]
 - In Sisyphus: `ws26/MafI1/Uebungen/UE06.pdf`

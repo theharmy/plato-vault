@@ -1,5 +1,5 @@
 ---
-title: "UE02"
+title: "MafI1 UE02"
 aliases: ["Übungsblatt 02", "MafI1 UE02", "Blatt 2"]
 tags: [math/linalg, uebung]
 status: draft
@@ -131,5 +131,5 @@ leads_to: []
 ## Verknüpfungen
 
 - Braucht: [[Abbildung]], [[Injektiv]], [[Surjektiv]], [[Bijektiv]], [[Bild und Urbild]], [[Wahrheitstabelle]]
-- Vorher: [[UE01]] · Nächstes: UE03 (folgt)
+- Vorher: [[MafI1 UE01]] · Nächstes: UE03 (folgt)
 - In Sisyphus: `ws26/MafI1/Uebungen/UE02.pdf`

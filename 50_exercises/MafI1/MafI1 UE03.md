@@ -1,5 +1,5 @@
 ---
-title: "UE03"
+title: "MafI1 UE03"
 aliases: ["Übungsblatt 03", "MafI1 UE03", "Blatt 3"]
 tags: [math/linalg, uebung]
 status: draft
@@ -128,5 +128,5 @@ leads_to: []
 ## Verknüpfungen
 
 - Braucht: [[Äquivalenzrelation]], [[Ordnungsrelation]], [[Vollständige Induktion]], [[Kontraposition]], [[Ringschluss]], [[Widerspruchsbeweis]]
-- Vorher: [[UE02]] · Nächstes: [[UE04]]
+- Vorher: [[MafI1 UE02]] · Nächstes: [[MafI1 UE04]]
 - In Sisyphus: `ws26/MafI1/Uebungen/UE03.pdf`

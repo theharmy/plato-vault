@@ -1,5 +1,5 @@
 ---
-title: "UE04"
+title: "MafI1 UE04"
 aliases: ["Übungsblatt 04", "MafI1 UE04", "Blatt 4"]
 tags: [math/linalg, uebung]
 status: draft
@@ -112,5 +112,5 @@ leads_to: []
 ## Verknüpfungen
 
 - Braucht: [[Vektorraum]], [[Untervektorraum]], [[Lineare Abbildung]]
-- Vorher: [[UE03]] · Nächstes: UE05 (Scan) · UE06 (folgt)
+- Vorher: [[MafI1 UE03]] · Nächstes: UE05 (Scan) · UE06 (folgt)
 - In Sisyphus: `ws26/MafI1/Uebungen/UE04.pdf`
