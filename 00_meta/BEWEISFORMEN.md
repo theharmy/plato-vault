@@ -60,6 +60,13 @@ Lies die Behauptung von **außen nach innen**:
 
 Der Rest ist Handwerk.
 
+## Notation
+
+- Übernimm die Notation der Aufgabe: additiv ($+$, $0$, $-a$) oder multiplikativ ($\circ$, $e$, $a^{-1}$).
+- Wechselst du die Notation, sage es **vorher** in einem Satz und übersetze einmal.
+- Innerhalb eines Beweises wird nicht gemischt: $e+e'$ ist in einer additiven Gruppe kein gültiger Schritt.
+- Warum: Die Struktur ist invariant, die Symbole sind Konvention. Gemischte Symbole suggerieren einen Unterschied, der nicht existiert, und kosten in der Korrektur Punkte.
+
 ## Schreiben in der Abgabe
 
 Eine Gleichungskette mit Begründungsspalte ist kein Luxus, sondern die Punktequelle:

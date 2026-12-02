@@ -19,7 +19,7 @@ leads_to: ["[[Ring]]", "[[Körper]]", "[[Vektorraum]]"]
 ## Lesen & Schreiben
 
 - Liest man: „$G$ ist eine Gruppe unter $\ast$“, „die Gruppe $(G,\ast)$“, „abelsch“ für kommutativ
-- Symbole: $(G,\ast)$ · neutrales Element $e$ oder $1$ · Inverses $a^{-1}$ · additiv: $0$ und $-a$
+- Symbole: $(G,\ast)$ | **neutrales Element** $e$ oder $1$ | Inverses $a^{-1}$ | **additiv**: $0$ und $-a$
 - Englisch: group; abelian group
 - Nicht verwechseln mit: [[Ring]] — dort kommen eine zweite Verknüpfung und Distributivität hinzu
 
@@ -40,6 +40,15 @@ leads_to: ["[[Ring]]", "[[Körper]]", "[[Vektorraum]]"]
 
 > [!info] Anbindung an VL07
 > In VL07 sind (K1)–(K4) genau die Axiome dafür, dass $(K,+)$ eine abelsche Gruppe ist: (K1) Assoziativität, (K2) Kommutativität, (K3) neutrales Element $0$, (K4) inverses Element $-a$. Die Gruppenaxiome ohne (K2) beschreiben eine beliebige Gruppe; (K2) macht sie abelsch.
+
+> [!info] Notation
+> | Rolle | additiv | multiplikativ |
+> |---|---|---|
+> | Verknüpfung | $a+b$ | $a\circ b$ |
+> | neutral | $0$ | $e$ |
+> | invers | $-a$ | $a^{-1}$ |
+>
+> VL07 schreibt additiv ($0$, $-a$, K1–K4). Die Gruppenaxiome G1–G4 sind in beiden Schreibweisen dieselben; die Struktur ist invariant, nur die Symbole wechseln. Siehe [[Notation]].
 
 ## Bild
 

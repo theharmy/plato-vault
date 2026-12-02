@@ -24,63 +24,71 @@ leads_to: []
 > **(b)** Zeigen Sie, dass für jedes Element $a\in M$ das inverse Element $-a\in M$ eindeutig ist.
 > Hinweis: Nehmen Sie zwei Elemente, die die Eigenschaft erfüllen, und zeigen Sie deren Gleichheit.
 
+### Notation
+
+> [!info] Additiv, wie in der Aufgabe
+> Die Aufgabe schreibt $(M,+)$: Verknüpfung $+$, neutral $0$, invers $-a$. Dieselbe Rechnung in multiplikativer Notation benutzt $\circ$, $e$, $a^{-1}$ — die Struktur ist identisch, nur die Symbole wechseln. Innerhalb eines Beweises wird nicht gemischt.
+
 ### Zu zeigen
 
 **„Eindeutig“ heißt „höchstens ein“.** Die Existenz ist Axiom, nicht Behauptung.
 
-- (a) Für alle $e,e'\in M$: sind $e$ und $e'$ neutral, so ist $e=e'$.
+- (a) Für alle $0,0'\in M$: sind $0$ und $0'$ neutral, so ist $0=0'$.
 - (b) Für alle $a,b,c\in M$: sind $b$ und $c$ invers zu $a$, so ist $b=c$.
 
 ### Vorwissen
 
-- Neutrales Element: $x+e=e+x=x$ für **alle** $x\in M$.
-- Inverses Element zu $a$: $a+b=b+a=e$.
+- Neutrales Element: $x+0=0+x=x$ für **alle** $x\in M$.
+- Inverses Element zu $a$: $a+b=b+a=0$.
 - Assoziativität: $(x+y)+z=x+(y+z)$.
-- → [[Gruppe]]
+- → [[Gruppe]] · [[Notation]]
 
 ### Beweisform
 
 Eindeutigkeit ⇒ **zwei Kandidaten annehmen, Gleichheit zeigen**. Das ist kein Zirkelschluss: „höchstens ein“ *ist* die Allaussage über zwei Kandidaten. Der einzige Weg, zwei Elemente zu vergleichen, ist, sie mit dem neutralen Element zu verbinden und die Inverseigenschaft einzusetzen.
 
 > [!example]- Lösung (a)
-> Seien $e,e'$ neutral. Dann
+> Seien $0,0'$ neutral. Dann
 > $$
 > \begin{aligned}
-> e &= e+e' && e' \text{ ist neutral, angewandt auf } x=e\\
->   &= e' && e \text{ ist neutral, angewandt auf } x=e'.
+> 0 &= 0+0' && 0' \text{ ist neutral, angewandt auf } x=0\\
+>   &= 0' && 0 \text{ ist neutral, angewandt auf } x=0'.
 > \end{aligned}
 > $$
-> Also $e=e'$. $\square$
+> Also $0=0'$. $\square$
 
 > [!info]- Warum darf ich das?
-> - $e=e+e'$: Die Neutralität von $e'$ gilt für **jedes** $x$, also auch für $x=e$. Das ist keine Annahme über $e$, sondern eine Einsetzung in eine Allaussage.
-> - $e+e'=e'$: dasselbe mit $e$ und $x=e'$.
-> - Es wird **nicht** benutzt, dass $e$ oder $e'$ „das“ neutrale Element ist — genau das soll ja gezeigt werden.
+> - $0=0+0'$: Die Neutralität von $0'$ gilt für **jedes** $x$, also auch für $x=0$. Das ist keine Annahme über $0$, sondern eine Einsetzung in eine Allaussage.
+> - $0+0'=0'$: dasselbe mit $0$ und $x=0'$.
+> - Es wird **nicht** benutzt, dass $0$ oder $0'$ „das“ neutrale Element ist — genau das soll ja gezeigt werden.
+> - Das Symbol $0$ ist Konvention, kein Beweis. Man könnte genauso $e$ schreiben.
 
 > [!example]- Lösung (b)
 > Seien $b,c$ invers zu $a$, also
-> $$ b+a=a+b=e \quad\text{und}\quad c+a=a+c=e. $$
+> $$ b+a=a+b=0 \quad\text{und}\quad c+a=a+c=0. $$
 > Dann
 > $$
 > \begin{aligned}
-> b &= b+e && \text{neutral (G3)}\\
->   &= b+(a+c) && a+c=e \text{ einsetzen}\\
+> b &= b+0 && \text{neutral (G3)}\\
+>   &= b+(a+c) && a+c=0 \text{ einsetzen}\\
 >   &= (b+a)+c && \text{Assoziativität (G1)}\\
->   &= e+c && b+a=e \text{ einsetzen}\\
+>   &= 0+c && b+a=0 \text{ einsetzen}\\
 >   &= c && \text{neutral (G3)}.
 > \end{aligned}
 > $$
 > Also $b=c$. $\square$
+>
+> **Multiplikativ** ist es dieselbe Kette: $b=b\circ e=b\circ(a\circ c)=(b\circ a)\circ c=e\circ c=c$.
 
 > [!info]- Warum darf ich das?
 > - **Warum $b,c$ annehmen?** Die Behauptung ist „für alle $b,c$: wenn beide invers sind, dann gleich“. Genau das schreibt man hin.
-> - **Warum $b+e$?** $e$ ist neutral, also $b+e=b$ für jedes $b$ (G3).
-> - **Warum $b+(a+c)$?** Weil $a+c=e$ nach Voraussetzung; Einsetzen in eine Summe ist erlaubt, weil $+$ eine Funktion ist.
+> - **Warum $b+0$?** $0$ ist neutral, also $b+0=b$ für jedes $b$ (G3).
+> - **Warum $b+(a+c)$?** Weil $a+c=0$ nach Voraussetzung; Einsetzen in eine Summe ist erlaubt, weil $+$ eine Funktion ist.
 > - **Warum Klammern verschieben?** Genau das ist Assoziativität (G1).
 > - **Warum reicht $b=c$?** $b,c$ waren **beliebige** Inverse. Also kann es nicht zwei verschiedene geben.
 
 > [!failure] Typischer Fehler
-> Nur $a+b=e$ benutzen und $b+a=e$ vergessen. In einer nicht-abelschen Gruppe braucht man beide Seiten; hier ist die Gruppe abelsch, aber sauber ist die vollständige Inverseigenschaft. Zweiter Fehler: „Es gibt nur ein neutrales Element, weil es 0 heißt“ — das ist die Behauptung, nicht der Beweis.
+> Nur $a+b=0$ benutzen und $b+a=0$ vergessen. In einer nicht-abelschen Gruppe braucht man beide Seiten; hier ist die Gruppe abelsch, aber sauber ist die vollständige Inverseigenschaft. Zweiter Fehler: „Es gibt nur ein neutrales Element, weil es 0 heißt“ — das ist die Behauptung, nicht der Beweis.
 
 **Prüfer-Checkliste:** Kandidaten benannt · beide Inverseigenschaften verwendet · Assoziativität zitiert · neutral zitiert · Schluss „also eindeutig“ formuliert.
 

@@ -24,6 +24,21 @@ source: "MafI1 VL01–07 / Logik-Skript / WRUMS / DAP1"
 4. **$g \circ f$** — rechts steht zuerst: $(g \circ f)(x) = g(f(x))$.
 5. **$[\mathbf{v}]_B$** — das ist **nicht** der Vektor, sondern seine Koordinaten. Der Vektor lebt in $V$, der Koordinatenvektor in $\mathbb{K}^n$.
 
+## 0. Gruppennotation — additiv vs. multiplikativ
+
+Dieselben Axiome G1–G4, andere Symbole. **Additiv** ist Standard für abelsche Gruppen und Vektorräume; **multiplikativ** für allgemeine Gruppen, $S^1$ und wenn die Verknüpfung Hintereinanderausführung ist.
+
+| Rolle | additiv | multiplikativ |
+|---|---|---|
+| Verknüpfung | $a+b$ | $a\circ b$ |
+| neutral | $0$ | $e$ (oder $1$) |
+| invers | $-a$ | $a^{-1}$ |
+| $n$-fach | $na$ | $a^n$ |
+| typisch für | $(K,+)$, Vektorräume | allgemeine Gruppen, $S^1$, Komposition |
+
+> [!warning] Regel
+> Notation der Aufgabe übernehmen. Wer wechselt, sagt es in **einem Satz** und übersetzt einmal. Innerhalb eines Beweises wird nicht gemischt — $e+e'$ ist in einer additiven Gruppe kein gültiger Zwischenschritt.
+
 ## 1. Grundzeichen — Logik und Mengen
 
 | Symbol | Liest man | Bedeutung | Falle |

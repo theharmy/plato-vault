@@ -131,6 +131,7 @@ Prüfstufen:
 
 Jede Aufgabenlösung folgt dem Schema in [[Beweisformen]]:
 
+0. **Notation** — die der Aufgabe; ein Wechsel wird in einem Satz angesagt und übersetzt.
 1. **Aufgabe** wörtlich.
 2. **Zu zeigen** — formale Übersetzung („eindeutig“ ⇒ zwei Kandidaten, „bijektiv“ ⇒ injektiv + surjektiv).
 3. **Vorwissen** — Definitionen und Axiomnummern, verlinkt.
