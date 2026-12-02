@@ -127,7 +127,21 @@ Prüfstufen:
 | `[!info]` | Kontext, Einordnung |
 | `[!hint]` | Eselsbrücke |
 
-## 10. Quellen
+## 10. Lösungsformat (Übungen)
+
+Jede Aufgabenlösung folgt dem Schema in [[Beweisformen]]:
+
+1. **Aufgabe** wörtlich.
+2. **Zu zeigen** — formale Übersetzung („eindeutig“ ⇒ zwei Kandidaten, „bijektiv“ ⇒ injektiv + surjektiv).
+3. **Vorwissen** — Definitionen und Axiomnummern, verlinkt.
+4. **Beweisform** — warum diese Figur aus der Behauptung folgt.
+5. **Lösung** — Schrittkette, jede Zeile mit Begründung.
+6. **Warum darf ich das?** — Berechtigung der nicht-trivialen Schritte.
+7. **Prüfer-Checkliste** und **typischer Fehler**.
+
+Kurzfassungen sind erlaubt, aber nicht in `50_exercises/`.
+
+## 11. Quellen
 
 - Jede Notiz hat `source`. Vorlesung vor Buch vor Web. Siehe `SOURCES.md`.
 - Definitionen **nie** aus Wikipedia. Web ist für Beispiele und Intuition erlaubt, mit Link.

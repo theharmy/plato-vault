@@ -5,53 +5,127 @@ tags: [math/linalg, uebung]
 status: draft
 source: "MafI1 Übungsblatt 05 (WS26/27)"
 sisyphus: "ws26/MafI1/Uebungen/UE05.pdf"
-requires: ["[[Gruppe]]", "[[Körper]]", "[[Bijektiv]]", "[[Komplexe Zahlen]]"]
+requires: ["[[Gruppe]]", "[[Körper]]", "[[Bijektiv]]", "[[Komplexe Zahlen]]", "[[Beweisformen]]"]
 leads_to: []
 ---
 
 > [!warning]- Ungeprüft · draft
-> Quelle: MafI1 Übungsblatt 05 (WS26/27). Lösungen sind eigene Rechnungen, keine offizielle Musterlösung.
+> Quelle: MafI1 Übungsblatt 05 (WS26/27). Lösungen sind eigene Rechnungen, keine offizielle Musterlösung. Jede Zeile nennt ihre Berechtigung; das Schema steht in [[Beweisformen]].
 
 # Übungsblatt 05 — Gruppen und Körper
 
-**Worum es geht.** Die Gruppenaxiome einmal wirklich benutzen: Eindeutigkeit, Verknüpfungstafel, Translation, Körperidentitäten und die Einheitskreisgruppe. Das Blatt ist die Brücke von [[Gruppe]] und [[Körper]] zu den Vektorraum-Axiomen.
+**Worum es geht.** Die Gruppen- und Körperaxiome nicht nur kennen, sondern **benutzen**: Eindeutigkeit, Verknüpfungstafel, Translation, Vorzeichenregeln, Einheitskreis. Das Blatt ist die Brücke von [[Gruppe]] und [[Körper]] zu den Vektorraum-Axiomen.
 
 ## Aufgabe 1 — Neutrales und Inverses sind eindeutig
 
 > [!question] Aufgabe 1
-> Sei $(M,+)$ eine abelsche Gruppe. (a) Zeige, dass das neutrale Element eindeutig ist. (b) Zeige, dass zu jedem $a$ das inverse Element eindeutig ist.
+> Sei $(M,+)$ eine abelsche Gruppe.
+> **(a)** Zeigen Sie, dass das neutrale Element $0\in M$ eindeutig ist.
+> **(b)** Zeigen Sie, dass für jedes Element $a\in M$ das inverse Element $-a\in M$ eindeutig ist.
+> Hinweis: Nehmen Sie zwei Elemente, die die Eigenschaft erfüllen, und zeigen Sie deren Gleichheit.
 
-> [!example]- Lösung
-> **(a)** Seien $0$ und $0'$ neutral. Dann
-> $$ 0 = 0 + 0' = 0', $$
-> wobei das erste Gleichheitszeichen $0'$ neutral und das zweite $0$ neutral benutzt.
->
-> **(b)** Seien $b,c$ invers zu $a$. Dann
-> $$ b = b+0 = b+(a+c) = (b+a)+c = 0+c = c. $$
-> Benutzt: neutrales Element, $c$ invers zu $a$, Assoziativität, $b$ invers zu $a$, neutrales Element.
->
-> **Muster:** Zwei Kandidaten annehmen, mit dem neutralen Element verbinden, Assoziativität dazwischen, Inverse kürzen. Mehr braucht es nie.
+### Zu zeigen
 
-**Vertiefung:** [[Gruppe]] · [[Beweis]]
+**„Eindeutig“ heißt „höchstens ein“.** Die Existenz ist Axiom, nicht Behauptung.
+
+- (a) Für alle $e,e'\in M$: sind $e$ und $e'$ neutral, so ist $e=e'$.
+- (b) Für alle $a,b,c\in M$: sind $b$ und $c$ invers zu $a$, so ist $b=c$.
+
+### Vorwissen
+
+- Neutrales Element: $x+e=e+x=x$ für **alle** $x\in M$.
+- Inverses Element zu $a$: $a+b=b+a=e$.
+- Assoziativität: $(x+y)+z=x+(y+z)$.
+- → [[Gruppe]]
+
+### Beweisform
+
+Eindeutigkeit ⇒ **zwei Kandidaten annehmen, Gleichheit zeigen**. Das ist kein Zirkelschluss: „höchstens ein“ *ist* die Allaussage über zwei Kandidaten. Der einzige Weg, zwei Elemente zu vergleichen, ist, sie mit dem neutralen Element zu verbinden und die Inverseigenschaft einzusetzen.
+
+> [!example]- Lösung (a)
+> Seien $e,e'$ neutral. Dann
+> $$
+> \begin{aligned}
+> e &= e+e' && e' \text{ ist neutral, angewandt auf } x=e\\
+>   &= e' && e \text{ ist neutral, angewandt auf } x=e'.
+> \end{aligned}
+> $$
+> Also $e=e'$. $\square$
+
+> [!info]- Warum darf ich das?
+> - $e=e+e'$: Die Neutralität von $e'$ gilt für **jedes** $x$, also auch für $x=e$. Das ist keine Annahme über $e$, sondern eine Einsetzung in eine Allaussage.
+> - $e+e'=e'$: dasselbe mit $e$ und $x=e'$.
+> - Es wird **nicht** benutzt, dass $e$ oder $e'$ „das“ neutrale Element ist — genau das soll ja gezeigt werden.
+
+> [!example]- Lösung (b)
+> Seien $b,c$ invers zu $a$, also
+> $$ b+a=a+b=e \quad\text{und}\quad c+a=a+c=e. $$
+> Dann
+> $$
+> \begin{aligned}
+> b &= b+e && \text{neutral (G3)}\\
+>   &= b+(a+c) && a+c=e \text{ einsetzen}\\
+>   &= (b+a)+c && \text{Assoziativität (G1)}\\
+>   &= e+c && b+a=e \text{ einsetzen}\\
+>   &= c && \text{neutral (G3)}.
+> \end{aligned}
+> $$
+> Also $b=c$. $\square$
+
+> [!info]- Warum darf ich das?
+> - **Warum $b,c$ annehmen?** Die Behauptung ist „für alle $b,c$: wenn beide invers sind, dann gleich“. Genau das schreibt man hin.
+> - **Warum $b+e$?** $e$ ist neutral, also $b+e=b$ für jedes $b$ (G3).
+> - **Warum $b+(a+c)$?** Weil $a+c=e$ nach Voraussetzung; Einsetzen in eine Summe ist erlaubt, weil $+$ eine Funktion ist.
+> - **Warum Klammern verschieben?** Genau das ist Assoziativität (G1).
+> - **Warum reicht $b=c$?** $b,c$ waren **beliebige** Inverse. Also kann es nicht zwei verschiedene geben.
+
+> [!failure] Typischer Fehler
+> Nur $a+b=e$ benutzen und $b+a=e$ vergessen. In einer nicht-abelschen Gruppe braucht man beide Seiten; hier ist die Gruppe abelsch, aber sauber ist die vollständige Inverseigenschaft. Zweiter Fehler: „Es gibt nur ein neutrales Element, weil es 0 heißt“ — das ist die Behauptung, nicht der Beweis.
+
+**Prüfer-Checkliste:** Kandidaten benannt · beide Inverseigenschaften verwendet · Assoziativität zitiert · neutral zitiert · Schluss „also eindeutig“ formuliert.
+
+**Vertiefung:** [[Gruppe]] · [[Beweisformen]]
 
 ## Aufgabe 2 — Verknüpfungstafel
 
 > [!question] Aufgabe 2
-> $M=\{a,b,c,x,y,z\}$. Die Tafel ist auf genau eine Weise vervollständigbar. Ergänze sie und begründe die Eindeutigkeit.
+> $M=\{a,b,c,x,y,z\}$. Die Tafel lässt sich auf genau eine Weise vervollständigen. Ergänze sie und begründe die Eindeutigkeit.
+
+### Zu zeigen
+
+1. Es gibt genau eine vollständige Tafel, die die Vorgaben enthält und die Gruppenaxiome erfüllt.
+2. Die Einträge sind **erzwungen**, nicht geraten.
+
+### Vorwissen
+
+- Jede Zeile/Spalte einer Gruppentafel ist eine **Permutation** der Elemente: Aus $g\circ x=g\circ y$ folgt $x=y$ (links kürzen mit $g^{-1}$). Also kommt in einer Zeile kein Element doppelt vor; bei endlich vielen Elementen kommt jedes genau einmal vor.
+- $g^2=g\Rightarrow g=e$: von links mit $g^{-1}$ multiplizieren.
+- → [[Gruppe]]
+
+### Beweisform
+
+Strukturelles Puzzle: Aus den Vorgaben die Gruppenstruktur **erzwingen**, dann die restlichen Zellen über das Lateinische Quadrat füllen.
 
 > [!example]- Lösung — Schritt 1: neutrales Element
-> Es ist $a\circ a=a$. In einer Gruppe folgt aus $g^2=g$ sofort $g=e$: Multipliziere von links mit $g^{-1}$. Also ist $a$ das neutrale Element, und Zeile/Spalte $a$ sind die Kopfzeile.
+> Es ist $a\circ a=a$. Multipliziere von links mit $a^{-1}$:
+> $$ a^{-1}\circ(a\circ a)=a^{-1}\circ a \;\Rightarrow\; (a^{-1}\circ a)\circ a=e \;\Rightarrow\; e\circ a=e \;\Rightarrow\; a=e. $$
+> Also ist $a$ neutral, und Zeile/Spalte $a$ sind die Kopfzeile.
 
-> [!example]- Lösung — Schritt 2: Struktur
-> Aus den Vorgaben:
+> [!info]- Warum darf ich das?
+> - Von links multiplizieren ist erlaubt, weil jedes Element ein Inverses hat (G4).
+> - Die Klammerung ändert sich nur per Assoziativität (G1).
+> - $a^{-1}\circ a=e$ ist die Definition des Inversen; $e\circ a=a$ die des neutralen Elements.
+>
+> Das ist der Standardtrick: **Idempotenz ⇒ neutral**. Er funktioniert in jeder Gruppe.
+
+> [!example]- Lösung — Schritt 2: Struktur erzwingen
 > - $b\circ b=c$, also $c=b^2$.
 > - $z\circ z=a=e$, also $z^2=e$; ebenso $x^2=e$.
-> - $b\circ y=z$ und $c\circ z=y$, also $y=b^{-1}z$ und $b^2z=b^{-1}z$. Kürzen von $z$ liefert $b^3=e$.
+> - $b\circ y=z$ liefert $y=b^{-1}z$.
+> - $c\circ z=y$ liefert $b^2z=b^{-1}z$. Rechts mit $z^{-1}$ kürzen: $b^2=b^{-1}$, also $b^3=e$.
+> - Damit ist $b^{-1}=b^2=c$ und $y=cz$.
 >
-> Damit ist $b^{-1}=b^2=c$ und $y=cz$. Die übrigen Zellen sind durch das **lateinische Quadrat** (jede Zeile und jede Spalte enthält jedes Element genau einmal) eindeutig bestimmt: In jeder leeren Zelle bleibt genau ein Kandidat.
->
-> Die entstehende Tafel ist die von $S_3$ mit
-> $$ a=e,\quad b=(123),\quad c=(132),\quad z=(12),\quad y=(23),\quad x=(13). $$
+> Die Untergruppe $\{e,b,b^2\}$ steht fest; $z$ und $x$ haben Ordnung 2. Die restlichen Zellen sind durch das Lateinische Quadrat eindeutig: In jeder Zeile/Spalte bleibt für eine leere Zelle genau ein Kandidat.
 
 > [!example]- Lösung — vollständige Tafel
 > | $\circ$ | $a$ | $b$ | $c$ | $x$ | $y$ | $z$ |
@@ -63,88 +137,168 @@ leads_to: []
 > | **$y$** | $y$ | $x$ | $z$ | $b$ | $a$ | $c$ |
 > | **$z$** | $z$ | $y$ | $x$ | $c$ | $b$ | $a$ |
 >
-> Probe an den Vorgaben: $b\circ b=c$, $b\circ y=z$, $c\circ z=y$, $x\circ x=a$, $x\circ y=c$, $y\circ x=b$, $z\circ b=y$, $z\circ z=a$. Alle stimmen.
+> Probe an allen Vorgaben: $b\circ b=c$, $b\circ y=z$, $c\circ z=y$, $x\circ x=a$, $x\circ y=c$, $y\circ x=b$, $z\circ b=y$, $z\circ z=a$. ✓
 >
-> **Eindeutigkeit:** $a$ ist erzwungen neutral, $b^2=c$ und $b^3=e$ sind erzwungen, damit auch $y=cz$. Jede weitere Zelle ist die einzige, die die Zeilen-/Spaltenbedingung noch zulässt.
+> Die Tafel ist die von $S_3$ mit $a=e$, $b=(123)$, $c=(132)$, $z=(12)$, $y=(23)$, $x=(13)$.
 
-**Vertiefung:** [[Gruppe]] · [[Vollständige Induktion]] (für $b^3=e$ nicht nötig, aber verwandt)
+> [!info]- Warum ist das eindeutig?
+> Jede Zeile ist eine Permutation (Kürzungsregel). Sobald $a=e$, $b^3=e$ und $y=cz$ erzwungen sind, hat jede leere Zelle höchstens einen Kandidaten. Es gibt also keinen Freiheitsgrad — die Tafel ist nicht „eine mögliche“, sondern die einzige.
+
+> [!failure] Typischer Fehler
+> Zellen nach Gefühl füllen, ohne die Kürzungsregel zu benutzen. Dann ist die Tafel vielleicht konsistent, aber die Eindeutigkeit ist nicht begründet — und genau die gibt Punkte.
+
+**Prüfer-Checkliste:** neutrales Element begründet · $b^3=e$ hergeleitet · Permutationseigenschaft zitiert · alle Vorgaben geprüft · Eindeutigkeit ausgesprochen.
+
+**Vertiefung:** [[Gruppe]] · [[Beweisformen]]
 
 ## Aufgabe 3 — Rechtstranslation ist bijektiv
 
 > [!question] Aufgabe 3
 > Sei $(M,\circ)$ abelsch, $a\in M$, $\lambda_a(x)=x\circ a$. Zeige: $\lambda_a$ ist bijektiv.
 
+### Zu zeigen
+
+$\lambda_a$ ist **injektiv** und **surjektiv** — zwei getrennte Behauptungen.
+
+### Beweisform
+
+„Bijektiv“ zerlegt man in die zwei Definitionen. Injektiv: Gleichheit der Bilder annehmen und kürzen. Surjektiv: ein Urbild **konstruieren**.
+
 > [!example]- Lösung
-> **Injektiv:** Sei $\lambda_a(x)=\lambda_a(y)$, also $x\circ a=y\circ a$. Multipliziere von rechts mit $a^{-1}$:
-> $$ x = (x\circ a)\circ a^{-1} = (y\circ a)\circ a^{-1} = y. $$
+> **Injektiv.** Seien $x,y\in M$ mit $\lambda_a(x)=\lambda_a(y)$, also $x\circ a=y\circ a$. Multipliziere von **rechts** mit $a^{-1}$:
+> $$
+> \begin{aligned}
+> x &= x\circ e && \text{neutral}\\
+>   &= x\circ(a\circ a^{-1}) && a\circ a^{-1}=e\\
+>   &= (x\circ a)\circ a^{-1} && \text{Assoziativität}\\
+>   &= (y\circ a)\circ a^{-1} && \lambda_a(x)=\lambda_a(y)\\
+>   &= y\circ(a\circ a^{-1}) && \text{Assoziativität}\\
+>   &= y\circ e && a\circ a^{-1}=e\\
+>   &= y && \text{neutral}.
+> \end{aligned}
+> $$
 >
-> **Surjektiv:** Sei $y\in M$. Setze $x=y\circ a^{-1}$. Dann
-> $$ \lambda_a(x) = (y\circ a^{-1})\circ a = y\circ(a^{-1}\circ a)=y. $$
->
-> Also ist $\lambda_a$ bijektiv. Die Kommutativität wird nicht gebraucht — die Aussage gilt in jeder Gruppe.
->
-> **Muster:** injektiv durch Kürzen, surjektiv durch explizites Urbild.
+> **Surjektiv.** Sei $y\in M$. Setze $x:=y\circ a^{-1}$. Dann
+> $$
+> \lambda_a(x)=(y\circ a^{-1})\circ a=y\circ(a^{-1}\circ a)=y\circ e=y.
+> $$
+> Also ist jedes $y$ im Bild. $\square$
+
+> [!info]- Warum darf ich das?
+> - **Rechts** multiplizieren: Aus $x\circ a=y\circ a$ folgt $x=y$, weil man von rechts mit $a^{-1}$ erweitert. Von links wäre es falsch, denn $a^{-1}\circ(x\circ a)\neq x$ im Allgemeinen.
+> - Das Urbild $x=y\circ a^{-1}$ ist geraten, aber die Rechnung zeigt, dass es funktioniert — Konstruktion ist ein gültiger Existenzbeweis.
+> - Die Kommutativität wird **nirgends** benutzt. Die Aussage gilt in jeder Gruppe; die Aufgabe sagt „abelsch“, aber der Beweis braucht es nicht.
+
+> [!failure] Typischer Fehler
+> Bei der Injektivität von links kürzen. In einer nicht-abelschen Gruppe ist $a\circ x=a\circ y$ die links zu kürzende Gleichung, aber hier steht $x\circ a$ — also **rechts** kürzen.
+
+**Prüfer-Checkliste:** injektiv und surjektiv getrennt · richtige Seite gekürzt · Urbild explizit · beide Male $e$ eingesetzt.
 
 **Vertiefung:** [[Bijektiv]] · [[Gruppe]] · [[Umkehrabbildung]]
 
 ## Aufgabe 4 — Körperidentitäten
 
 > [!question] Aufgabe 4
-> Sei $(K,+,\cdot)$ ein Körper. Beweise für $a,b\in K$:
+> Sei $(K,+,\cdot)$ ein Körper. Beweise:
 > (a) $-a=(-1)a$, (b) $a(-b)=(-a)b=-(ab)$, (c) $-(-a)=a$, (d) $(-a)(-b)=ab$.
 > Nenne alle benutzten Axiome; benutze für (a) nicht Satz 2.24(5).
 
+### Zu zeigen
+
+Jede Gleichheit ist eine Aussage über das **additive Inverse**. Der rote Faden: „$x$ ist das Inverse von $y$“ ist eindeutig (K4), also genügt es, $x+y=0$ zu zeigen.
+
+### Vorwissen
+
+- K3: $a+0=a$; K4: $a+(-a)=0$; K7: $a\cdot 1=a$; K9: $a(b+c)=ab+ac$.
+- $0\cdot a=0$ ist **kein Axiom**, sondern herleitbar.
+- → [[Körper]]
+
 > [!example]- Lösung (a)
-> Es gilt
-> $$ 0 = 0\cdot a = (1+(-1))\cdot a = 1\cdot a + (-1)\cdot a = a + (-1)a, $$
-> mit $0\cdot a=0$, K4 ($1+(-1)=0$), K9 und K7. Also ist $(-1)a$ ein inverses Element zu $a$; da das inverse Element eindeutig ist, folgt $(-1)a=-a$.
+> **Erst $0\cdot a=0$.** Es gilt
+> $$ 0\cdot a=(0+0)\cdot a=0\cdot a+0\cdot a. $$
+> Addiere $-(0\cdot a)$ auf beiden Seiten (K4): $0=0\cdot a$.
 >
-> **Axiome:** K4, K7, K9; dazu $0\cdot a=0$ (aus K3/K9 herleitbar).
+> **Dann:**
+> $$ 0=0\cdot a=(1+(-1))\cdot a=1\cdot a+(-1)a=a+(-1)a, $$
+> mit K4 ($1+(-1)=0$), K9 und K7. Also ist $(-1)a$ invers zu $a$; wegen der Eindeutigkeit des Inversen (K4) folgt $(-1)a=-a$.
+
+> [!info]- Warum darf ich das?
+> - $0\cdot a=0$ **darf** ich nicht einfach zitieren, wenn es nicht bewiesen ist — deshalb der erste Block. Das ist der eigentliche Inhalt der Aufgabe.
+> - Auf beiden Seiten addieren ist erlaubt, weil $+$ eine Verknüpfung ist und jedes Element ein Inverses hat (K4).
+> - „Eindeutigkeit des Inversen“ ist kein neues Axiom, sondern folgt aus K1–K4 (wie in Aufgabe 1).
 
 > [!example]- Lösung (b)
-> $$ a(-b)+ab = a((-b)+b) = a\cdot 0 = 0, $$
-> also $a(-b)=-(ab)$ (Eindeutigkeit des Inversen). Analog
-> $$ (-a)b+ab = ((-a)+a)b = 0\cdot b=0, $$
+> $$
+> a(-b)+ab=a\bigl((-b)+b\bigr)=a\cdot 0=0,
+> $$
+> also $a(-b)=-(ab)$ (Eindeutigkeit). Analog
+> $$
+> (-a)b+ab=\bigl((-a)+a\bigr)b=0\cdot b=0,
+> $$
 > also $(-a)b=-(ab)$.
 
 > [!example]- Lösung (c)
-> $(-a)+a=0$ nach K4. Damit ist $a$ invers zu $-a$; die Eindeutigkeit des Inversen liefert $a=-(-a)$.
+> $(-a)+a=0$ nach K4. Also ist $a$ invers zu $-a$; Eindeutigkeit liefert $a=-(-a)$.
 
 > [!example]- Lösung (d)
-> Mit (b) und (c):
-> $$ (-a)(-b) = -\bigl(a(-b)\bigr) = -\bigl(-(ab)\bigr) = ab. $$
+> Mit (b), angewandt auf $b\to(-b)$, und (c):
+> $$ (-a)(-b)=-\bigl(a(-b)\bigr)=-\bigl(-(ab)\bigr)=ab. $$
+
+> [!failure] Typischer Fehler
+> „Minus mal minus ist plus“ als Regel zitieren. Das ist genau das, was gezeigt werden soll. Jede Zeile braucht ein Axiom: K9 fürs Ausmultiplizieren, K4 fürs Inverse, K7 für die 1. Und: $0\cdot a=0$ nicht als bekannt voraussetzen, wenn es nicht im Skript steht.
+
+**Prüfer-Checkliste:** $0\cdot a=0$ hergeleitet · K4/K7/K9 zitiert · Eindeutigkeit des Inversen benutzt · beide Gleichungen in (b) · (d) auf (b) und (c) zurückgeführt.
 
 **Vertiefung:** [[Körper]] · [[Gruppe]]
 
 ## Aufgabe 5 — Der Einheitskreis als Gruppe
 
 > [!question] Aufgabe 5
-> $S^1=\{a+bi\in\mathbb{C}\mid a^2+b^2=1\}$. (a) Das Produkt zweier Elemente liegt wieder in $S^1$. (b) $(S^1,\cdot)$ ist eine abelsche Gruppe.
+> $S^1=\{a+bi\in\mathbb{C}\mid a^2+b^2=1\}$. (a) Das Produkt zweier Elemente liegt in $S^1$. (b) $(S^1,\cdot)$ ist eine abelsche Gruppe.
+
+### Zu zeigen
+
+(a) Abgeschlossenheit. (b) Gruppenaxiome **für die Teilmenge** — Assoziativität/Kommutativität werden von $\mathbb{C}$ geerbt, Abgeschlossenheit, neutrales Element und Inverse müssen geprüft werden.
+
+### Beweisform
+
+Untergruppe nachweisen: erst Abgeschlossenheit, dann die drei Gruppenbedingungen. Die Erbung von $\mathbb{C}$ ist erlaubt, weil $S^1\subseteq\mathbb{C}$ und die Operation dieselbe ist.
 
 > [!example]- Lösung (a)
-> Für $z_1,z_2\in S^1$ gilt $|z_1|=|z_2|=1$. Wegen $|z_1z_2|=|z_1||z_2|$ ist auch $|z_1z_2|=1$, also $z_1z_2\in S^1$.
+> Sei $z_k=r_ke^{i\theta_k}\in S^1$, also $r_k=1$. Dann
+> $$ z_1z_2=(r_1r_2)e^{i(\theta_1+\theta_2)}=1\cdot e^{i(\theta_1+\theta_2)}\in S^1. $$
 
 > [!example]- Lösung (b)
 > - **Abgeschlossen:** (a).
-> - **Assoziativ:** Die Multiplikation in $\mathbb{C}$ ist assoziativ; $S^1\subseteq\mathbb{C}$ erbt das.
-> - **Neutral:** $1=1+0i\in S^1$.
-> - **Invers:** Für $z\in S^1$ ist $z\neq 0$ und $z^{-1}=\bar z/|z|^2=\bar z$. Wegen $|\bar z|=1$ liegt $z^{-1}\in S^1$.
+> - **Assoziativ:** Die Multiplikation in $\mathbb{C}$ ist assoziativ; für Elemente aus $S^1$ gilt dieselbe Rechnung.
+> - **Neutral:** $1=1+0i$ hat $1^2+0^2=1$, liegt also in $S^1$.
+> - **Invers:** Für $z\in S^1$ ist $|z|=1\neq0$, also $z^{-1}=\bar z/|z|^2=\bar z$. Wegen $|\bar z|=1$ ist $z^{-1}\in S^1$.
 > - **Kommutativ:** Die Multiplikation in $\mathbb{C}$ ist kommutativ.
 >
-> Also ist $(S^1,\cdot)$ eine abelsche Gruppe — die **Kreisgruppe**.
+> Also ist $(S^1,\cdot)$ eine abelsche Gruppe.
+
+> [!info]- Warum darf ich das?
+> - Assoziativität und Kommutativität **erben** sich, weil $S^1$ eine Teilmenge von $\mathbb{C}$ ist und dieselbe Verknüpfung benutzt. Man muss sie nicht neu nachrechnen — aber sagen, dass man es tut.
+> - Abgeschlossenheit muss geprüft werden, sonst ist $\cdot$ keine Verknüpfung **auf** $S^1$.
+> - $z^{-1}$ existiert, weil $z\neq0$: $|z|=1$. Das ist der Grund, warum $0$ nicht in $S^1$ liegt.
+
+> [!failure] Typischer Fehler
+> „$S^1$ ist eine Teilmenge von $\mathbb{C}$, also automatisch eine Gruppe.“ Falsch: Die Teilmenge muss unter der Operation abgeschlossen sein und die Inverse müssen drin liegen. Genau das sind (a) und der Inversen-Teil.
+
+**Prüfer-Checkliste:** Abgeschlossenheit über $|z_1z_2|$ oder Polarform · $1\in S^1$ · $z^{-1}=\bar z$ mit $|z|=1$ · Erbung von $\mathbb{C}$ ausdrücklich genannt · Kommutativität.
 
 **Vertiefung:** [[Komplexe Zahlen]] · [[Gruppe]] · [[Körper]]
 
 ## Was man aus dem Blatt mitnimmt
 
-- Eindeutigkeitsbeweise sind immer dieselbe Figur: zwei Kandidaten, neutrales Element, Assoziativität, kürzen.
-- Eine Verknüpfungstafel ist ein Lateinisches Quadrat; die Gruppenaxiome legen die fehlenden Zellen fest.
-- Translationen sind die einfachsten Bijektionen einer Gruppe — injektiv durch Kürzen, surjektiv durch $y\circ a^{-1}$.
-- Körperidentitäten beweist man über $0$ und die Eindeutigkeit des Inversen, nicht durch „Vorzeichenregeln“.
-- $S^1$ ist der Prototyp einer Untergruppe, die selbst wieder eine Gruppe ist.
+- **Eindeutigkeit** ist immer dieselbe Figur: zwei Kandidaten, neutral einschieben, Assoziativität, kürzen.
+- Eine **Verknüpfungstafel** ist kein Ratespiel: Kürzungsregel ⇒ Permutationen; die Vorgaben erzwingen den Rest.
+- **Bijektiv** heißt zwei Aufgaben: injektiv (kürzen) und surjektiv (Urbild konstruieren) — und die Seite des Kürzens ist entscheidend.
+- **Körperidentitäten** beweist man über $0\cdot a=0$ und die Eindeutigkeit des Inversen, nicht über Vorzeichenregeln.
+- **$S^1$** ist der Prototyp einer Untergruppe: Abgeschlossenheit prüfen, den Rest erben.
 
 ## Verknüpfungen
 
-- Braucht: [[Gruppe]], [[Körper]], [[Bijektiv]], [[Komplexe Zahlen]]
+- Braucht: [[Gruppe]], [[Körper]], [[Bijektiv]], [[Komplexe Zahlen]], [[Beweisformen]]
 - Testat: [[Testat03]] · Vorher: [[MafI1 UE04]] · Nächstes: [[MafI1 UE06]]
 - In Sisyphus: `ws26/MafI1/Uebungen/UE05.pdf`

@@ -16,6 +16,8 @@ leads_to: []
 
 **Was „vereinfacht“ heißt.** Fast immer: dieselbe Beweisfigur, kleinere Objekte. Statt $\mathbb{R}^5$ ein $\mathbb{R}^3$, statt sechs Gruppenelementen vier, statt vier Körperidentitäten zwei. Die **ersten zwei Zeilen** jedes Beweises bleiben gleich.
 
+**Methodik:** [[Beweisformen]] — welche Figur zu welcher Behauptung, und warum.
+
 ## Die neun Typen
 
 | # | Typ | Aufgabe | Musteranfang | Vertiefung |

@@ -83,10 +83,10 @@ python3 00_meta/review.py --progress      # Fortschritt
 | Karten | 0 | 3 | 3 |
 | Übungen | 0 | 21 | 21 |
 
-Stand: 2026-12-01
+Stand: 2026-12-02
 <!-- progress:end -->
 
 ## Verknüpfungen
 
 - Queue: [[OFFEN]] · Bauplan: [[Plan]] · Befunde: [[Vollständigkeitsbericht]]
-- Konventionen: [[Konventionen]]
+- Konventionen: [[Konventionen]] · Methodik: [[Beweisformen]]

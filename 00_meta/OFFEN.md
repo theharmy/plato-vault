@@ -2,13 +2,13 @@
 title: Offene Review-Queue
 aliases: [Offen, To-do]
 tags: [meta]
-source: "00_meta/review.py, 2026-12-01"
+source: "00_meta/review.py, 2026-12-02"
 status: checked
 ---
 
 # Offene Review-Queue
 
-Stand: 2026-12-01. Erzeugt von `python3 00_meta/review.py --list`.
+Stand: 2026-12-02. Erzeugt von `python3 00_meta/review.py --list`.
 
 - `[ ]` = draft · `[x]` = checked · `[x] ✓` = verified · Stubs stehen am Ende.
 
