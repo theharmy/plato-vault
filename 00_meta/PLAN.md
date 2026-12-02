@@ -12,7 +12,7 @@ status: checked
 > Innerhalb eines Clusters wird von oben nach unten geschrieben: jede Notiz darf
 > auf alles darüber verlinken.
 
-**210 Notizen** · 185 mit Body · 25 Stubs · 0 offen
+**211 Notizen** · 186 mit Body · 25 Stubs · 0 offen
 
 | Strang | Cluster | Notizen | Quelle |
 |---|---|---|---|
@@ -38,7 +38,7 @@ status: checked
 | Lineare Algebra | Erzeugen | 4 | MafI1 (folgt nach VL07) |
 | Lineare Algebra | Basis und Dimension | 5 | MafI1 (folgt nach VL07) |
 | Lineare Algebra | Lineare Gleichungssysteme | 4 | MafI1 (folgt nach VL07) |
-| Lineare Algebra | Matrizen | 5 | MafI1 (folgt nach VL07) |
+| Lineare Algebra | Matrizen | 6 | MafI1 (folgt nach VL07) |
 | Lineare Algebra | Lineare Abbildungen | 7 | MafI1 (folgt nach VL07) |
 | Lineare Algebra | Determinante | 3 | MafI1 (folgt) / Standard-LA |
 | Lineare Algebra | Eigenwerte | 5 | MafI1 (folgt) / Standard-LA |
@@ -265,7 +265,8 @@ status: checked
 2. ✓ [[Matrizenmultiplikation]]
 3. ✓ [[Inverse Matrix]]
 4. ✓ [[Transponierte]]
-5. ✓ [[Elementarmatrix]]
+5. ✓ [[Elementare Umformung]]
+6. ✓ [[Elementarmatrix]]
 
 ### Lineare Abbildungen
 

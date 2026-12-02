@@ -15,7 +15,7 @@ status: draft
 > *In einem Satz* ist dieser Satz, wörtlich. Weicht eine Notiz ab, ist die Notiz
 > falsch — nicht das Glossar.
 >
-> 197 Einträge. Quelle: `00_meta/plan/`.
+> 198 Einträge. Quelle: `00_meta/plan/`.
 
 ## Fundament
 
@@ -151,6 +151,7 @@ status: draft
 | [[Matrizenmultiplikation]] | Die Matrizenmultiplikation verknüpft Abbildungen: $(AB)\mathbf{v} = A(B\mathbf{v})$. |
 | [[Inverse Matrix]] | Die inverse Matrix $A^{-1}$ macht die Abbildung rückgängig; sie existiert genau dann, wenn $\det A \neq 0$. |
 | [[Transponierte]] | Die Transponierte $A^{\mathsf{T}}$ vertauscht Zeilen und Spalten. |
+| [[Elementare Umformung]] | Eine elementare Umformung ist das Vertauschen von Zeilen oder Spalten, die Multiplikation mit einem Skalar ungleich 0 oder die Addition eines Vielfachen einer Zeile zu einer anderen. |
 | [[Elementarmatrix]] | Eine Elementarmatrix entsteht aus der Einheitsmatrix durch eine einzelne Zeilenumformung. |
 | [[Lineare Abbildung]] | Eine lineare Abbildung ist eine Abbildung zwischen Vektorräumen, die Addition und Skalarmultiplikation erhält. |
 | [[Darstellungsmatrix]] | Die Darstellungsmatrix einer linearen Abbildung enthält die Bilder der Basisvektoren als Spalten. |

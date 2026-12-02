@@ -46,6 +46,7 @@ clusters:
       - {title: "Matrizenmultiplikation", en: matrix multiplication, sentence: "Die Matrizenmultiplikation verknüpft Abbildungen: $(AB)\\mathbf{v} = A(B\\mathbf{v})$."}
       - {title: "Inverse Matrix", en: inverse matrix, sentence: "Die inverse Matrix $A^{-1}$ macht die Abbildung rückgängig; sie existiert genau dann, wenn $\\det A \\neq 0$."}
       - {title: "Transponierte", en: transpose, sentence: "Die Transponierte $A^{\\mathsf{T}}$ vertauscht Zeilen und Spalten."}
+      - {title: "Elementare Umformung", en: elementary operation, sentence: "Eine elementare Umformung ist das Vertauschen von Zeilen oder Spalten, die Multiplikation mit einem Skalar ungleich 0 oder die Addition eines Vielfachen einer Zeile zu einer anderen."}
       - {title: "Elementarmatrix", en: elementary matrix, sentence: "Eine Elementarmatrix entsteht aus der Einheitsmatrix durch eine einzelne Zeilenumformung."}
 
   - key: abbildung

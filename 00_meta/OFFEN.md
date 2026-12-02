@@ -181,11 +181,12 @@ Stand: 2026-12-02. Erzeugt von `python3 00_meta/review.py --list`.
 - [ ] [[Lösungsmenge]]
 - [ ] [[Homogenes System]]
 
-### Matrizen (0/5)
+### Matrizen (0/6)
 - [ ] [[Matrix]]
 - [ ] [[Matrizenmultiplikation]]
 - [ ] [[Inverse Matrix]]
 - [ ] [[Transponierte]]
+- [ ] [[Elementare Umformung]]
 - [ ] [[Elementarmatrix]]
 
 ### Lineare Abbildungen (0/7)

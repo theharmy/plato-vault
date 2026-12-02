@@ -38,6 +38,15 @@ leads_to: ["[[Ring]]", "[[Körper]]", "[[Vektorraum]]"]
 > - $e$ und $a^{-1}$ sind eindeutig bestimmt
 > - Additive Schreibweise: $+$, $0$, $-a$; multiplikative: $\cdot$, $1$, $a^{-1}$
 
+> [!info] Was die Eindeutigkeit trägt
+> Dass $e$ und $a^{-1}$ eindeutig sind, ist kein Detail — erst dadurch wird die Schreibweise benutzbar:
+> - „**das** neutrale Element“ und „**das** Inverse“ sind wohldefiniert.
+> - **Kürzen:** $a\circ b=a\circ c\Rightarrow b=c$ (von links mit $a^{-1}$ multiplizieren).
+> - **Gleichungen lösen:** $a\circ x=b$ hat genau eine Lösung, $x=a^{-1}\circ b$.
+> - $x\mapsto x^{-1}$ ist wohldefiniert.
+>
+> Beweis: [[MafI1 UE05]] A1.
+
 > [!info] Anbindung an VL07
 > In VL07 sind (K1)–(K4) genau die Axiome dafür, dass $(K,+)$ eine abelsche Gruppe ist: (K1) Assoziativität, (K2) Kommutativität, (K3) neutrales Element $0$, (K4) inverses Element $-a$. Die Gruppenaxiome ohne (K2) beschreiben eine beliebige Gruppe; (K2) macht sie abelsch.
 

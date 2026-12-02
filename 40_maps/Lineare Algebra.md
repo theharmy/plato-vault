@@ -50,7 +50,7 @@ source: "MafI1 Themenplan / Vorlesungs-PDFs VL01–07"
 - [[Basis]] · [[Dimension]] · [[Koordinaten bezüglich einer Basis]] · [[Basiswechsel]]
 
 **Stufe 4 — Rechnen.** Statt Räume zu beschreiben, Gleichungen lösen.
-- [[Lineares Gleichungssystem]] · [[Gauß-Verfahren]] · [[Matrix]] · [[Matrizenmultiplikation]] · [[Inverse Matrix]]
+- [[Lineares Gleichungssystem]] · [[Gauß-Verfahren]] · [[Matrix]] · [[Matrizenmultiplikation]] · [[Elementare Umformung]] · [[Inverse Matrix]]
 
 **Stufe 5 — Abbilden.** Der eigentliche Gegenstand der Vorlesung: lineare Abbildungen.
 - [[Lineare Abbildung]] · [[Darstellungsmatrix]] · [[Kern]] · [[Bild]] · [[Rang]] · [[Rangsatz]]
