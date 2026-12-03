@@ -61,7 +61,7 @@ title: Basis
 aliases: [basis, Basis eines Vektorraums, basis of a vector space]
 tags: [math/linalg]
 status: draft          # draft | checked | verified
-source: "MafI1 VL06, Def 2.18 / Bosch, Kap. 2"
+source: "MafI1 VL06, Def 2.18 (Folie 5) / Bosch, Kap. 2"
 sisyphus: "Lineare Algebra/"   # leer, wenn Sisyphus nichts hat
 requires: ["[[Lineare Unabhängigkeit]]", "[[Spann]]"]
 leads_to: ["[[Dimension]]", "[[Koordinaten bezüglich einer Basis]]"]
@@ -87,7 +87,8 @@ Prüfstufen:
 
 | Stufe | Was | Aufwand |
 |---|---|---|
-| T0 | automatisch: Links, Frontmatter, LaTeX, Symbole im Decoder, Zahlen per Skript | 0 |
+| T0 | automatisch: Links, Frontmatter, LaTeX, Symbole im Decoder | 0 |
+| T0.5 | `check_sources.py`: zitierte Def./Satz-Nummern im PDF vorhanden | 0 |
 | T1 | Definition + Nicht-Beispiel + Fallen gegen Quelle lesen | 60–90 s |
 | T2 | benutzt / aus dem Kopf reproduziert | beim Lernen |
 
@@ -148,6 +149,16 @@ Kurzfassungen sind erlaubt, aber nicht in `50_exercises/`.
 - Definitionen **nie** aus Wikipedia. Web ist für Beispiele und Intuition erlaubt, mit Link.
 - Weicht das Buch von der Vorlesung ab, gilt die Vorlesung; die Abweichung steht in einem `[!info]`-Abschnitt „Varianten“.
 
-## 11. Commits
+## 11. Quellenanker
+
+Jede `source`-Zeile nennt **VL, Nummer und Folie**, nicht nur die VL:
+
+```
+source: "MafI1 VL14, Def 5.20 (Folie 3)"
+```
+
+Der Anker macht T0.5 und deine T1-Prüfung in Sekunden möglich. Wo die Folie keine Nummer trägt, steht die Foliennummer allein. Bei Vorlauf aus WS25 steht das Semester ausdrücklich dabei.
+
+## 12. Commits
 
 Ein Commit pro Batch: `batch: <name> (n Notizen)`. Vor dem Commit T0 laufen lassen.

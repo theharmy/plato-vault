@@ -3,7 +3,7 @@ title: Eigenwert
 aliases: ["eigenvalue", "Eigenwerte", "Spektrum"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 VL26 (WS25)"
+source: "MafI1 VL26 / VL27 (WS25), Satz 9.10, Korollar 9.17"
 sisyphus: "ws26/MafI1/Vorlesungen/WS25/VL26_Eigenwerte-und-Eigenvektoren.pdf"
 requires: ["[[Matrix]]", "[[Lineare Abbildung]]", "[[Kern]]"]
 leads_to: ["[[Eigenvektor]]", "[[Charakteristisches Polynom]]"]

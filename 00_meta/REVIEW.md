@@ -66,7 +66,7 @@ python3 00_meta/review.py --progress      # Fortschritt
 ## Wenn du korrigierst
 
 - **Inhaltlich:** Notiz ändern. Wenn der Glossar-Satz betroffen ist, auch `00_meta/plan/*.yml` ändern und `build.py` laufen lassen — sonst schlägt `check.py` an.
-- **Strukturell:** `python3 00_meta/check.py`, dann `python3 00_meta/audit.py --site`.
+- **Strukturell:** `python3 00_meta/check.py`, dann `python3 00_meta/check_sources.py`, dann `python3 00_meta/audit.py --site`.
 - **Nach jeder Session:** ein Commit `review: <Cluster>`.
 
 ## Fortschritt
@@ -76,7 +76,7 @@ python3 00_meta/review.py --progress      # Fortschritt
 | Strang | geprüft | offen | gesamt |
 |---|---|---|---|
 | Fundament | 0 | 105 | 105 |
-| Lineare Algebra | 0 | 43 | 43 |
+| Lineare Algebra | 0 | 44 | 44 |
 | Rechnerstrukturen | 0 | 9 | 9 |
 | Stochastik | 0 | 40 | 40 |
 | Brücken | 0 | 10 | 10 |

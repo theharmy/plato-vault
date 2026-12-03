@@ -3,7 +3,7 @@ title: "Basis"
 aliases: ["basis", "Basis eines Vektorraums", "basis of a vector space"]
 tags: [math/linalg]
 status: draft
-source: "MafI1 VL08 (WS26/27)"
+source: "MafI1 VL08 (WS26/27) / VL09, Satz 3.15"
 sisyphus: "ws26/MafI1/Vorlesungen/VL08_lineare-unabhaengigkeit.pdf"
 requires: ["[[Lineare Unabhängigkeit]]", "[[Erzeugendensystem]]", "[[Spann]]"]
 leads_to: ["[[Dimension]]", "[[Koordinaten bezüglich einer Basis]]", "[[Austauschsatz]]"]

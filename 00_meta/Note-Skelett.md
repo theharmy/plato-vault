@@ -16,7 +16,7 @@ title: BEGINN
 aliases: [begriff, englischer Begriff]
 tags: [math/STRANG]
 status: draft
-source: "QUELLE"
+source: "MafI1 VL14, Def 5.20 (Folie 3)"
 sisyphus: ""
 requires: []
 leads_to: []
@@ -31,6 +31,7 @@ leads_to: []
 
 ## Lesen & Schreiben
 
+- **Notation der Vorlesung:** … (hier: …; abweichend: …)
 - Liest man: „…“
 - Symbole: $…$, $…$
 - Synonyme: … · englisch: …
