@@ -114,6 +114,9 @@ Eindeutigkeit ⇒ **zwei Kandidaten annehmen, Gleichheit zeigen**. Das ist kein 
 
 Strukturelles Puzzle: Aus den Vorgaben die Gruppenstruktur **erzwingen**, dann die restlichen Zellen über das Lateinische Quadrat füllen.
 
+> [!tip] So liest man eine Verknüpfungstafel
+> Zeile = **linker** Faktor, Spalte = **rechter** Faktor. In Zeile $b$, Spalte $y$ steht also $b\circ y$ — nicht $y\circ b$. Die Reihenfolge zählt: Diese Gruppe ist nicht abelsch, $b\circ z$ und $z\circ b$ sind verschiedene Zellen.
+
 > [!example]- Lösung — Schritt 1: neutrales Element
 > Es ist $a\circ a=a$. Multipliziere von links mit $a^{-1}$:
 > $$ a^{-1}\circ(a\circ a)=a^{-1}\circ a \;\Rightarrow\; (a^{-1}\circ a)\circ a=e \;\Rightarrow\; e\circ a=e \;\Rightarrow\; a=e. $$
@@ -135,6 +138,20 @@ Strukturelles Puzzle: Aus den Vorgaben die Gruppenstruktur **erzwingen**, dann d
 >
 > Die Untergruppe $\{e,b,b^2\}$ steht fest; $z$ und $x$ haben Ordnung 2. Die restlichen Zellen sind durch das Lateinische Quadrat eindeutig: In jeder Zeile/Spalte bleibt für eine leere Zelle genau ein Kandidat.
 
+> [!example]- Lösung — Schritt 3: Zelle für Zelle
+> Nimm $x\circ z$ (Zeile $x$, Spalte $z$). Aus den Vorgaben und der Neutralität von $a$ ist bereits bekannt:
+> - Zeile $x$: $x\circ a=x$, $x\circ x=a$, $x\circ y=c$;
+> - Spalte $z$: $a\circ z=z$, $c\circ z=y$, $z\circ z=a$.
+>
+> In Zeile $x$ und Spalte $z$ zusammen kommen also $x,a,c$ und $z,y$ vor — das sind fünf der sechs Elemente. Das einzige, das in beiden noch fehlt, ist $b$. Also muss
+> $$ x\circ z=b $$
+> sein; jeder andere Eintrag würde ein Element in Zeile oder Spalte doppeln.
+>
+> Genau so arbeitet man jede leere Zelle ab: Das Element, das in **Zeile und Spalte zugleich** noch fehlt, ist erzwungen. Deshalb ist „nach Gefühl füllen“ nicht nötig (und nicht erlaubt) — die Kürzungsregel entscheidet jede Zelle.
+
+> [!info]- Warum darf ich die Zeile so abzählen?
+> Angenommen, in Zeile $b$ käme ein Element zweimal vor: $b\circ u=b\circ v$ mit $u\neq v$. Von links mit $b^{-1}$ multiplizieren ergibt $u=v$, Widerspruch. Also ist jede Zeile injektiv, und bei sechs Elementen in sechs Zellen sogar bijektiv — jedes Element genau einmal. Dasselbe Argument gilt für jede Spalte.
+
 > [!example]- Lösung — vollständige Tafel
 > | $\circ$ | $a$ | $b$ | $c$ | $x$ | $y$ | $z$ |
 > |---|---|---|---|---|---|---|
@@ -155,7 +172,7 @@ Strukturelles Puzzle: Aus den Vorgaben die Gruppenstruktur **erzwingen**, dann d
 > [!failure] Typischer Fehler
 > Zellen nach Gefühl füllen, ohne die Kürzungsregel zu benutzen. Dann ist die Tafel vielleicht konsistent, aber die Eindeutigkeit ist nicht begründet — und genau die gibt Punkte.
 
-**Prüfer-Checkliste:** neutrales Element begründet · $b^3=e$ hergeleitet · Permutationseigenschaft zitiert · alle Vorgaben geprüft · Eindeutigkeit ausgesprochen.
+**Prüfer-Checkliste:** neutrales Element begründet · $b^3=e$ hergeleitet · Permutationseigenschaft zitiert · eine Zelle exemplarisch abgeleitet · alle Vorgaben geprüft · Eindeutigkeit ausgesprochen.
 
 **Vertiefung:** [[Gruppe]] · [[Beweisformen]]
 
