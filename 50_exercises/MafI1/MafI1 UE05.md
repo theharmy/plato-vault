@@ -258,13 +258,20 @@ $\lambda_a$ ist **injektiv** und **surjektiv** — zwei getrennte Behauptungen.
 > $$
 > Also ist jedes $y$ im Bild. $\square$
 
+> [!info]- Was ist eine Rechtstranslation?
+> $\lambda_a(x)=x\circ a$ heißt: **an jedes Element von rechts ein $a$ anhängen**. Das verschiebt die ganze Gruppe um $a$ — wie wenn man auf einer Uhr alle Zeiten gleichzeitig um $a$ weiterdreht.
+>
+> - **Rechts vs. links:** $\lambda_a(x)=x\circ a$ ist die Rechtstranslation, $\rho_a(x)=a\circ x$ die Linkstranslation. In einer abelschen Gruppe sind beide dieselbe Abbildung — der Zusatz „rechts“ ist dann nur noch eine Konvention.
+> - **Umkehrung:** $\lambda_a^{-1}=\lambda_{a^{-1}}$, also „rückwärts drehen“.
+> - **Brücke zu Aufgabe 2:** Jede Zeile der Verknüpfungstafel ist $\lambda_b$ für das $b$ der Kopfzeile. Dass jede Zeile eine Permutation ist (Lateinisches Quadrat), ist genau die Bijektivität aus dieser Aufgabe.
+
 > [!info]- Warum darf ich das?
-> - **Rechts** multiplizieren: Aus $x\circ a=y\circ a$ folgt $x=y$, weil man von rechts mit $a^{-1}$ erweitert. Von links wäre es falsch, denn $a^{-1}\circ(x\circ a)\neq x$ im Allgemeinen.
+> - **Rechts** multiplizieren: Aus $x\circ a=y\circ a$ folgt $x=y$, weil man von rechts mit $a^{-1}$ erweitert. Das $a$ steht rechts, also kürzt man rechts — das funktioniert in **jeder** Gruppe. Von links ginge es hier nur, weil die Aufgabe „abelsch“ voraussetzt; dann würde man (G2) mitbenutzen und nicht sehen, dass die Aussage allgemein gilt.
 > - Das Urbild $x=y\circ a^{-1}$ ist geraten, aber die Rechnung zeigt, dass es funktioniert — Konstruktion ist ein gültiger Existenzbeweis.
 > - Die Kommutativität wird **nirgends** benutzt. Die Aussage gilt in jeder Gruppe; die Aufgabe sagt „abelsch“, aber der Beweis braucht es nicht.
 
 > [!failure] Typischer Fehler
-> Bei der Injektivität von links kürzen. In einer nicht-abelschen Gruppe ist $a\circ x=a\circ y$ die links zu kürzende Gleichung, aber hier steht $x\circ a$ — also **rechts** kürzen.
+> Bei der Injektivität die Seite verwechseln: Hier steht $x\circ a$, also wird **rechts** mit $a^{-1}$ multipliziert. Wer von links multipliziert, kommt in dieser abelschen Aufgabe zwar auch ans Ziel, benutzt dabei aber (G2) — und verdeckt, dass der Satz in jeder Gruppe gilt. In einer nicht-abelschen Gruppe braucht der Links-Weg zwei zusätzliche Kürzungsschritte.
 
 **Prüfer-Checkliste:** injektiv und surjektiv getrennt · richtige Seite gekürzt · Urbild explizit · beide Male $e$ eingesetzt.
 
