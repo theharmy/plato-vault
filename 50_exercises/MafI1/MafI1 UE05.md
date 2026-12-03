@@ -281,7 +281,10 @@ $\lambda_a$ ist **injektiv** und **surjektiv** — zwei getrennte Behauptungen.
 
 > [!question] Aufgabe 4
 > Sei $(K,+,\cdot)$ ein Körper. Beweise:
-> (a) $-a=(-1)a$, (b) $a(-b)=(-a)b=-(ab)$, (c) $-(-a)=a$, (d) $(-a)(-b)=ab$.
+> (a) $-a=(-1)a$, 
+> (b) $a(-b)=(-a)b=-(ab)$, 
+> (c) $-(-a)=a$, 
+> (d) $(-a)(-b)=ab$.
 > Nenne alle benutzten Axiome; benutze für (a) nicht Satz 2.24(5).
 
 ### Zu zeigen
@@ -345,6 +348,18 @@ Jede Gleichheit ist eine Aussage über das **additive Inverse**. Der rote Faden:
 > - Auf beiden Seiten addieren ist erlaubt, weil $+$ eine Verknüpfung ist und jedes Element ein Inverses hat (K4).
 > - K9 liefert nur $a(b+c)$; für $(b+c)a$ wird erst K6 gebraucht — deshalb stehen beide.
 > - „Eindeutigkeit des Inversen“ ist kein Axiom, sondern **Satz 2.24(3)** (folgt aus K1–K4).
+
+> [!tip]- Schubser für (b)
+> Nach (a) kennst du das Muster: $x=-y$ zeigst du über $x+y=0$ und **Satz 2.24(3)**.
+>
+> **Erste Hälfte.** Setze $x=a(-b)$, $y=ab$. Zeige $a(-b)+ab=0$. Der einzige Trick: $ab$ addieren, dann $a$ ausklammern:
+> $$a(-b)+ab=a\cdot(-b)+a\cdot b\overset{K9}{=}a\bigl((-b)+b\bigr).$$
+> Was ist $(-b)+b$? Was ist $a\cdot0$?
+>
+> **Zweite Hälfte.** Dasselbe für $(-a)b+ab=0$. Achtung: $b$ steht rechts, K9 ist nur $a(b+c)=ab+ac$ — deshalb zuerst K6:
+> $$(-a)b+ab\overset{K6}{=}b(-a)+ba\overset{K9}{=}b\bigl((-a)+a\bigr).$$
+>
+> **Typischer Hänger:** $a(-b)$ nicht direkt umformen. Der Weg ist indirekt: Zeige, dass $a(-b)$ dasselbe Inverse von $ab$ ist wie $-(ab)$ — und Inverse sind eindeutig.
 
 > [!example]- Lösung (b)
 > $$ a(-b)+ab \overset{K9}{=} a\bigl((-b)+b\bigr) \overset{K2,K4}{=} a\cdot 0 \overset{(a)}{=} 0, $$
