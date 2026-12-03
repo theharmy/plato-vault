@@ -24,21 +24,6 @@ source: "MafI1 VL01–07 / Logik-Skript / WRUMS / DAP1"
 4. **$g \circ f$** — rechts steht zuerst: $(g \circ f)(x) = g(f(x))$.
 5. **$[\mathbf{v}]_B$** — das ist **nicht** der Vektor, sondern seine Koordinaten. Der Vektor lebt in $V$, der Koordinatenvektor in $\mathbb{K}^n$.
 
-## 0. Gruppennotation — additiv vs. multiplikativ
-
-Dieselben Axiome G1–G4, andere Symbole. **Additiv** ist Standard für abelsche Gruppen und Vektorräume; **multiplikativ** für allgemeine Gruppen, $S^1$ und wenn die Verknüpfung Hintereinanderausführung ist.
-
-| Rolle | additiv | multiplikativ |
-|---|---|---|
-| Verknüpfung | $a+b$ | $a\circ b$ |
-| neutral | $0$ | $e$ (oder $1$) |
-| invers | $-a$ | $a^{-1}$ |
-| $n$-fach | $na$ | $a^n$ |
-| typisch für | $(K,+)$, Vektorräume | allgemeine Gruppen, $S^1$, Komposition |
-
-> [!warning] Regel
-> Notation der Aufgabe übernehmen. Wer wechselt, sagt es in **einem Satz** und übersetzt einmal. Innerhalb eines Beweises wird nicht gemischt — $e+e'$ ist in einer additiven Gruppe kein gültiger Zwischenschritt.
-
 ## 1. Grundzeichen — Logik und Mengen
 
 | Symbol | Liest man | Bedeutung | Falle |
@@ -72,6 +57,28 @@ Dieselben Axiome G1–G4, andere Symbole. **Additiv** ist Standard für abelsche
 | $\circ$ | „nach“ | Komposition | ⚠ $g \circ f$: erst $f$ |
 | $\operatorname{id}$ | „Identität“ | $x \mapsto x$ | |
 | $\square$, $\blacksquare$ | „q.e.d.“ | Beweisende | |
+
+### Formel vs. Aussage über Formeln
+
+| Schreibweise | Ebene | Bedeutung |
+|---|---|---|
+| $\varphi \leftrightarrow \psi$ | Formel | Junktor; die Formel kann wahr oder falsch sein |
+| $\varphi \equiv \psi$ | Metasprache | unter jeder Belegung derselbe Wahrheitswert |
+| $\Gamma \models \varphi$ | Semantik | jede Belegung, die $\Gamma$ erfüllt, erfüllt auch $\varphi$ |
+| $\Gamma \vdash \varphi$ | Kalkül | $\varphi$ ist aus $\Gamma$ ableitbar |
+| $\varphi$ vs. $\Phi$ | — | kleine Buchstaben: Formel; große: Formelmenge |
+
+> [!warning] Kein Junktor
+> $\models$ und $\vdash$ stehen **zwischen** Formeln bzw. Formelmengen, nicht **in** einer Formel. $A \models B$ ist eine Aussage über die beiden, kein Bauteil.
+
+### Die drei Nullen
+
+| Symbol | Was | Lebt in | Verwechslung |
+|---|---|---|---|
+| $0$ | Null des Körpers | $\mathbb{K}$ | nicht der Nullvektor |
+| $\mathbf{0}$ | Nullvektor | $V$ | nicht die Zahl $0$ |
+| $0_{m\times n}$ | Nullmatrix | $\mathbb{K}^{m\times n}$ | neutral unter $+$, nicht unter $\cdot$ |
+| $0(x)$ | Nullpolynom | Funktionenraum | die Funktion, nicht der Wert $0$ |
 
 ## 2. Zahlen
 
@@ -173,6 +180,24 @@ Dieselben Axiome G1–G4, andere Symbole. **Additiv** ist Standard für abelsche
 | $T(n)$ | „T von n“ | Laufzeit bei Eingabegröße $n$ | |
 | $\log n$ | „Logarithmus n“ | in der Informatik meist $\log_2$ | ⚠ Basis klären, ändert nur Konstante |
 | $\lfloor x \rfloor$, $\lceil x \rceil$ | „Abrunden“, „Aufrunden“ | größte ganze Zahl $\le x$ / kleinste $\ge x$ | |
+
+## 7. Gruppen und Körper — additiv vs. multiplikativ
+
+Dieselben Axiome G1–G4, andere Symbole. **Additiv** ist Standard für abelsche Gruppen und Vektorräume; **multiplikativ** für allgemeine Gruppen, $S^1$ und wenn die Verknüpfung Hintereinanderausführung ist.
+
+| Rolle | additiv | multiplikativ |
+|---|---|---|
+| Verknüpfung | $a+b$ | $a\circ b$ |
+| neutral | $0$ | $e$ (oder $1$) |
+| invers | $-a$ | $a^{-1}$ |
+| $n$-fach | $na$ | $a^n$ |
+| typisch für | $(K,+)$, Vektorräume | allgemeine Gruppen, $S^1$, Komposition |
+
+> [!info] Körper
+> Ein Körper schreibt additiv für $(K,+)$ und multiplikativ für $(K\setminus\{0\},\cdot)$: $0$ und $1$, $-a$ und $a^{-1}$. Ein Ring hat kein multiplikatives Inverses — dort gibt es $a^{-1}$ nur für Einheiten.
+
+> [!warning] Regel
+> Notation der Aufgabe übernehmen. Wer wechselt, sagt es in **einem Satz** und übersetzt einmal. Innerhalb eines Beweises wird nicht gemischt — $e+e'$ ist in einer additiven Gruppe kein gültiger Zwischenschritt.
 
 ## Verknüpfungen
 
