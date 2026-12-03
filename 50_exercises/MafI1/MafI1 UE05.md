@@ -138,6 +138,18 @@ Strukturelles Puzzle: Aus den Vorgaben die Gruppenstruktur **erzwingen**, dann d
 >
 > Die Untergruppe $\{e,b,b^2\}$ steht fest; $z$ und $x$ haben Ordnung 2. Die restlichen Zellen sind durch das Lateinische Quadrat eindeutig: In jeder Zeile/Spalte bleibt für eine leere Zelle genau ein Kandidat.
 
+> [!info]- Warum darf ich das? — die Regeln hinter Schritt 2
+> **Drei Werkzeuge**, mehr braucht es nicht. Unbekannte steht **rechts** von $p$: von links mit $p^{-1}$ multiplizieren. Unbekannte steht **links**: von rechts multiplizieren. Gleicher Faktor auf **derselben Seite**: kürzen. Die Reihenfolge wird nie vertauscht — $b^{-1}z\neq zb^{-1}$.
+>
+> - **$b\circ b=c$** ist nur die Abkürzung $c:=b^2$, keine Behauptung.
+> - **$z^2=e\Rightarrow z^{-1}=z$:** $z^{-1}=z^{-1}\circ e=z^{-1}\circ(z\circ z)=(z^{-1}\circ z)\circ z=e\circ z=z$. Ebenso $x$. Beide sind selbstinvers (und $\neq e$, sonst wäre Spalte $z$ gleich Spalte $a$).
+> - **$b\circ y=z\Rightarrow y=b^{-1}z$:** $y$ steht rechts von $b$, also von **links** mit $b^{-1}$ multiplizieren. Das Umklammern ist Assoziativität (G1), $b^{-1}\circ b=e$ ist die Inverseigenschaft (G4).
+> - **$c\circ z=y\Rightarrow b^2z=b^{-1}z$:** nur $c=b^2$ und $y=b^{-1}z$ einsetzen.
+> - **$b^2z=b^{-1}z\Rightarrow b^2=b^{-1}$:** $z$ steht in beiden Termen rechts, also von **rechts** kürzen. Von links wäre es die andere Aussage $zb^2=zb^{-1}$ — daraus folgt nichts über $b$.
+> - **$b^2=b^{-1}\Rightarrow b^3=e$:** von rechts mit $b$ multiplizieren, $b^2\circ b=b^{-1}\circ b=e$. Zugleich $b^{-1}=b^2=c$: $b$ und $c$ sind zueinander invers.
+>
+> Damit ist $\{a,b,c\}=\{e,b,b^2\}$ eine zyklische Untergruppe der Ordnung 3; $x$ und $z$ sind Involutionen. Mehr geben die Gleichungen nicht her — der Rest ist Kombinatorik (Schritt 3).
+
 > [!example]- Lösung — Schritt 3: Zelle für Zelle
 > Nimm $x\circ z$ (Zeile $x$, Spalte $z$). Aus den Vorgaben und der Neutralität von $a$ ist bereits bekannt:
 > - Zeile $x$: $x\circ a=x$, $x\circ x=a$, $x\circ y=c$;
