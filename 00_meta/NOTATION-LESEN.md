@@ -93,6 +93,74 @@ Also macht man genau das:
 
 Schritt 2 ist keine Behauptung, die man beweisen muss — das ist die **Voraussetzung** der Implikation.
 
+## Warum zwei Elemente? — und wann drei
+
+### Die logische Form
+
+„Injektiv“ ist keine Eigenschaft eines einzelnen Elements, sondern eine Aussage über **Paare**:
+
+$$\forall x,y\in M:\ \lambda_a(x)=\lambda_a(y)\Rightarrow x=y.$$
+
+Ein „für alle“ und eine Implikation. Beweisskelett:
+
+```
+Seien x,y ∈ M beliebig.      ← „für alle“ abgehakt
+Angenommen λ_a(x)=λ_a(y).    ← Prämisse der Implikation
+...
+Also x=y.                    ← Implikation gezeigt
+```
+
+- **„Seien“** heißt *wähle beliebig*, nicht „nimm an, dass“.
+- **„mit …“** heißt *Prämisse annehmen*, nicht Ergebnis annehmen.
+- **Zwei** Elemente, weil eine Kollision zwei braucht: zwei Eingänge, ein Ausgang.
+
+Kontrapositiv ginge auch: $x\neq y\Rightarrow\lambda_a(x)\neq\lambda_a(y)$. Die direkte Form ist nur leichter, weil man eine Gleichung kürzen kann.
+
+### Drei Buchstaben sind nicht drei Rollen
+
+In A1(b) stehen drei Namen: $a,b,c$. Logisch sind es trotzdem **zwei Kandidaten**:
+
+> Sei $a$ fest. Seien $b,c$ beide invers zu $a$. Zeige $b=c$.
+
+- $a$: **fest** — das Objekt, dessen Inverse eindeutig sein soll.
+- $b,c$: die **zwei Kandidaten**.
+
+Erst wenn auch $a$ beliebig ist („für jedes $a$“), kommen drei Buchstaben zusammen — die Beweisform bleibt aber „zwei Kandidaten“.
+
+### Wann welche Anzahl?
+
+| Anzahl | Wann | Beispiel | Rollen |
+|---|---|---|---|
+| 1 | Eigenschaft eines Elements | $a^2=e\Rightarrow a=a^{-1}$ | $a$ beliebig |
+| 2 | Kollision / Vergleich | injektiv: $f(x)=f(y)$ | $x,y$ beliebig |
+| 2 | Eindeutigkeit eines Objekts | $e,e'$ neutral | beide Kandidaten |
+| 2 + 1 fest | Eindeutigkeit bzgl. $a$ | A1(b): $b,c$ invers zu $a$ | $b,c$ Kandidaten, $a$ fest |
+| 3 | Gesetz mit drei Slots | G1: $(ab)c=a(bc)$; K9: $a(b+c)=ab+ac$ | $a,b,c$ beliebig |
+| 3 | Kürzen | $px=py\Rightarrow x=y$ | $x,y$ beliebig, $p$ fest |
+| $n$ | Linearkombination | $\lambda_1v_1+\dots+\lambda_nv_n=0$ | $n$ Vektoren, $n$ Skalare |
+
+**Warum drei bei G1?** Weil zwei **Klammerungen** verglichen werden; mit zwei Faktoren gäbe es nichts zu vergleichen.
+**Warum $n$ bei linearer Unabhängigkeit?** Weil eine Linearkombination $n$ Summanden hat — die Definition quantifiziert über alle $n$-Tupel.
+
+### Was dir konkret begegnet
+
+| Aufgabe | Anzahl | Wer ist wer |
+|---|---|---|
+| A1 Eindeutigkeit | 2 Kandidaten (+1 fest) | $0,0'$ bzw. $b,c$; $a$ fest |
+| A2 Tafel | viele Namen, wenige Rollen | $a$ neutral; $b,c,x,y,z$ Elemente |
+| A3 Translation | 2 | $x,y$; bei surjektiv $y$ und $x:=y\circ a^{-1}$ |
+| UE06 lineare Unabhängigkeit | $n$ | $n$ Vektoren + $n$ Skalare |
+| UE06 Homomorphismus | 2 | $x,y$; $x+y$ ist berechnet, kein dritter Fall |
+
+### Wie zähle ich im Testat?
+
+1. **Behauptung lesen:** Steht dort „für alle“? Wie viele Variablen?
+2. **Rollen sortieren:** beliebig / fest vorgegeben / selbst konstruiert.
+3. **Erst dann** die Beweisform wählen.
+
+> [!tip] Merksatz
+> Die Anzahl der Buchstaben sagt nichts über die Anzahl der Fälle. Entscheidend ist die **Rolle**: beliebig, fest oder konstruiert.
+
 ## Lesetraining
 
 | Ausdruck | Sprich | Bedeutung |
