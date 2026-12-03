@@ -88,5 +88,6 @@ Jede Zeile nennt ihren Grund. Wer die Begründung weglässt, verliert die Punkte
 ## Verknüpfungen
 
 - Anwendung: [[MafI1 UE05]] · [[MafI1 UE06]] · [[Testat03]]
+- Reihenfolge beim Bearbeiten: [[Aufgaben-Decoder]]
 - Grundlagen: [[Beweis]] · [[Direkter Beweis]] · [[Widerspruchsbeweis]] · [[Vollständige Induktion]]
 - In Sisyphus: `ws26/MafI1/Vorlesungen/03b_beweise.pdf`

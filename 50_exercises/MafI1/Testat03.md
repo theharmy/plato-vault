@@ -36,6 +36,7 @@ leads_to: []
 
 | Symptom | Gehe zu |
 |---|---|
+| „Ich komme nicht in den Beweis rein“ | [[Aufgaben-Decoder]] — Objekt, Werkzeug, Text |
 | „Ich weiß nicht, welches Axiom ich zitieren soll“ | [[Körper]] (K1–K9), [[Gruppe]] (G1, G3, G4; G2 nur abelsch), [[Vektorraum]] (V1–V8) |
 | „Eindeutigkeit — ich weiß nicht, wie ich anfange“ | [[MafI1 UE05]] A1, dann [[Beweis]] |
 | „Die Tafel hat zu viele Lücken“ | [[MafI1 UE05]] A2, Abschnitt „Schritt 1/2“ |
@@ -47,7 +48,7 @@ leads_to: []
 
 ## Die Axiome, die zitiert werden müssen
 
-- **Gruppe:** Assoziativität, neutrales Element, inverses Element. (Kommutativ nur, wenn „abelsch“ gefordert ist.)
+- **Gruppe:** (G1) Assoziativität, (G3) neutrales Element, (G4) inverses Element. (G2) Kommutativität nur, wenn „abelsch“ gefordert ist.
 - **Körper:** K1–K9. Für die Testat-Aufgaben reichen meist K3 (neutral $+$), K4 (invers $+$), K7 (neutral $\cdot$), K9 (Distributiv). Wenn die Aufgabe „alle benutzten Axiome“ sagt: jede Zeile einzeln belegen.
 - **Vektorraum:** V1–V8; für Untervektorräume U1–U3 (nichtleer, $+$, $\cdot$).
 

@@ -263,10 +263,10 @@ $\lambda_a$ ist **injektiv** und **surjektiv** — zwei getrennte Behauptungen.
 >
 > - **Rechts vs. links:** $\lambda_a(x)=x\circ a$ ist die Rechtstranslation, $\rho_a(x)=a\circ x$ die Linkstranslation. In einer abelschen Gruppe sind beide dieselbe Abbildung — der Zusatz „rechts“ ist dann nur noch eine Konvention.
 > - **Umkehrung:** $\lambda_a^{-1}=\lambda_{a^{-1}}$, also „rückwärts drehen“.
-> - **Brücke zu Aufgabe 2:** Jede Zeile der Verknüpfungstafel ist $\lambda_b$ für das $b$ der Kopfzeile. Dass jede Zeile eine Permutation ist (Lateinisches Quadrat), ist genau die Bijektivität aus dieser Aufgabe.
+> - **Brücke zu Aufgabe 2:** Jede **Spalte** $h$ ist die Rechtstranslation $\lambda_h$ (Einträge $x\circ h$), jede **Zeile** $g$ die Linkstranslation $\rho_g$ (Einträge $g\circ x$). Dass in jeder Zeile und Spalte jedes Element genau einmal steht, ist die Bijektivität dieser Translationen. In A2 ist die Gruppe nicht abelsch — dort braucht man wirklich beide.
 
 > [!info]- Warum darf ich das?
-> - **Rechts** multiplizieren: Aus $x\circ a=y\circ a$ folgt $x=y$, weil man von rechts mit $a^{-1}$ erweitert. Das $a$ steht rechts, also kürzt man rechts — das funktioniert in **jeder** Gruppe. Von links ginge es hier nur, weil die Aufgabe „abelsch“ voraussetzt; dann würde man (G2) mitbenutzen und nicht sehen, dass die Aussage allgemein gilt.
+> - **Rechts** multiplizieren: Aus $x\circ a=y\circ a$ folgt $x=y$, weil man von rechts mit $a^{-1}$ erweitert. Das $a$ steht rechts, also kürzt man rechts — das funktioniert in **jeder** Gruppe. Von links kommt man hier in **einem** Schritt ans Ziel, weil $a^{-1}$ wegen (G2) mit $a$ vertauscht; in einer beliebigen Gruppe braucht derselbe Weg zwei weitere Kürzungen.
 > - Das Urbild $x=y\circ a^{-1}$ ist geraten, aber die Rechnung zeigt, dass es funktioniert — Konstruktion ist ein gültiger Existenzbeweis.
 > - Die Kommutativität wird **nirgends** benutzt. Die Aussage gilt in jeder Gruppe; die Aufgabe sagt „abelsch“, aber der Beweis braucht es nicht.
 
