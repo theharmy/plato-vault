@@ -120,8 +120,8 @@ Strukturelles Puzzle: Aus den Vorgaben die Gruppenstruktur **erzwingen**, dann d
 > Zeile = **linker** Faktor, Spalte = **rechter** Faktor. In Zeile $b$, Spalte $y$ steht also $b\circ y$ — nicht $y\circ b$. Die Reihenfolge zählt: Diese Gruppe ist nicht abelsch, $b\circ z$ und $z\circ b$ sind verschiedene Zellen.
 
 > [!example]- Lösung — Schritt 1: neutrales Element
-> Es ist $a\circ a=a$. Multipliziere von links mit $a^{-1}$:
-> $$ a^{-1}\circ(a\circ a)=a^{-1}\circ a \;\Rightarrow\; (a^{-1}\circ a)\circ a=e \;\Rightarrow\; e\circ a=e \;\Rightarrow\; a=e. $$
+> Es ist $a\circ a=a$. Multipliziere von links mit $a^{-1}$; von $a$ aus geschrieben:
+> $$ a = e\circ a = (a^{-1}\circ a)\circ a = a^{-1}\circ(a\circ a) = a^{-1}\circ a = e. $$
 > Also ist $a$ neutral, und Zeile/Spalte $a$ sind die Kopfzeile.
 
 > [!info]- Warum darf ich das?
@@ -211,9 +211,9 @@ Strukturelles Puzzle: Aus den Vorgaben die Gruppenstruktur **erzwingen**, dann d
 > | **$y$** | $y$ | $x$ | $z$ | $b$ | $a$ | $c$ |
 > | **$z$** | $z$ | $y$ | $x$ | $c$ | $b$ | $a$ |
 >
-> Probe an allen Vorgaben: $b\circ b=c$, $b\circ y=z$, $c\circ z=y$, $x\circ x=a$, $x\circ y=c$, $y\circ x=b$, $z\circ b=y$, $z\circ z=a$. ✓
+> Probe an allen Vorgaben: $a\circ a=a$, $b\circ b=c$, $b\circ y=z$, $c\circ z=y$, $x\circ x=a$, $x\circ y=c$, $y\circ x=b$, $z\circ b=y$, $z\circ z=a$. ✓
 >
-> Die Tafel ist die von $S_3$ mit $a=e$, $b=(123)$, $c=(132)$, $z=(12)$, $y=(23)$, $x=(13)$.
+> Die Tafel ist die von $S_3$ mit $a=e$, $b=(123)$, $c=(132)$, $z=(12)$, $y=(23)$, $x=(13)$. **(Ergänzung)** — Permutationsgruppen kommen in VL01–15 nicht vor; für die Lösung nicht nötig.
 
 > [!info]- Warum ist das eindeutig?
 > Jede Zeile ist eine Permutation (Kürzungsregel). Sobald $a=e$, $b^3=e$ und $y=cz$ erzwungen sind, hat jede leere Zelle höchstens einen Kandidaten. Es gibt also keinen Freiheitsgrad — die Tafel ist nicht „eine mögliche“, sondern die einzige.
@@ -286,49 +286,48 @@ $\lambda_a$ ist **injektiv** und **surjektiv** — zwei getrennte Behauptungen.
 
 ### Zu zeigen
 
-Jede Gleichheit ist eine Aussage über das **additive Inverse**. Der rote Faden: „$x$ ist das Inverse von $y$“ ist eindeutig (K4), also genügt es, $x+y=0$ zu zeigen.
+Jede Gleichheit ist eine Aussage über das **additive Inverse**. Der rote Faden: „$x$ ist das Inverse von $y$“ ist nach **Satz 2.24(3)** eindeutig (folgt aus K1–K4), also genügt es, $x+y=0$ zu zeigen.
 
 ### Vorwissen
 
-- K3: $a+0=a$; K4: $a+(-a)=0$; K7: $a\cdot 1=a$; K9: $a(b+c)=ab+ac$.
+- K2: $a+b=b+a$; K3: $a+0=a$; K4: $a+(-a)=0$.
+- K6: $a\cdot b=b\cdot a$; K7: $a\cdot 1=a$; K9: $a(b+c)=ab+ac$.
 - $0\cdot a=0$ ist **kein Axiom**, sondern herleitbar.
+- Eindeutigkeit des Inversen: **Satz 2.24(3)**, nicht K4.
 - → [[Körper]]
 
 > [!example]- Lösung (a)
-> **Erst $0\cdot a=0$.** Es gilt
-> $$ 0\cdot a=(0+0)\cdot a=0\cdot a+0\cdot a. $$
-> Addiere $-(0\cdot a)$ auf beiden Seiten (K4): $0=0\cdot a$.
+> **Erst $a\cdot 0=0$.** Es gilt
+> $$ 0\cdot a \overset{K3}{=} (0+0)\cdot a \overset{K6}{=} a\cdot(0+0) \overset{K9}{=} a\cdot 0+a\cdot 0. $$
+> Addiere $-(a\cdot 0)$ auf beiden Seiten und nutze $0\cdot a=a\cdot 0$ (K1, K3, K4, K6): $0=a\cdot 0$.
 >
-> **Dann:**
-> $$ 0=0\cdot a=(1+(-1))\cdot a=1\cdot a+(-1)a=a+(-1)a, $$
-> mit K4 ($1+(-1)=0$), K9 und K7. Also ist $(-1)a$ invers zu $a$; wegen der Eindeutigkeit des Inversen (K4) folgt $(-1)a=-a$.
+> **Dann** (mit $a\cdot 0=0$ aus dem ersten Block):
+> $$ 0 \overset{\text{oben}}{=} 0\cdot a \overset{K4}{=} (1+(-1))\cdot a \overset{K6,K9}{=} 1\cdot a+(-1)\cdot a \overset{K6,K7}{=} a+(-1)\cdot a. $$
+> Also ist $(-1)\cdot a$ invers zu $a$ (die andere Seite liefert K2); **Satz 2.24(3)** liefert $(-1)\cdot a=-a$.
 
 > [!info]- Warum darf ich das?
 > - $0\cdot a=0$ **darf** ich nicht einfach zitieren, wenn es nicht bewiesen ist — deshalb der erste Block. Das ist der eigentliche Inhalt der Aufgabe.
 > - Auf beiden Seiten addieren ist erlaubt, weil $+$ eine Verknüpfung ist und jedes Element ein Inverses hat (K4).
-> - „Eindeutigkeit des Inversen“ ist kein neues Axiom, sondern folgt aus K1–K4 (wie in Aufgabe 1).
+> - K9 liefert nur $a(b+c)$; für $(b+c)a$ wird erst K6 gebraucht — deshalb stehen beide.
+> - „Eindeutigkeit des Inversen“ ist kein Axiom, sondern **Satz 2.24(3)** (folgt aus K1–K4).
 
 > [!example]- Lösung (b)
-> $$
-> a(-b)+ab=a\bigl((-b)+b\bigr)=a\cdot 0=0,
-> $$
-> also $a(-b)=-(ab)$ (Eindeutigkeit). Analog
-> $$
-> (-a)b+ab=\bigl((-a)+a\bigr)b=0\cdot b=0,
-> $$
-> also $(-a)b=-(ab)$.
+> $$ a(-b)+ab \overset{K9}{=} a\bigl((-b)+b\bigr) \overset{K2,K4}{=} a\cdot 0 \overset{(a)}{=} 0, $$
+> also $a(-b)=-(ab)$ nach **Satz 2.24(3)** (andere Seite: K2). Analog
+> $$ (-a)b+ab \overset{K6,K9}{=} \bigl((-a)+a\bigr)b \overset{K2,K4}{=} 0\cdot b \overset{(a)}{=} 0, $$
+> also $(-a)b=-(ab)$ (andere Seite: K2).
 
 > [!example]- Lösung (c)
-> $(-a)+a=0$ nach K4. Also ist $a$ invers zu $-a$; Eindeutigkeit liefert $a=-(-a)$.
+> $(-a)+a \overset{K2}{=} a+(-a) \overset{K4}{=} 0$. Also ist $a$ invers zu $-a$; **Satz 2.24(3)** liefert $a=-(-a)$.
 
 > [!example]- Lösung (d)
-> Mit (b), angewandt auf $b\to(-b)$, und (c):
-> $$ (-a)(-b)=-\bigl(a(-b)\bigr)=-\bigl(-(ab)\bigr)=ab. $$
+> Mit (b) (zweite Identität, $x\to a$, $y\to(-b)$) und (c):
+> $$ (-a)(-b) \overset{(b)}{=} -\bigl(a(-b)\bigr) \overset{(b)}{=} -\bigl(-(ab)\bigr) \overset{(c)}{=} ab. $$
 
 > [!failure] Typischer Fehler
-> „Minus mal minus ist plus“ als Regel zitieren. Das ist genau das, was gezeigt werden soll. Jede Zeile braucht ein Axiom: K9 fürs Ausmultiplizieren, K4 fürs Inverse, K7 für die 1. Und: $0\cdot a=0$ nicht als bekannt voraussetzen, wenn es nicht im Skript steht.
+> „Minus mal minus ist plus“ als Regel zitieren. Das ist genau das, was gezeigt werden soll. Jede Zeile braucht ein Axiom: K9 fürs Ausmultiplizieren, K2/K4 fürs Inverse, K6 für die Reihenfolge, K7 für die 1. Und: $0\cdot a=0$ nicht als bekannt voraussetzen, wenn es nicht im Skript steht. Die Eindeutigkeit des Inversen ist Satz 2.24(3), kein Axiom.
 
-**Prüfer-Checkliste:** $0\cdot a=0$ hergeleitet · K4/K7/K9 zitiert · Eindeutigkeit des Inversen benutzt · beide Gleichungen in (b) · (d) auf (b) und (c) zurückgeführt.
+**Prüfer-Checkliste:** $0\cdot a=0$ hergeleitet · K1/K2/K3/K4/K6/K7/K9 zitiert · Eindeutigkeit über Satz 2.24(3) · beide Gleichungen in (b) · (d) auf (b) und (c) zurückgeführt.
 
 **Vertiefung:** [[Körper]] · [[Gruppe]]
 
