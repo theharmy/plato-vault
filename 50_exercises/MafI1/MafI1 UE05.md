@@ -294,7 +294,8 @@ Jede Gleichheit ist eine Aussage über das **additive Inverse**. Der rote Faden:
 - K6: $a\cdot b=b\cdot a$; K7: $a\cdot 1=a$; K9: $a(b+c)=ab+ac$.
 - $0\cdot a=0$ ist **kein Axiom**, sondern herleitbar.
 - Eindeutigkeit des Inversen: **Satz 2.24(3)**, nicht K4.
-- → [[Körper]]
+- **Satz 2.24(5) ist genau die Behauptung (a)** — deshalb ist sie dort verboten.
+- → [[Körper#Sätze|Satz 2.24]] · [[Körper]]
 
 > [!example]- Lösung (a)
 > **Erst $a\cdot 0=0$.** Es gilt

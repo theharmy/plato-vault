@@ -38,13 +38,29 @@ leads_to: ["[[Vektorraum]]", "[[Komplexe Zahlen]]"]
 > - **(K8)** für $a \neq 0$: $a\cdot a^{-1} = 1$
 > - **(K9)** $a\cdot(b+c) = a\cdot b + a\cdot c$
 >
-> Bestandteile:
-> - $(K1)$–$(K4)$: $(\mathbb{K},+)$ ist eine abelsche Gruppe
-> - $(K5)$–$(K7)$: $(\mathbb{K}\setminus\{0\},\cdot)$ ist eine abelsche Gruppe
-> - $(K9)$ verbindet beide Verknüpfungen; zusätzlich wird $0 \neq 1$ gefordert
+> Struktur: Satz 2.32 (zwei abelsche Gruppen + Distributivität).
 
 > [!info] Varianten
-> Wird $0 = 1$ zugelassen, ist $\mathbb{K} = \{0\}$ und (K8) leer erfüllt — ein entarteter „Körper“, den die Definition ausschließen soll. Manche Autoren nennen (K6) den Unterschied zwischen Schiefkörper und Körper; in VL07 steckt (K6) bereits in Def 2.23.
+> $0 = 1$ lässt nur $\mathbb{K} = \{0\}$ zu; die Definition schließt das aus. (K6) trennt Schiefkörper von Körper; in VL07 steckt es schon in Def 2.23.
+
+## Sätze
+
+> [!abstract] Satz 2.32 — was ein Körper ist (VL07, Folie 26)
+> $(\mathbb{K},+,\cdot)$ ist genau dann ein Körper, wenn:
+> 1. $(\mathbb{K},+)$ eine abelsche Gruppe mit neutralem Element $0$ ist,
+> 2. $(\mathbb{K}\setminus\{0\},\cdot)$ eine abelsche Gruppe ist,
+> 3. das Distributivgesetz gilt: $a(b+c)=ab+ac$ für alle $a,b,c$.
+>
+> Darin: neutral $0$ und $1$; invers $-a$ und $a^{-1}$ (für $a\neq0$); beide Verknüpfungen assoziativ und kommutativ; $0\neq1$.
+
+> [!abstract] Satz 2.24 — Rechenregeln (VL07, Folie 10)
+> 1. $0$ ist eindeutig.
+> 2. $1$ ist eindeutig.
+> 3. Für alle $\lambda\in\mathbb{K}$ ist $-\lambda$ eindeutig.
+> 4. Für alle $\lambda\in\mathbb{K}\setminus\{0\}$ ist $\lambda^{-1}$ eindeutig.
+> 5. Für alle $\lambda\in\mathbb{K}$ gilt $(-1)\lambda=-\lambda$.
+> 6. $(-1)(-1)=1$.
+> 7. Für alle $\lambda,\mu\in\mathbb{K}$ gilt $\lambda\mu=0\iff\lambda=0\lor\mu=0$.
 
 ## Bild
 
@@ -69,7 +85,7 @@ Ein Körper ist der kleinste Rechenbereich, in dem die vier Grundrechenarten unb
 - **Aufgabentyp:** „Ist $\mathbb{K}$ ein Körper?“ — (K1)–(K9) prüfen; meist scheitert (K8) an einem Element ohne Inverses oder (K9) an einer Verknüpfung.
 - **Aufgabentyp:** $\mathbb{Z}/p\mathbb{Z}$ für primes $p$ als Körper nachweisen — Inverse über den erweiterten euklidischen Algorithmus oder über $a^{p-1} \equiv 1$.
 - **Falle:** Durch $0$ teilen. $a/0$ ist in keinem Körper definiert, auch nicht „unendlich“.
-- **Falle:** Aus $ab = 0$ ohne Nullteilerfreiheit auf $a = 0$ oder $b = 0$ schließen. Im Körper gilt es, weil $a \neq 0$ ein Inverses hat; die Begründung muss diesen Schritt nennen.
+- **Falle:** Aus $ab = 0$ ohne Nullteilerfreiheit auf $a = 0$ oder $b = 0$ schließen. Im Körper gilt es (Satz 2.24(7)), weil $a \neq 0$ ein Inverses hat; die Begründung muss diesen Schritt nennen.
 - **Falle:** $\mathbb{Z}/m\mathbb{Z}$ für jedes $m$ als Körper behandeln. Nur primes $m$ liefert einen Körper.
 - **Falle:** Die Axiome (K1)–(K4) für die Addition und (K5)–(K8) für die Multiplikation vermischen. Das Nullelement hat kein multiplikatives Inverses — (K8) nimmt $a \neq 0$ ausdrücklich aus.
 
