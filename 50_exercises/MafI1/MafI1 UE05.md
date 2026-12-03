@@ -138,6 +138,41 @@ Strukturelles Puzzle: Aus den Vorgaben die Gruppenstruktur **erzwingen**, dann d
 >
 > Die Untergruppe $\{e,b,b^2\}$ steht fest; $z$ und $x$ haben Ordnung 2. Die restlichen Zellen sind durch das Lateinische Quadrat eindeutig: In jeder Zeile/Spalte bleibt für eine leere Zelle genau ein Kandidat.
 
+> [!tip]- ELI5 — Schritt 2 in Alltagssprache
+> **Die Idee: eine Gruppe ist eine Sammlung von Zügen mit Rückgängig-Taste.**
+>
+> Stell dir ein Dreieck aus Papier auf dem Tisch vor. Du darfst es drehen und umdrehen. Sechs Züge: $a$ = nichts tun, $b$ = einmal drehen (120°), $c$ = zweimal drehen (240°), $x,y,z$ = die drei Umdrehungen. $b\circ y$ heißt: mach $b$, dann $y$. Die Tabelle ist das Einmaleins dieser Züge.
+>
+> | Symbol | Auf Deutsch |
+> |---|---|
+> | $a$ (oder $e$) | nichts tun |
+> | $b^2$ | $b$ zweimal machen |
+> | $b^{-1}$ | $b$ rückgängig machen |
+> | $b\circ y$ | $b$ machen, dann $y$ |
+> | $z^2=a$ | $z$ zweimal = nichts, also ist $z$ seine eigene Rückgängig-Taste |
+>
+> **Die Vorgaben sind Sätze, keine Tabellenzellen.**
+> - $b\circ b=c$: „zweimal drehen ist dasselbe wie $c$“ → $c$ ist ein Spitzname für „$b$ zweimal“.
+> - $z\circ z=a$: „zweimal umdrehen = nichts“ → ein $z$ hebt ein anderes $z$ auf.
+> - $b\circ y=z$: „$b$, dann $y$ — landet bei $z$“.
+> - $c\circ z=y$: ein weiterer Satz der Aufgabe.
+> - $x\circ x=a$: auch $x$ hebt sich selbst auf.
+>
+> **Die einzige Umform-Regel.** Du darfst *vorne oder hinten* an die Zug-Schlange etwas anhängen — nicht in der Mitte, nicht die Reihenfolge tauschen. Wie Socken und Schuhe: „Schuhe aus, dann Socken aus“ macht es rückgängig; andersrum nicht. Deshalb „von links“ und „von rechts“.
+>
+> **Die fünf Folgerungen:**
+> 1. $b\circ b=c$ → „$c$ = zweimal $b$“. Merken, fertig.
+> 2. $z\circ z=a$ → „zweimal $z$ = nichts“. Also ist ein zweites $z$ genau das Rückgängig von $z$.
+> 3. $b\circ y=z$ → „$b$, dann $y$, ergibt $z$“. $y$ allein bekommst du, indem du **vorne** das $b$ rückgängig machst: $y$ = „$b$ rückgängig, dann $z$“.
+> 4. $c\circ z=y$ → einsetzen: „$b$ zweimal, dann $z$“ = „$b$ rückgängig, dann $z$“. Beide Schlangen **enden** mit demselben $z$, also das letzte $z$ auf beiden Seiten wegstreichen: „$b$ zweimal“ = „$b$ rückgängig“.
+> 5. „$b$ zweimal = $b$ rückgängig“ → an beide Seiten noch ein $b$ hinten dran: „$b$ dreimal“ = nichts. Also ist $b$ eine 120°-Drehung.
+>
+> Und weil „$b$ rückgängig“ dasselbe ist wie „$b$ zweimal“, ist $y$ = „$c$, dann $z$“.
+>
+> **Was das bringt.** $a,b,c$ sind die drei Drehungen (0°, 120°, 240°); $x$ und $z$ machen sich selbst rückgängig. Das ist der halbe Tisch. Der Rest ist Sudoku: In jeder Zeile und Spalte kommt jedes Zeichen genau einmal vor — also ist jede leere Zelle durch Ausschluss erzwungen.
+>
+> **Der eine Satz zum Mitnehmen:** In einer Gruppe sind Vorgaben Gleichungen. Man formt sie um, indem man auf *beiden Seiten* dasselbe *vorne oder hinten* anhängt — nie in der Mitte, nie die Reihenfolge tauschen.
+
 > [!info]- Warum darf ich das? — die Regeln hinter Schritt 2
 > **Drei Werkzeuge**, mehr braucht es nicht. Unbekannte steht **rechts** von $p$: von links mit $p^{-1}$ multiplizieren. Unbekannte steht **links**: von rechts multiplizieren. Gleicher Faktor auf **derselben Seite**: kürzen. Die Reihenfolge wird nie vertauscht — $b^{-1}z\neq zb^{-1}$.
 >
