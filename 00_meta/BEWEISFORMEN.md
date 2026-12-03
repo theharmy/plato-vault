@@ -85,6 +85,13 @@ $$
 
 Jede Zeile nennt ihren Grund. Wer die Begründung weglässt, verliert die Punkte, auch wenn das Ergebnis stimmt.
 
+## Eine Zeile oder mehrere?
+
+- **Reine Gleichungskette** ($A=B=C$): darf in eine Zeile, solange sie kurz bleibt. Bei mehr als drei Gliedern oder breiten Termen umbrechen.
+- **Neue Idee pro Schritt** („auf beiden Seiten addieren“, „setze“, Fallunterscheidung): neue Zeile oder neuer Satz — das ist kein weiteres `=`.
+- **Faustregel:** eine Zeile = eine Idee. Lieber mehr Zeilen mit Quelle als eine lange ohne.
+- Der Unterschied ist Darstellung, nicht Mathematik: dieselbe Kette, nur anders umbrochen.
+
 ## Verknüpfungen
 
 - Anwendung: [[MafI1 UE05]] · [[MafI1 UE06]] · [[Testat03]]

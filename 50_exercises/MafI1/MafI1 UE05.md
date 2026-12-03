@@ -306,6 +306,28 @@ Jede Gleichheit ist eine Aussage über das **additive Inverse**. Der rote Faden:
 > $$ 0 \overset{\text{oben}}{=} 0\cdot a \overset{K4}{=} (1+(-1))\cdot a \overset{K6,K9}{=} 1\cdot a+(-1)\cdot a \overset{K6,K7}{=} a+(-1)\cdot a. $$
 > Also ist $(-1)\cdot a$ invers zu $a$ (die andere Seite liefert K2); **Satz 2.24(3)** liefert $(-1)\cdot a=-a$.
 
+> [!info]- K3-Trick: warum $0=0+0$?
+> K3 sagt $x+0=x$. Mit $x=0$: $0+0=0$, rückwärts gelesen also $0=0+0$. Deshalb darf die **ganze** $0$ in $0\cdot a$ durch $0+0$ ersetzt werden.
+>
+> Der Effekt ist keine Vereinfachung, sondern eine **Verdopplung**: Aus dem einen Faktor wird eine Summe, auf die K9 passt.
+> $$0\cdot a=(0+0)\cdot a \overset{K6}{=} a\cdot(0+0) \overset{K9}{=} a\cdot0+a\cdot0.$$
+> Wegen $0\cdot a=a\cdot0$ (K6) steht dann $a\cdot0=a\cdot0+a\cdot0$. Aus $x=x+x$ folgt $x=0$, indem man auf beiden Seiten $x$ abzieht. Also $a\cdot0=0$.
+>
+> Zahlenbeispiel: $0\cdot5=(0+0)\cdot5=0\cdot5+0\cdot5$; mit $x=0\cdot5$ folgt $x=x+x$, also $x=0$.
+>
+> K4 würde $0=0+(-0)$ liefern und damit $0\cdot a+(-0)\cdot a$ — zwei **verschiedene** Summanden. K3 liefert zweimal denselben; nur der lässt sich wegkürzen.
+
+> [!info]- „Auf beiden Seiten“ — was heißt das?
+> „Seite“ ist links bzw. rechts vom Gleichheitszeichen. Die Gleichung ist
+> $$0\cdot a=a\cdot0+a\cdot0.$$
+> Mit $c:=-(a\cdot0)$ auf beiden Seiten addieren:
+> $$0\cdot a+c=(a\cdot0+a\cdot0)+c.$$
+> **Links:** $0\cdot a-(a\cdot0)\overset{K6}{=}a\cdot0-(a\cdot0)\overset{K4}{=}0$.
+> **Rechts:** $(a\cdot0+a\cdot0)-(a\cdot0)\overset{K1}{=}a\cdot0+\bigl(a\cdot0-(a\cdot0)\bigr)\overset{K4,K3}{=}a\cdot0$.
+> Also $0=a\cdot0$.
+>
+> Erlaubt ist das, weil $+$ eine Verknüpfung ist: Aus $L=R$ folgt $L+c=R+c$. Dass $c$ existiert, ist K4.
+
 > [!info]- Warum darf ich das?
 > - $0\cdot a=0$ **darf** ich nicht einfach zitieren, wenn es nicht bewiesen ist — deshalb der erste Block. Das ist der eigentliche Inhalt der Aufgabe.
 > - Auf beiden Seiten addieren ist erlaubt, weil $+$ eine Verknüpfung ist und jedes Element ein Inverses hat (K4).
