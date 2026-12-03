@@ -161,6 +161,69 @@ Erst wenn auch $a$ beliebig ist („für jedes $a$“), kommen drei Buchstaben z
 > [!tip] Merksatz
 > Die Anzahl der Buchstaben sagt nichts über die Anzahl der Fälle. Entscheidend ist die **Rolle**: beliebig, fest oder konstruiert.
 
+## Was darf ich ersetzen?
+
+### Die Annahme betrifft die Produkte
+
+Bei „injektiv“ nimmst du an:
+
+$$x\circ b=y\circ b.$$
+
+Das ist eine Aussage über die **Produkte**, nicht über $x$ und $y$. Es ist **nicht** angenommen, dass $x=y$ — das ist die Behauptung.
+
+### Erlaubt: ganze Terme
+
+Gleichheit erlaubt **Ersetzung ganzer Ausdrücke**:
+
+> Aus $A=B$ folgt: Wo $A$ als **ganzer Term** steht, darfst du $B$ hinschreiben.
+
+- $x\circ b=y\circ b$ ⇒ den **ganzen Term** $x\circ b$ durch $y\circ b$ ersetzen: ja.
+- Gleichung umdrehen: $y\circ b=x\circ b$: ja (Symmetrie).
+- Das **$x$ allein** durch $y$ ersetzen: **nein** — dafür bräuchtest du $x=y$.
+
+Schulbeispiel: $2+3=5$. „$2+3$“ durch „$5$“ ersetzen ist erlaubt; „$2$“ durch „$5$“ nicht.
+
+### Warum nicht?
+
+$x=y$ ist das **Ergebnis**, nicht die Voraussetzung. Wer es benutzt, argumentiert zirkulär:
+
+> „Angenommen $x\circ b=y\circ b$. Weil $x=y$ ist, folgt $x=y$.“ ← verboten.
+
+### Der Ausweg: kürzen
+
+Aus $x\circ b=y\circ b$ folgt $x=y$ — aber durch **Rechtsmultiplikation mit $b^{-1}$**, nicht durch Ersetzen:
+
+$$(x\circ b)\circ b^{-1}=(y\circ b)\circ b^{-1}
+\;\overset{G1}{\Rightarrow}\;
+x\circ(b\circ b^{-1})=y\circ(b\circ b^{-1})
+\;\overset{G4}{\Rightarrow}\;
+x\circ e=y\circ e
+\;\overset{G3}{\Rightarrow}\;
+x=y.$$
+
+Das ist ein **Satz über Gruppen**, keine allgemeine Logikregel. Er braucht (G1), (G3), (G4).
+
+### Gegenbeispiel: ohne Gruppe gilt es nicht
+
+In $\mathbb{N}$ mit Multiplikation:
+
+$$2\cdot 0=3\cdot 0=0,\qquad\text{aber }2\neq 3.$$
+
+Die Null „schluckt“ den Unterschied. In einer Gruppe kann $b$ nichts schlucken, weil $b^{-1}$ existiert — die Mütze lässt sich abnehmen.
+
+### Der Kreis zu Aufgabe 3
+
+$x\circ b=y\circ b\Rightarrow x=y$ **ist genau** „$\lambda_b$ ist injektiv“. A3 beweist also die Erlaubnis zum Kürzen — und damit auch, warum das Lateinische Quadrat in A2 funktioniert.
+
+### Merksatz
+
+| Willst du … | Erlaubt? | Warum |
+|---|---|---|
+| ganze Terme ersetzen ($x\circ b$ durch $y\circ b$) | ja | das ist die Gleichung |
+| Gleichung umdrehen | ja | Symmetrie von $=$ |
+| $x$ durch $y$ ersetzen | **nein** | dafür müsstest du $x=y$ schon haben |
+| $b$ rechts wegkürzen | ja, in Gruppen | (G1), (G3), (G4) |
+
 ## Lesetraining
 
 | Ausdruck | Sprich | Bedeutung |
