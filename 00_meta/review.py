@@ -140,6 +140,36 @@ def write_offen(rows):
     OFFEN.write_text("\n".join(out), encoding="utf-8")
 
 
+def find(name):
+    for folder in FOLDERS:
+        for p in (ROOT / folder).rglob("*.md"):
+            t = p.read_text(encoding="utf-8")
+            fm, offset = fm_of(t)
+            if p.stem.lower() == name.lower() or str(fm.get("title", "")).lower() == name.lower():
+                return p, t, fm, offset
+    return None
+
+
+def quiz(name):
+    hit = find(name)
+    if not hit:
+        print(f"nicht gefunden: {name}")
+        return 1
+    p, t, fm, _ = hit
+    print(f"**{p.stem}**  ·  status: {fm.get('status')}")
+    print(f"Quelle: {fm.get('source')}")
+    print(f"Sisyphus: {fm.get('sisyphus') or '—'}")
+    qs = re.findall(r"^> \[!question\]-?\s*(.+)$", t, re.M)
+    if qs:
+        print("\nSelbsttest (erst beantworten, dann vergleichen):")
+        for i, q in enumerate(qs, 1):
+            print(f"  {i}. {q}")
+    else:
+        print("\nKeine Selbsttestfragen hinterlegt.")
+    print(f"\nDanach: python3 00_meta/review.py \"{p.stem}\"")
+    return 0
+
+
 def promote(name):
     name = name.strip()
     candidates = []
@@ -186,6 +216,9 @@ def main():
         write_progress(rows)
         print("OFFEN.md und Fortschritt aktualisiert")
         return 0
+    if "--quiz" in sys.argv:
+        args = [a for a in sys.argv[1:] if not a.startswith("--")]
+        return quiz(" ".join(args)) if args else (print("Nutzung: review.py --quiz \"Titel\"") or 1)
     if "--progress" in sys.argv:
         for strand, d in counts(collect()).items():
             done = d.get("checked", 0) + d.get("verified", 0)
