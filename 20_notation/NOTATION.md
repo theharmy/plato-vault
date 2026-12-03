@@ -183,7 +183,7 @@ source: "MafI1 VL01–07 / Logik-Skript / WRUMS / DAP1"
 
 ## 7. Gruppen und Körper — additiv vs. multiplikativ
 
-Dieselben Axiome G1–G4, andere Symbole. **Additiv** ist Standard für abelsche Gruppen und Vektorräume; **multiplikativ** für allgemeine Gruppen, $S^1$ und wenn die Verknüpfung Hintereinanderausführung ist.
+Dieselben Axiome (G1, G3, G4; G2 nur bei abelschen Gruppen), andere Symbole. **Additiv** ist Standard für abelsche Gruppen und Vektorräume; **multiplikativ** für allgemeine Gruppen, $S^1$ und wenn die Verknüpfung Hintereinanderausführung ist.
 
 | Rolle | additiv | multiplikativ |
 |---|---|---|

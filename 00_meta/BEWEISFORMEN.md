@@ -46,6 +46,8 @@ Jede Zeile eines Beweises braucht eine **Berechtigung**. Erlaubt sind genau:
 4. **Bereits bewiesener Satz** — mit Namen/Nummer
 5. **Elementare Algebra** — dieselbe Zahl/Seite auf beiden Seiten addieren, Klammern nach Assoziativität verschieben
 
+Axiom-Nummern des Kurses (VL07, Def. 2.31): **G1** assoziativ · **G2** kommutativ · **G3** neutral · **G4** invers. Eine beliebige Gruppe hat nur G1, G3, G4; G2 ist die Zusatzforderung „abelsch“. Details: [[Gruppe]].
+
 Nicht erlaubt: „offensichtlich“, „man sieht“, ein Beispiel, eine Skizze, die Umkehrung.
 
 ## Wie man den Ansatz findet

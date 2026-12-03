@@ -38,9 +38,10 @@ leads_to: []
 
 ### Vorwissen
 
-- Neutrales Element: $x+0=0+x=x$ für **alle** $x\in M$.
-- Inverses Element zu $a$: $a+b=b+a=0$.
-- Assoziativität: $(x+y)+z=x+(y+z)$.
+- **(G3) Neutrales Element:** $x+0=0+x=x$ für **alle** $x\in M$.
+- **(G4) Inverses Element** zu $a$: $a+b=b+a=0$.
+- **(G1) Assoziativität:** $(x+y)+z=x+(y+z)$.
+- Die Aufgabe sagt „abelsch“, also steht auch **(G2) Kommutativität** zur Verfügung; hier wird sie nicht gebraucht.
 - → [[Gruppe]] · [[Notation]]
 
 ### Beweisform
@@ -51,8 +52,8 @@ Eindeutigkeit ⇒ **zwei Kandidaten annehmen, Gleichheit zeigen**. Das ist kein 
 > Seien $0,0'$ neutral. Dann
 > $$
 > \begin{aligned}
-> 0 &= 0+0' && 0' \text{ ist neutral, angewandt auf } x=0\\
->   &= 0' && 0 \text{ ist neutral, angewandt auf } x=0'.
+> 0 &= 0+0' && 0' \text{ neutral (G3), angewandt auf } x=0\\
+>   &= 0' && 0 \text{ neutral (G3), angewandt auf } x=0'.
 > \end{aligned}
 > $$
 > Also $0=0'$. $\square$
@@ -106,8 +107,9 @@ Eindeutigkeit ⇒ **zwei Kandidaten annehmen, Gleichheit zeigen**. Das ist kein 
 
 ### Vorwissen
 
-- Jede Zeile/Spalte einer Gruppentafel ist eine **Permutation** der Elemente: Aus $g\circ x=g\circ y$ folgt $x=y$ (links kürzen mit $g^{-1}$). Also kommt in einer Zeile kein Element doppelt vor; bei endlich vielen Elementen kommt jedes genau einmal vor.
-- $g^2=g\Rightarrow g=e$: von links mit $g^{-1}$ multiplizieren.
+- **Kürzen** (G1, G3, G4): Aus $g\circ x=g\circ y$ folgt $x=y$ (von links mit $g^{-1}$ multiplizieren). Also ist jede Zeile/Spalte eine **Permutation** der Elemente: kein Element doppelt, bei endlich vielen jedes genau einmal.
+- **Idempotenz** (G4): $g^2=g\Rightarrow g=e$ (von links mit $g^{-1}$ multiplizieren).
+- **(G2) ist nicht gegeben:** Ohne Kommutativität dürfen $b\circ y$ und $y\circ b$ nicht vertauscht werden.
 - → [[Gruppe]]
 
 ### Beweisform

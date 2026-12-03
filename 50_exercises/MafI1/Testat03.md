@@ -36,7 +36,7 @@ leads_to: []
 
 | Symptom | Gehe zu |
 |---|---|
-| „Ich weiß nicht, welches Axiom ich zitieren soll“ | [[Körper]] (K1–K9), [[Gruppe]] (G1–G4), [[Vektorraum]] (V1–V8) |
+| „Ich weiß nicht, welches Axiom ich zitieren soll“ | [[Körper]] (K1–K9), [[Gruppe]] (G1, G3, G4; G2 nur abelsch), [[Vektorraum]] (V1–V8) |
 | „Eindeutigkeit — ich weiß nicht, wie ich anfange“ | [[MafI1 UE05]] A1, dann [[Beweis]] |
 | „Die Tafel hat zu viele Lücken“ | [[MafI1 UE05]] A2, Abschnitt „Schritt 1/2“ |
 | „Bijektiv heißt was genau?“ | [[Bijektiv]], [[Injektiv]], [[Surjektiv]] |

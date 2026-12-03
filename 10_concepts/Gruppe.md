@@ -27,19 +27,20 @@ leads_to: ["[[Ring]]", "[[Körper]]", "[[Vektorraum]]"]
 
 > [!abstract] Gruppe — Definition
 > Sei $G$ eine nichtleere Menge und $\ast \colon G \times G \to G$ eine Verknüpfung. Das Paar $(G,\ast)$ heißt **Gruppe**, wenn gilt:
-> - **Assoziativität:** $(a \ast b) \ast c = a \ast (b \ast c)$ für alle $a,b,c \in G$,
-> - **neutrales Element:** es gibt $e \in G$ mit $e \ast a = a \ast e = a$ für alle $a \in G$,
-> - **inverses Element:** zu jedem $a \in G$ gibt es $a^{-1} \in G$ mit $a \ast a^{-1} = a^{-1} \ast a = e$.
+> - **(G1) Assoziativität:** $(a \ast b) \ast c = a \ast (b \ast c)$ für alle $a,b,c \in G$,
+> - **(G3) Neutrales Element:** es gibt $e \in G$ mit $e \ast a = a \ast e = a$ für alle $a \in G$,
+> - **(G4) Inverses Element:** zu jedem $a \in G$ gibt es $a^{-1} \in G$ mit $a \ast a^{-1} = a^{-1} \ast a = e$.
 >
-> Gilt zusätzlich $a \ast b = b \ast a$ für alle $a,b$, so heißt die Gruppe **abelsch** (kommutativ).
+> Gilt zusätzlich **(G2) Kommutativität:** $a \ast b = b \ast a$ für alle $a,b$, so heißt die Gruppe **abelsch** (kommutativ).
+>
+> *Kurs: VL07, Def. 2.31 (Folien 20–22): G1–G4 beschreiben die **abelsche** Gruppe; für eine beliebige entfällt G2.*
 >
 > Bestandteile:
 > - Die Abgeschlossenheit steckt in der Forderung $\ast \colon G \times G \to G$
 > - $e$ und $a^{-1}$ sind eindeutig bestimmt
-> - Additive Schreibweise: $+$, $0$, $-a$; multiplikative: $\cdot$, $1$, $a^{-1}$
 
 > [!info] Was die Eindeutigkeit trägt
-> Dass $e$ und $a^{-1}$ eindeutig sind, ist kein Detail — erst dadurch wird die Schreibweise benutzbar:
+> Dass $e$ und $a^{-1}$ eindeutig sind, macht die Schreibweise erst benutzbar:
 > - „**das** neutrale Element“ und „**das** Inverse“ sind wohldefiniert.
 > - **Kürzen:** $a\circ b=a\circ c\Rightarrow b=c$ (von links mit $a^{-1}$ multiplizieren).
 > - **Gleichungen lösen:** $a\circ x=b$ hat genau eine Lösung, $x=a^{-1}\circ b$.
@@ -48,7 +49,7 @@ leads_to: ["[[Ring]]", "[[Körper]]", "[[Vektorraum]]"]
 > Beweis: [[MafI1 UE05]] A1.
 
 > [!info] Anbindung an VL07
-> In VL07 sind (K1)–(K4) genau die Axiome dafür, dass $(K,+)$ eine abelsche Gruppe ist: (K1) Assoziativität, (K2) Kommutativität, (K3) neutrales Element $0$, (K4) inverses Element $-a$. Die Gruppenaxiome ohne (K2) beschreiben eine beliebige Gruppe; (K2) macht sie abelsch.
+> In VL07 (Def. 2.31) nummerieren (K1)–(K4) dieselben Axiome für $(K,+)$: (K1) Assoziativität, (K2) Kommutativität, (K3) neutral, (K4) invers. Ohne (G2) ist die Gruppe beliebig, mit (G2) abelsch.
 
 > [!info] Notation
 > | Rolle | additiv | multiplikativ |
@@ -57,7 +58,7 @@ leads_to: ["[[Ring]]", "[[Körper]]", "[[Vektorraum]]"]
 > | neutral | $0$ | $e$ |
 > | invers | $-a$ | $a^{-1}$ |
 >
-> VL07 schreibt additiv ($0$, $-a$, K1–K4). Die Gruppenaxiome G1–G4 sind in beiden Schreibweisen dieselben; die Struktur ist invariant, nur die Symbole wechseln. Siehe [[Notation]].
+> VL07 schreibt additiv ($0$, $-a$, K1–K4). Die Axiome (G1), (G3), (G4) sind in beiden Schreibweisen dieselben; (G2) kommt nur bei abelschen Gruppen hinzu. Siehe [[Notation]].
 
 ## Bild
 
@@ -79,9 +80,9 @@ Eine Gruppe ist eine Menge von **Aktionen**, die man hintereinander ausführen d
 
 ## Typische Aufgaben & Fallen
 
-- **Aufgabentyp:** „Ist $(G,\ast)$ eine Gruppe?“ — die drei Axiome einzeln prüfen; ein einziges Gegenbeispiel genügt zum Widerlegen.
+- **Aufgabentyp:** „Ist $(G,\ast)$ eine Gruppe?“ — die Axiome (G1), (G3), (G4) einzeln prüfen; ein einziges Gegenbeispiel genügt zum Widerlegen.
 - **Aufgabentyp:** Neutrales Element und Inverse in einer konkreten Gruppe berechnen, etwa in $\mathbb{Z}/m\mathbb{Z}$ oder in einer Permutationsgruppe.
-- **Falle:** „Gruppe“ mit „abelsche Gruppe“ gleichsetzen. Die Kommutativität ist ein eigenes Axiom (K2) und nicht selbstverständlich.
+- **Falle:** „Gruppe“ mit „abelsche Gruppe“ gleichsetzen: (G2) ist eine Zusatzforderung, nicht selbstverständlich.
 - **Falle:** Das neutrale Element aus der umgebenden Menge übernehmen. In $(\mathbb{Q}\setminus\{0\},\cdot)$ ist $1$ neutral, in $(\mathbb{Z},+)$ ist es $0$ — nicht die leere Summe verwechseln.
 - **Falle:** Für $a \ast b = e$ nur einseitig kürzen. In einer Gruppe folgt aus $a \ast b = e$ bereits $b = a^{-1}$; in einer Halbgruppe nicht.
 - **Falle:** Die Ordnung eines Elements mit der Gruppenordnung verwechseln. Die Ordnung von $a$ ist die kleinste positive Zahl $n$ mit $a^n = e$, nicht $|G|$.
