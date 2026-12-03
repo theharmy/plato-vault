@@ -15,6 +15,9 @@ leads_to: []
 
 **Wofür.** Nicht noch mehr Stoff, sondern eine **Reihenfolge**, in der du eine Aufgabe abarbeitest. Die meisten Hänger sind keine Rechenfehler, sondern eine falsch gewählte Brücke.
 
+> [!tip] Schritt 0 — wenn schon die Schreibweise klemmt
+> Was ist $\lambda_a(x)$? Was macht $\circ$? Warum steht da $\lambda_a(y)$ und nicht $a(y)$? Das steht in [[NOTATION-LESEN|Notation lesen]] — die A3-Zeile Wort für Wort. Lies das zuerst, wenn du bei „Seien $x,y\in M$ mit …“ aussteigst.
+
 ## In 60 Sekunden
 
 Beantworte drei Fragen, bevor du rechnest:
@@ -144,5 +147,6 @@ Für „eindeutig“ und „injektiv“ beginnt der Beweis mit **„Seien …“
 ## Verknüpfungen
 
 - Methode: [[Beweisformen]]
+- Schreibweise: [[NOTATION-LESEN|Notation lesen]]
 - Strukturen: [[Gruppe]] · [[Körper]] · [[Vektorraum]]
 - Anwendung: [[MafI1 UE05]] · [[Testat03]]
