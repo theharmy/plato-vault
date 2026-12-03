@@ -63,6 +63,7 @@ leads_to: []
 ## Mock
 
 - [[Testat03-Mock]] — neun Varianten mit gefalteten Lösungen, 60 Minuten.
+- [[Testat03-Mock-2]] — acht Varianten, 75 Minuten **mit Notizen**.
 
 ## Verknüpfungen
 
