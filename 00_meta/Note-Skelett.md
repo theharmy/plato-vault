@@ -9,6 +9,7 @@ status: checked
 
 > [!info] Benutzung
 > Kopieren, Platzhalter ersetzen, Zusätze löschen, die leer bleiben. Reihenfolge nicht ändern — die Abschnitte sind absichtlich in dieser Ordnung: erst formal, dann Bild, dann Fälle, dann Prüfung.
+> Sätze nur, wenn die Notiz sie zentral braucht; sonst im [[SAETZE|Register]] verlinken.
 
 ```markdown
 ---
@@ -47,6 +48,11 @@ leads_to: []
 
 > [!info] Varianten
 > Abweichung im Buch / andere Schreibweise — nur wenn sie wirklich abweicht.
+
+## Sätze
+
+> [!abstract] Satz X.Y — NAME
+> AUSSAGE IN DER FORMULIERUNG DER VORLESUNG.
 
 ## Bild
 

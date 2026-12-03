@@ -36,6 +36,10 @@ leads_to: ["[[Darstellungsmatrix]]", "[[Kern]]", "[[Bild]]"]
 > - Für endlichdimensionale Räume hat jede lineare Abbildung nach Wahl von Basen die Form $\mathbf{v} \mapsto A\mathbf{v}$, siehe [[Darstellungsmatrix]].
 > - $\ker f$ und $\operatorname{im} f$ sind Untervektorräume.
 
+> [!abstract] Lemma 4.2 — Null und Minus (VL10, Folie 5)
+> Sei $f\in\operatorname{Hom}(V,W)$. Dann gilt
+> $$f(x-y)=f(x)-f(y)\quad\text{für alle }x,y\in V,\qquad f(0)=0.$$
+
 ## Bild
 
 Eine lineare Abbildung ist ein verzerrender Projektor, der den Ursprung festhält: Geraden bleiben Geraden, Gitterlinien bleiben parallel und gleichabständig, nur Abstände und Winkel ändern sich. Quadrate werden zu Parallelogrammen, nie zu Kreisen oder Bögen. Deshalb genügt es, das Bild der Basisvektoren zu kennen — der Rest folgt aus den beiden Regeln.

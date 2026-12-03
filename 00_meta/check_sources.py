@@ -10,12 +10,34 @@ import re
 import sys
 import pathlib
 import subprocess
+from collections import defaultdict
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SIS = pathlib.Path("/home/harmy/Uni/sisyphus")
 NUM = re.compile(r"\b(?:Def(?:inition)?|Satz|Lemma|Korollar|Folgerung|Theorem)\s*(\d+\.\d+)")
+CITE = re.compile(r"(?:Def(?:inition)?|Satz|Lemma|Korollar|Folgerung|Theorem)\s*(\d+\.\d+(?:\s*[–-]\s*\d+\.\d+)?)")
+ANYNUM = re.compile(r"\d+\.\d+(?:\s*[–-]\s*\d+\.\d+)?")
+AX = re.compile(r"\((K|G|V)(\d+)\)")
+RANGES = {"K": 9, "G": 4, "V": 8}
+HELD = {"1", "2", "3", "4", "5"}
 VL = re.compile(r"VL\s*(\d+)([a-z]?)")
 _cache = {}
+
+
+def expand(raw):
+    """'5.30–5.34' → {'5.30', ..., '5.34'}; sonst {'5.30'}."""
+    parts = re.split(r"\s*[–-]\s*", raw)
+    if len(parts) == 2:
+        a, b = parts
+        try:
+            ma, na = (int(x) for x in a.split("."))
+            mb, nb = (int(x) for x in b.split("."))
+        except ValueError:
+            return {parts[0]}
+        if ma == mb and 0 <= nb - na <= 20:
+            return {f"{ma}.{i}" for i in range(na, nb + 1)}
+    return {parts[0]}
+
 
 
 def pdf_text(path):
@@ -51,6 +73,13 @@ def main():
     checked = missing = skipped = 0
     report = []
     unverifiable = []
+    stated = set()
+    for p in list((ROOT / "10_concepts").glob("*.md")) + list((ROOT / "15_bridges").glob("*.md")) + list((ROOT / "30_examples").glob("*.md")):
+        for title in re.findall(r"^> \[!abstract\]\s*(.+)$", p.read_text(encoding="utf-8"), re.M):
+            for raw in CITE.findall(title):
+                stated |= expand(raw)
+    unstated = defaultdict(set)
+    axiom_bad = set()
     for p in notes:
         text = p.read_text(encoding="utf-8")
         fm = re.match(r"^---\n(.*?)\n---\n", text, re.S)
@@ -59,6 +88,18 @@ def main():
         head = fm.group(1)
         sisy = re.search(r'^sisyphus:\s*"([^"]*)"', head, re.M)
         src = re.search(r'^source:\s*"([^"]*)"', head, re.M)
+        rel = p.relative_to(ROOT)
+        in_scope = rel.parts[0] == "50_exercises" and len(rel.parts) > 1 and rel.parts[1] == "MafI1"
+        if in_scope:
+            for raw in CITE.findall(text):
+                for n in expand(raw):
+                    if n.split(".")[0] not in HELD:
+                        continue
+                    if n not in stated:
+                        unstated[n].add(p.stem)
+        for kind, num in AX.findall(text):
+            if not 1 <= int(num) <= RANGES[kind]:
+                axiom_bad.add(f"({kind}{num}) in {p.stem}")
         nums = sorted(set(NUM.findall(text)))
         if not nums:
             continue
@@ -79,9 +120,15 @@ def main():
         print("WARN  " + line)
     for line in unverifiable:
         print("INFO  " + line)
+    for n, stems in sorted(unstated.items(), key=lambda kv: (-len(kv[1]), kv[0])):
+        names = ", ".join(sorted(stems)[:5]) + (" …" if len(stems) > 5 else "")
+        print(f"WARN  {n}: zitiert, aber nirgends als Satz/Definition formuliert — {names}")
+    for line in sorted(axiom_bad):
+        print("WARN  Axiom außerhalb des Bereichs: " + line)
     print(f"\n{checked} Notizen mit Nummern geprüft · {missing} mit Abweichung · "
-          f"{len(unverifiable)} nicht prüfbar (Scan) · {skipped} ohne PDF-Quelle")
-    return 1 if (strict and missing) else 0
+          f"{len(unverifiable)} nicht prüfbar (Scan) · {skipped} ohne PDF-Quelle · "
+          f"{len(unstated)} Nummern ohne Nachschlageort · {len(axiom_bad)} Axiom-Fehler")
+    return 1 if (strict and (missing or unstated or axiom_bad)) else 0
 
 
 if __name__ == "__main__":

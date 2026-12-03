@@ -96,13 +96,13 @@ Prüfstufen:
 
 | Typ | Wörter |
 |---|---|
-| Konzept | 500–800 |
-| Notation | 250–450 |
-| Brücke | 350–550 |
-| Beispiel | 400–650 |
+| Konzept | 450–900 |
+| Notation | 200–500 |
+| Brücke | 300–650 |
+| Beispiel | 350–700 |
 | Karte | frei |
 
-Überschreiten ist ein Fehler, nicht ein Qualitätsmerkmal.
+Außerhalb des Bereichs gibt `check.py` eine Warnung — kein Blocker. Kürzen ist trotzdem besser als aufblähen.
 
 > [!info] Pilot-Korrektur
 > Erste Fassung war 100–150 Wörter für Notation und 250–350 für Brücken. Am Pilot gemessen zu knapp: eine Notation mit Definition, drei Beispielen und Selbsttest braucht realistisch 300+. Die Werte oben sind die gültigen.
@@ -149,7 +149,7 @@ Kurzfassungen sind erlaubt, aber nicht in `50_exercises/`.
 - Definitionen **nie** aus Wikipedia. Web ist für Beispiele und Intuition erlaubt, mit Link.
 - Weicht das Buch von der Vorlesung ab, gilt die Vorlesung; die Abweichung steht in einem `[!info]`-Abschnitt „Varianten“.
 
-## 11. Quellenanker
+## 12. Quellenanker
 
 Jede `source`-Zeile nennt **VL, Nummer und Folie**, nicht nur die VL:
 
@@ -159,6 +159,13 @@ source: "MafI1 VL14, Def 5.20 (Folie 3)"
 
 Der Anker macht T0.5 und deine T1-Prüfung in Sekunden möglich. Wo die Folie keine Nummer trägt, steht die Foliennummer allein. Bei Vorlauf aus WS25 steht das Semester ausdrücklich dabei.
 
-## 12. Commits
+## 13. Commits
 
 Ein Commit pro Batch: `batch: <name> (n Notizen)`. Vor dem Commit T0 laufen lassen.
+
+## 14. Sätze und Nummern
+
+- Jede zitierte Nummer (Def./Satz/Lemma/Korollar) muss im Vault nachschlagbar sein: in der Notiz selbst oder im [[SAETZE|Satz-Register]].
+- Das Register wird aus den `[!abstract]`-Titeln erzeugt: `python3 00_meta/register.py`.
+- Keine Nummer ohne Quelle (VL, Folie). Was nicht im Skript steht, ist **(Ergänzung)**.
+- Der Mathe-Check ist T1.5 in [[REVIEW]], nicht `check.py`.

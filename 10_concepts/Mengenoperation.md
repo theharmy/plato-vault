@@ -39,6 +39,11 @@ leads_to: ["[[Mengengesetze]]", "[[Mengenfamilie]]"]
 > [!info] Varianten
 > Mit fester Grundmenge $U$ schreibt man das Komplement als $A^{\mathsf{c}} = U \setminus A$. Manche Texte schreiben $A - B$ statt $A \setminus B$.
 
+> [!abstract] Satz 1.11 — Distributivität (VL01, Folie 16)
+> Für Mengen $A,B,C$ gilt
+> $$A\cap(B\cup C)=(A\cap B)\cup(A\cap C).$$
+> Beweis über beide Inklusionen, siehe [[MafI1 UE01]].
+
 ## Bild
 
 Schnitt und Vereinigung sind zwei Filter über demselben Vorrat: Der Schnitt behält, was beide Bedingungen erfüllt, die Vereinigung, was mindestens eine erfüllt. Die Differenz ist kein Filter, sondern ein Aussortieren — alles, was in $B$ liegt, fällt aus $A$ heraus, auch wenn es dort nie lag.

@@ -46,6 +46,9 @@ status: draft
 > [!info] Regel für vorausgearbeitete Notizen
 > `source` nennt die VL und das Semester, `sisyphus` den Pfad **in Sisyphus**. Vorausgearbeitete Notizen tragen im Banner den Zusatz **„in WS26 noch nicht gehalten“**, solange die Vorlesung sie nicht erreicht hat. Def- und Satznummern nur übernehmen, wenn sie auf der Folie stehen.
 
+> [!warning] Formeln aus PDFs
+> `pdftotext` verliert die Mathe-Ebene — Formeln erscheinen als Lücken. Formeln nur über das Seitenbild prüfen: `pdftoppm -f N -l N -png datei.pdf out` und das Bild lesen. Nummern und Titel stehen meist im Text.
+
 ## Bücher
 
 | Gebiet | Buch |

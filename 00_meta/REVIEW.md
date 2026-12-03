@@ -45,6 +45,16 @@ Rechnerstrukturen (9), Stochastik (15 geschrieben), Übungen (18).
 
 Erst wenn 1–3 sitzen: `review.py "<Titel>"`.
 
+### T1.5 — Rechenprobe (vor dem Commit einer Lösung)
+
+`check.py` prüft Struktur, nicht Mathematik. Für jede neue oder geänderte Aufgabe:
+
+- [ ] **Eine konkrete Probe:** Zahlen oder ein kleines Beispiel einsetzen und die Kette einmal durchrechnen.
+- [ ] **Jede Zeile hat eine Quelle:** Definition, Axiom (Nummer), Voraussetzung, Satz, Algebra.
+- [ ] **Jede Nummer ist nachschlagbar:** im [[SAETZE|Satz-Register]] oder in der Notiz selbst erklärt.
+- [ ] **Jede Ergänzung markiert:** was nicht im Skript steht, trägt **(Ergänzung)**.
+- [ ] **Tafel-Probe:** Zeile/Spalte einmal explizit benennen und alle Vorgaben abhaken.
+
 ## Worauf beim Lesen achten
 
 - **Definition** gegen die Vorlesung: Quantoren, „genau ein“, $\subset$ inklusive, $0 \in \mathbb{N}$.
@@ -66,6 +76,7 @@ python3 00_meta/review.py --progress      # Fortschritt
 ## Wenn du korrigierst
 
 - **Inhaltlich:** Notiz ändern. Wenn der Glossar-Satz betroffen ist, auch `00_meta/plan/*.yml` ändern und `build.py` laufen lassen — sonst schlägt `check.py` an.
+- **Register:** Nach neuen oder umbenannten `[!abstract]`-Titeln `python3 00_meta/register.py` laufen lassen.
 - **Strukturell:** `python3 00_meta/check.py`, dann `python3 00_meta/check_sources.py`, dann `python3 00_meta/audit.py --site`.
 - **Nach jeder Session:** ein Commit `review: <Cluster>`.
 
