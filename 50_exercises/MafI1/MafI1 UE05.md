@@ -298,13 +298,33 @@ Jede Gleichheit ist eine Aussage über das **additive Inverse**. Der rote Faden:
 - → [[Körper#Sätze|Satz 2.24]] · [[Körper]]
 
 > [!example]- Lösung (a)
-> **Erst $a\cdot 0=0$.** Es gilt
-> $$ 0\cdot a \overset{K3}{=} (0+0)\cdot a \overset{K6}{=} a\cdot(0+0) \overset{K9}{=} a\cdot 0+a\cdot 0. $$
-> Addiere $-(a\cdot 0)$ auf beiden Seiten und nutze $0\cdot a=a\cdot 0$ (K1, K3, K4, K6): $0=a\cdot 0$.
+> **1. Zuerst $0\cdot a=0$.** Mit K3 rückwärts ($0=0+0$):
+> $$
+> \begin{aligned}
+> 0\cdot a &= (0+0)\cdot a && \text{(K3 rückwärts)}\\
+>   &= a\cdot(0+0) && \text{(K6)}\\
+>   &= a\cdot0+a\cdot0 && \text{(K9)}.
+> \end{aligned}
+> $$
+> Addiere auf beiden Seiten $c:=-(a\cdot0)$:
+> $$0\cdot a+c=(a\cdot0+a\cdot0)+c.$$
+> Links: $0\cdot a+c\overset{K6}{=}a\cdot0+c\overset{K4}{=}0$.
+> Rechts: $(a\cdot0+a\cdot0)+c\overset{K1}{=}a\cdot0+(a\cdot0+c)\overset{K4}{=}a\cdot0+0\overset{K3}{=}a\cdot0$.
+> Also $0=a\cdot0$, und mit K6 ist $0\cdot a=a\cdot0=0$.
 >
-> **Dann** (mit $a\cdot 0=0$ aus dem ersten Block):
-> $$ 0 \overset{\text{oben}}{=} 0\cdot a \overset{K4}{=} (1+(-1))\cdot a \overset{K6,K9}{=} 1\cdot a+(-1)\cdot a \overset{K6,K7}{=} a+(-1)\cdot a. $$
-> Also ist $(-1)\cdot a$ invers zu $a$ (die andere Seite liefert K2); **Satz 2.24(3)** liefert $(-1)\cdot a=-a$.
+> **2. Dann $(-1)\cdot a=-a$.** Es gilt
+> $$
+> \begin{aligned}
+> a+(-1)\cdot a &= (-1)\cdot a+a && \text{(K2)}\\
+>   &= (-1)\cdot a+1\cdot a && \text{(K6, K7)}\\
+>   &= a\cdot(-1)+a\cdot1 && \text{(K6)}\\
+>   &= a\cdot\bigl((-1)+1\bigr) && \text{(K9)}\\
+>   &= a\cdot\bigl(1+(-1)\bigr) && \text{(K2)}\\
+>   &= a\cdot0 && \text{(K4)}\\
+>   &= 0 && \text{(oben)}.
+> \end{aligned}
+> $$
+> Also ist $a+(-1)\cdot a=0$; die andere Seite $(-1)\cdot a+a=0$ liefert K2. Damit ist $(-1)\cdot a$ ein additives Inverses zu $a$, und **Satz 2.24(3)** liefert $(-1)\cdot a=-a$.
 
 > [!info]- K3-Trick: warum $0=0+0$?
 > K3 sagt $x+0=x$. Mit $x=0$: $0+0=0$, rückwärts gelesen also $0=0+0$. Deshalb darf die **ganze** $0$ in $0\cdot a$ durch $0+0$ ersetzt werden.
@@ -318,15 +338,7 @@ Jede Gleichheit ist eine Aussage über das **additive Inverse**. Der rote Faden:
 > K4 würde $0=0+(-0)$ liefern und damit $0\cdot a+(-0)\cdot a$ — zwei **verschiedene** Summanden. K3 liefert zweimal denselben; nur der lässt sich wegkürzen.
 
 > [!info]- „Auf beiden Seiten“ — was heißt das?
-> „Seite“ ist links bzw. rechts vom Gleichheitszeichen. Die Gleichung ist
-> $$0\cdot a=a\cdot0+a\cdot0.$$
-> Mit $c:=-(a\cdot0)$ auf beiden Seiten addieren:
-> $$0\cdot a+c=(a\cdot0+a\cdot0)+c.$$
-> **Links:** $0\cdot a-(a\cdot0)\overset{K6}{=}a\cdot0-(a\cdot0)\overset{K4}{=}0$.
-> **Rechts:** $(a\cdot0+a\cdot0)-(a\cdot0)\overset{K1}{=}a\cdot0+\bigl(a\cdot0-(a\cdot0)\bigr)\overset{K4,K3}{=}a\cdot0$.
-> Also $0=a\cdot0$.
->
-> Erlaubt ist das, weil $+$ eine Verknüpfung ist: Aus $L=R$ folgt $L+c=R+c$. Dass $c$ existiert, ist K4.
+> „Seite“ ist links bzw. rechts vom Gleichheitszeichen. Aus $L=R$ folgt $L+c=R+c$ — das ist Einsetzen in eine Gleichung, keine neue Regel. Dass $c:=-(a\cdot0)$ existiert, ist K4. Die ausgeschriebene Rechnung steht in Schritt 1.
 
 > [!info]- Warum darf ich das?
 > - $0\cdot a=0$ **darf** ich nicht einfach zitieren, wenn es nicht bewiesen ist — deshalb der erste Block. Das ist der eigentliche Inhalt der Aufgabe.
