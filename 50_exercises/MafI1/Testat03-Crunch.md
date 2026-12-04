@@ -16,6 +16,9 @@ leads_to: []
 
 **Die Idee.** Im Testat entscheidet der erste Satz. Du hast UE05 schon zerlegt — also trainierst du nur, den Typ zu erkennen und den Ansatz hinzuschreiben. Die Rechnung ist danach meist Routine.
 
+> [!tip] Beispielaufgaben
+> Zu jedem Typ mehrere kurze Aufgaben mit direkter Lösung: [[Testat03-Crunch-Beispiele]].
+
 ## Der Plan
 
 | Zeit | Was | Ziel |

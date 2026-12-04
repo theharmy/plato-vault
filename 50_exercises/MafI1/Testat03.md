@@ -65,6 +65,7 @@ leads_to: []
 - [[Testat03-Mock]] — neun Varianten mit gefalteten Lösungen, 60 Minuten.
 - [[Testat03-Mock-2]] — acht Varianten, 75 Minuten **mit Notizen**.
 - [[Testat03-Crunch]] — Anfänge, Notfall-Regeln und „wo schauen“ für die letzten Stunden.
+- [[Testat03-Crunch-Beispiele]] — Beispielaufgaben mit direkten Lösungen zu jedem Typ.
 
 ## Verknüpfungen
 
