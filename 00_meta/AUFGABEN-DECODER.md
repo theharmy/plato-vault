@@ -148,5 +148,6 @@ Für „eindeutig“ und „injektiv“ beginnt der Beweis mit **„Seien …“
 
 - Methode: [[Beweisformen]]
 - Schreibweise: [[NOTATION-LESEN|Notation lesen]]
+- Aufgabentypen: [[ANSATZ-BIBLIOTHEK|Ansatz-Bibliothek]]
 - Strukturen: [[Gruppe]] · [[Körper]] · [[Vektorraum]]
 - Anwendung: [[MafI1 UE05]] · [[Testat03]]

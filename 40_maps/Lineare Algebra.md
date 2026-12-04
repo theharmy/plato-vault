@@ -20,6 +20,7 @@ source: "MafI1 Themenplan / Vorlesungs-PDFs VL01–07"
 |---|---|
 | „Was ist ein Vektor eigentlich, und warum hat er drei Definitionen?“ | [[Vektor]] |
 | „Ich kann die Symbole in der Vorlesung nicht lesen“ | [[Notation]] |
+| „Ich kann eine Aufgabe nicht starten“ | [[ANSATZ-BIBLIOTHEK]] |
 | „Ich kann $\mathbb{R}^n$, $\in$, $\operatorname{span}$ nicht lesen“ | [[span]], [[Vektor]] |
 | „Warum braucht ein Vektorraum einen Körper?“ | [[Körper zu Vektorraum]] |
 | „Woran erkenne ich einen Untervektorraum?“ | [[Untervektorraum]] |

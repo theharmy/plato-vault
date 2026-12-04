@@ -15,6 +15,28 @@ leads_to: []
 
 **Wofür.** Wenn eine Zeile unverständlich wirkt, liegt es fast nie an der Mathematik, sondern an der **Schreibweise**. Diese Seite zerlegt eine echte Zeile aus [[MafI1 UE05]] A3 in ihre Bestandteile.
 
+## Fünf Fragen an jede Formel
+
+Wenn eine Zeile nicht klemmt, fehlt meist eine der fünf Antworten:
+
+1. **Objekte:** Welche Mengen, Elemente, Abbildungen kommen vor?
+2. **Operation:** Was wird verknüpft, angewendet, komponiert?
+3. **Quantoren:** Steht ein $\forall$, $\exists$, $\Rightarrow$, $\Leftrightarrow$?
+4. **Voraussetzung:** Was ist gegeben?
+5. **Behauptung:** Was soll gelten — Gleichheit, Inklusion, Eindeutigkeit?
+
+Bei $\lambda_a(x)=x\circ a$: Objekt $x\in M$ und die Abbildung $\lambda_a$; links „anwenden“, rechts „verknüpfen“; keine Quantoren in der Zeile selbst; Voraussetzung $a\in M$; Behauptung: beide Schreibweisen meinen dasselbe.
+
+### Drei Beispiele
+
+| Formel | Objekte | Operation | Quantoren | Behauptung |
+|---|---|---|---|---|
+| $A\cap B=\{x\mid x\in A\land x\in B\}$ | Mengen $A,B$, Element $x$ | Schnitt, $\in$, $\land$ | „für alle $x$“ in der Mengenschreibweise | Definition, keine Aussage |
+| $f(\lambda u+v)=\lambda f(u)+f(v)$ | $V,W$, $u,v\in V$, $\lambda\in\mathbb{K}$ | $+$, Skalarmultiplikation, $f$ | „für alle $u,v,\lambda$“ | Linearität |
+| $\sum_{i=1}^n i=\frac{n(n+1)}2$ | $n,i\in\mathbb{N}$ | Summe, Division | „für alle $n\ge1$“ | geschlossene Formel |
+
+**Merke:** Die Quantoren stehen oft **nicht** in der Zeile, sondern im Satz davor. Ohne sie ist die Formel mehrdeutig.
+
 ## Die Zeile in Zeitlupe
 
 > **Injektiv.** Seien $x,y\in M$ mit $\lambda_a(x)=\lambda_a(y)$, also $x\circ a=y\circ a$.
@@ -244,6 +266,16 @@ Nimm $M=\mathbb{Z}/12$ und $x\circ a=(x+a)\bmod 12$. Dann ist $\lambda_3$: „dr
 - **Surjektiv:** Um bei 8 zu landen, starte bei 5 — also $8\circ 3^{-1}=8-3=5$.
 
 In der Aufgabe ist $M$ abstrakt, aber die Geschichte ist dieselbe.
+
+## Mini-Index
+
+| Problem | Abschnitt |
+|---|---|
+| Was bedeutet $\lambda_a(x)$? | „Abbildung = Maschine“ und „$\lambda_a$ ist ein Name“ |
+| Was macht $\circ$? | „$\circ$ ist eine Zwei-Eingänge-Maschine“ |
+| Darf ich $x$ durch $y$ ersetzen? | „Was darf ich ersetzen?“ |
+| Warum zwei oder drei Elemente? | „Warum zwei Elemente? — und wann drei“ |
+| Warum ist der Beweis so lang? | „Die Zeile in Zeitlupe“ und „Eine Zeile oder mehrere?“ in [[BEWEISFORMEN]] |
 
 ## Merksätze
 
