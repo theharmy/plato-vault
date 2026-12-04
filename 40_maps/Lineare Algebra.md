@@ -36,6 +36,14 @@ source: "MafI1 Themenplan / Vorlesungs-PDFs VL01–07"
 
 **Übungen:** [[Übungsmatrix MafI1]] — welches Blatt welches Konzept braucht.
 
+## Fünf Ideen
+
+1. **Strukturen.** Gruppe, Körper, Vektorraum — was man zum Rechnen braucht. → [[Gruppe]], [[Körper]], [[Vektorraum]]
+2. **Erzeugen.** Linearkombination, Spann, Unabhängigkeit — aus wenigen Vektoren viele; wann kommt nichts Neues. → [[Linearkombination]], [[Spann]], [[Lineare Unabhängigkeit]]
+3. **Beschreiben.** Basis und Dimension — wie viel Information braucht ein Raum? → [[Basis]], [[Dimension]]
+4. **Abbilden.** Kern und Bild — was bleibt unter einer linearen Abbildung, was geht verloren? → [[Lineare Abbildung]], [[Kern]], [[Bild]], [[Rangsatz]]
+5. **Rechnen.** Matrizen, Gauß, Inverse — Abbildungen als Tabellen. → [[Matrix]], [[Matrizenmultiplikation]], [[Inverse Matrix]]
+
 ## Die Stufen
 
 **Stufe 0 — Zahlen und Geometrie.** Womit gerechnet wird, bevor das Wort „Vektorraum“ fällt.

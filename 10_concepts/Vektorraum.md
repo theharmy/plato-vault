@@ -40,8 +40,8 @@ leads_to: ["[[Untervektorraum]]", "[[Linearkombination]]"]
 > - **(V8)** $(\lambda+\mu)\mathbf{v} = \lambda\mathbf{v}+\mu\mathbf{v}$
 >
 > Bestandteile:
-> - (V1)–(V4): $(V,+)$ ist eine abelsche Gruppe, $\mathbf{0}$ ist ihr neutrales Element
-> - (V5)–(V8): die Skalarmultiplikation ist mit Addition in $V$ und in $\mathbb{K}$ verträglich
+> - (V1)–(V4): $(V,+)$ ist eine abelsche Gruppe: neutral $\mathbf{0}$, invers $-\mathbf{v}$
+> - (V5)–(V8): die Skalarmultiplikation ist mit Addition in $V$ und in $\mathbb{K}$ verträglich; Skalar-neutral ist $1$
 > - beide Verknüpfungen bilden nach $V$ ab; Abgeschlossenheit ist Teil der Definition, kein eigenes Axiom
 
 > [!info] Zwei Sorten Elemente

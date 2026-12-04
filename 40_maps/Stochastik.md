@@ -29,6 +29,14 @@ sisyphus: "ws26/WRUMS/Vorlesungen/Skript.pdf"
 | „Wie komme ich von $P(A)$ auf $P(A^c)$?“ | [[Gegenereignis]] |
 | „Alle Ergebnisse gleich wahrscheinlich“ | [[Laplace-Experiment]] |
 
+## Fünf Ideen
+
+1. **Daten beschreiben.** Merkmale, Häufigkeiten, Lage und Streuung — bevor modelliert wird. → [[Häufigkeitstabelle]], [[Lagemaß]], [[Streuungsmaß]]
+2. **Wahrscheinlichkeitsraum.** Ergebnisse, Ereignisse, Maß — der formale Rahmen. → [[Wahrscheinlichkeitsraum]], [[Kolmogorov-Axiome]]
+3. **Bedingte Wahrscheinlichkeit.** Information verändert Wahrscheinlichkeiten; Unabhängigkeit und Bayes. → [[Bedingte Wahrscheinlichkeit]], [[Satz von Bayes]]
+4. **Zufallsvariablen.** Zahlen statt Ergebnisse; Erwartungswert und Varianz. → [[Zufallsvariable]], [[Erwartungswert]], [[Varianz]]
+5. **Grenzwertsätze und Schließen.** Warum sich vieles normalverteilt — und wie man von der Stichprobe auf die Grundgesamtheit schließt. → [[Zentraler Grenzwertsatz]], [[Konfidenzintervall]], [[Hypothesentest]]
+
 ## Die Stufen
 
 **Stufe 1 — Deskriptiv ✓.** Daten beschreiben, bevor irgendetwas modelliert wird.

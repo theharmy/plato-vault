@@ -29,6 +29,14 @@ source: "MafI1 VL01–07 / Logik / DAP1"
 | „Was ist ein Baum, und warum $n-1$ Kanten?“ | [[Baum]], [[Spannbaum]] |
 | „$O$, $\Theta$, $\Omega$ — was ist der Unterschied?“ | [[O-Notation]], [[Landau-Familien]] |
 
+## Fünf Ideen
+
+1. **Logik.** Was „wahr“ heißt und wie man Aussagen zerlegt. → [[Aussage]], [[Junktor]], [[Wahrheitstabelle]]
+2. **Beweise.** Wie man aus Wahrheiten neue macht — direkt, Widerspruch, Induktion. → [[Beweis]], [[Vollständige Induktion]], [[Widerspruchsbeweis]]
+3. **Mengen.** Die Sprache, in der alles danach formuliert wird. → [[Menge]], [[Mengenoperation]]
+4. **Relationen und Abbildungen.** Struktur zwischen Elementen — injektiv, surjektiv, bijektiv. → [[Relation]], [[Abbildung]], [[Bijektiv]]
+5. **Strukturen.** Zahlen und Gruppen/Körper als Objekte, mit denen gerechnet wird. → [[Gruppe]], [[Körper]], [[Ring]]
+
 ## Die Stufen
 
 **Stufe 1 — Logik.** Was „wahr“ überhaupt heißt und wie man es aufschreibt.

@@ -29,6 +29,14 @@ sisyphus: "ws26/RS/Vorlesungen/"
 | „Was ist ein Schaltwerk, und was ist ein Flipflop?“ | [[Schaltwerk]], [[Bistabile Kippstufe]] |
 | „Wie beschreibt man einen Automaten?“ | [[Zustandsautomat]] |
 
+## Fünf Ideen
+
+1. **Repräsentation.** Bits, Bytes, Zweierkomplement, Gleitkomma — wie Zahlen im Speicher liegen. → Sisyphus `Zahlensysteme/`
+2. **Boolesche Funktionen.** Wahrheitstafel wird Schaltung; Gatter sind die Bausteine. → [[Schaltnetz]], [[Gatter]]
+3. **Rechnerarithmetik.** Addition, Übertrag, Überlauf — was die Hardware wirklich rechnet. → [[Addierer]]
+4. **Optimierung.** Weniger Gatter für dieselbe Funktion. → [[Karnaugh-Veitch-Diagramm]], [[Quine-McCluskey]]
+5. **Zustand und Takt.** Schaltwerke, Flipflops, Automaten — Rechnen mit Gedächtnis. → [[Schaltwerk]], [[Bistabile Kippstufe]], [[Zustandsautomat]]
+
 ## Die Stufen
 
 **Stufe 3 — Repräsentation von Daten.** Wie Zahlen im Speicher liegen.
