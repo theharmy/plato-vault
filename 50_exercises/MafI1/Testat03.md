@@ -67,6 +67,10 @@ leads_to: []
 - [[Testat03-Crunch]] — Anfänge, Notfall-Regeln und „wo schauen“ für die letzten Stunden.
 - [[Testat03-Crunch-Beispiele]] — Beispielaufgaben mit direkten Lösungen zu jedem Typ.
 
+## Nachbereitung
+
+- [[Testat03-Nachbereitung]] — die beiden Testat-Aufgaben (Körper-Identitäten) mit Lösung.
+
 ## Verknüpfungen
 
 - Blätter: [[MafI1 UE05]] · [[MafI1 UE06]]
