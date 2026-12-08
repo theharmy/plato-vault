@@ -50,6 +50,7 @@ status: checked
 | `30_examples/` | wiederverwendete Beispiele | Beispiel |
 | `35_traps/` | Verwechslungen, die eine eigene Notiz verdienen | Falle |
 | `40_maps/` | Einstiegskarten pro Strang | Karte |
+| `45_paths/` | Lernpfade: nur die Stellen, die eine Aufgabe braucht | Pfad |
 | `50_exercises/` | Übungsblätter: Aufgaben, gefaltete Lösungen, Matrix | Übung |
 | `90_inbox/` | Rohentwürfe, unverlinkt | — |
 
@@ -169,3 +170,12 @@ Ein Commit pro Batch: `batch: <name> (n Notizen)`. Vor dem Commit T0 laufen lass
 - Das Register wird aus den `[!abstract]`-Titeln erzeugt: `python3 00_meta/register.py`.
 - Keine Nummer ohne Quelle (VL, Folie). Was nicht im Skript steht, ist **(Ergänzung)**.
 - Der Mathe-Check ist T1.5 in [[REVIEW]], nicht `check.py`.
+
+## 15. Lernpfade
+
+- **Konzeptpfade** liegen in `45_paths/` (Plato) und bleiben semesterübergreifend. **Aufgabenpfade** liegen in `ws26/` (Sisyphus) und werden nach der Abgabe archiviert.
+- Jeder Konzeptpfad hat `id`, `type: lernpfad`, `course`, `concepts`, `status`, `source`.
+- 2–6 Stationen, jede mit **Lesen**, **Überspringen**, **Wofür**; dazu `## Stop-Kriterium` und `## Checkpoint`.
+- Index: `python3 00_meta/lernpfad.py --index` → [[LERNPFADE]].
+- Check: `python3 00_meta/lernpfad.py --check`.
+- Regeln und Vorlage: [[LERNPFAD]].

@@ -39,6 +39,29 @@ Eine Dominokette: Der erste Stein fällt (Anfang), und jeder Stein stößt den n
 
 Der Schritt ist **kein** Beweis von $A(n+1)$ für ein konkretes $n$, sondern die Implikation „falls $A(n)$, dann $A(n+1)$“.
 
+## Der Bauplan
+
+1. **Behauptung:** $A(n)$ für alle $n\ge n_0$.
+2. **Induktionsanfang (IA):** $A(n_0)$ zeigen.
+3. **Induktionsvoraussetzung (IV):** $A(n)$ für ein festes, beliebiges $n$ annehmen.
+4. **Induktionsschritt (IS):** $A(n)\Rightarrow A(n+1)$ zeigen.
+5. **Schluss:** Also $A(n)$ für alle $n\ge n_0$.
+
+> [!warning] Die IV ist nicht „für alle $n$“
+> Sie gilt für **ein festes** $n$. Wer „für alle“ annimmt, setzt die Behauptung voraus.
+
+### Übertragung auf UE08 A1(a)
+
+| Induktion | A1(a) |
+|---|---|
+| $A(n)$ | Aussage über $b_0,\dots,b_n$ |
+| IA | $n=1$: $b_0=b_1x$ für $x=1$ und $x=2$ |
+| IV | $A(n-1)$ |
+| IS | $Q(2x)-Q(x)$ auswerten |
+| Schluss | $b_n=0$ |
+
+**Lesepfad für A1(a):** dieser Abschnitt → [[Aufgaben-Decoder]] „In 60 Sekunden“ und „Beweisform“ → [[Beweisformen]] „Was eine Zeile erlaubt“.
+
 ## Beispiele
 
 > [!example] Gaußsche Summenformel

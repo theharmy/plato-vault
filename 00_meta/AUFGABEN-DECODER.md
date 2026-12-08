@@ -38,6 +38,9 @@ Wenn du Nr. 3 nicht in einem Satz sagen kannst, fehlt noch das Bild — nicht di
 
 Die Reihenfolge ist wichtig: Erst das Objekt, dann das Werkzeug, dann der Text. Wer bei „Text“ anfängt, schreibt Ketten ohne Motivation.
 
+> [!tip] Wenn das Vorwissen verstreut ist
+> Baue einen [[LERNPFAD|Lernpfad]]: nur die Stellen, die diese Aufgabe braucht, mit „lesen“ und „überspringen“.
+
 ## Schritt 1 — Objekt
 
 - **Struktur:** Gruppe, Körper, Vektorraum? Welche Verknüpfung, welches neutrale Element, welches Inverse?
@@ -147,6 +150,7 @@ Für „eindeutig“ und „injektiv“ beginnt der Beweis mit **„Seien …“
 ## Verknüpfungen
 
 - Methode: [[Beweisformen]]
+- Lernpfad: [[LERNPFAD]]
 - Schreibweise: [[NOTATION-LESEN|Notation lesen]]
 - Aufgabentypen: [[ANSATZ-BIBLIOTHEK|Ansatz-Bibliothek]]
 - Strukturen: [[Gruppe]] · [[Körper]] · [[Vektorraum]]

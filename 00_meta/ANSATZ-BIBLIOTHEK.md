@@ -111,5 +111,6 @@ Bewusst noch leer. Lege eine Karte erst an, wenn du ein Blatt bearbeitet hast �
 ## Verknüpfungen
 
 - Methode: [[Aufgaben-Decoder]] · [[Beweisformen]]
+- Vorwissen verstreut: [[LERNPFAD]]
 - MafI1 ausführlich: [[Testat03-Crunch]] · [[Testat03-Crunch-Beispiele]]
 - Nummern nachschlagen: [[SAETZE]]

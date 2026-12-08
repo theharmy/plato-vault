@@ -77,6 +77,7 @@ python3 00_meta/review.py --progress      # Fortschritt
 
 - **Inhaltlich:** Notiz ändern. Wenn der Glossar-Satz betroffen ist, auch `00_meta/plan/*.yml` ändern und `build.py` laufen lassen — sonst schlägt `check.py` an.
 - **Register:** Nach neuen oder umbenannten `[!abstract]`-Titeln `python3 00_meta/register.py` laufen lassen.
+- **Lernpfade:** Nach neuen oder geänderten Pfaden `python3 00_meta/lernpfad.py --index` und `--check` laufen lassen.
 - **Strukturell:** `python3 00_meta/check.py`, dann `python3 00_meta/check_sources.py`, dann `python3 00_meta/audit.py --site`.
 - **Nach jeder Session:** ein Commit `review: <Cluster>`.
 
