@@ -8,6 +8,7 @@ clusters:
     notes:
       - {title: "Vektor", en: vector, sentence: "Ein Vektor ist ein Element eines Vektorraums."}
       - {title: "Vektorraum", en: vector space, sentence: "Ein Vektorraum ist eine abelsche Gruppe, auf der zusätzlich ein Körper skalar multipliziert, verträglich mit den Körpergesetzen."}
+      - {title: "Polynom", en: polynomial, sentence: "Ein Polynom ist eine endliche Summe $a_0+a_1x+\\dots+a_nx^n$ mit Koeffizienten aus einem Körper."}
       - {title: "Untervektorraum", en: subspace, sentence: "Ein Untervektorraum ist eine Teilmenge eines Vektorraums, die den Nullvektor enthält und unter Addition und Skalarmultiplikation abgeschlossen ist."}
 
   - key: erzeugen

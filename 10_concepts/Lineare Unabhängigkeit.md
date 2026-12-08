@@ -53,7 +53,7 @@ Unabhängigkeit ist die Frage, ob eine Familie Informationen doppelt enthält. J
 > $(1,2)$ und $(2,4)$ sind abhängig: $2\cdot(1,2) + (-1)\cdot(2,4) = (0,0)$, und die Koeffizienten $2, -1$ sind nicht beide $0$. Die triviale Kombination ist hier nicht die einzige.
 
 > [!example] Monome
-> $(1,x,x^2)$ in $P_2$ ist unabhängig: Aus $\lambda_0+\lambda_1x+\lambda_2x^2 = 0$ für alle $x$ folgt $\lambda_0 = \lambda_1 = \lambda_2 = 0$, etwa durch Koeffizientenvergleich oder durch Einsetzen von $x = 0, 1, -1$. Ein Polynom ist genau dann die Nullfunktion, wenn alle Koeffizienten verschwinden.
+> Im Polynomraum [[Polynom]] ist $(1,x,x^2)$ in $P_2$ unabhängig: Aus $\lambda_0+\lambda_1x+\lambda_2x^2 = 0$ für alle $x$ folgt $\lambda_0 = \lambda_1 = \lambda_2 = 0$, etwa durch Koeffizientenvergleich oder durch Einsetzen von $x = 0, 1, -1$. Ein Polynom ist genau dann die Nullfunktion, wenn alle Koeffizienten verschwinden.
 
 > [!failure] Kein Beispiel
 > $(1,0)$, $(0,1)$ und $(1,1)$ in $\mathbb{R}^2$: Keiner ist ein Vielfaches eines anderen, trotzdem sind sie abhängig, denn $(1,1) = 1\cdot(1,0)+1\cdot(0,1)$, also $(1,0)+(0,1)-(1,1) = \mathbf{0}$ mit Koeffizienten $1,1,-1$. Das Vielfachen-Kriterium ist hier blind, Satz 3.5 nicht: $(1,1)$ liegt in $L((1,0),(0,1))$.

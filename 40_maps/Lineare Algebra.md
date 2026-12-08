@@ -33,6 +33,7 @@ source: "MafI1 Themenplan / Vorlesungs-PDFs VL01–07"
 | „Kern und Bild sagen mir nichts“ | [[Kern]], [[Bild]] |
 | „Determinante — wozu überhaupt?“ | [[Determinante]] |
 | „Eigenwerte fühlen sich wie Zauberei an“ | [[Eigenwert]] |
+| „Was ist ein Polynom, und warum ist $\mathbb{R}[x]$ ein Vektorraum?“ | [[Polynom]] |
 
 **Übungen:** [[Übungsmatrix MafI1]] — welches Blatt welches Konzept braucht.
 
@@ -50,7 +51,7 @@ source: "MafI1 Themenplan / Vorlesungs-PDFs VL01–07"
 - [[Tupel]] · [[Komplexe Zahlen]]
 
 **Stufe 1 — Die Bühne.** Was ein Vektorraum ist und warum die Axiome genau so aussehen.
-- [[Vektor]] · [[Vektorraum]] · [[Untervektorraum]] · [[Körper zu Vektorraum]]
+- [[Vektor]] · [[Vektorraum]] · [[Polynom]] · [[Untervektorraum]] · [[Körper zu Vektorraum]]
 
 **Stufe 2 — Erzeugen.** Aus wenigen Vektoren viele machen, und merken, wann das nichts Neues liefert.
 - [[Linearkombination]] · [[Spann]] · [[Erzeugendensystem]] · [[Lineare Unabhängigkeit]]

@@ -59,7 +59,7 @@ Eine Basis ist das **Gleichgewicht** zwischen zwei Fehlern: zu wenige Vektoren, 
 > eine Darstellung, also $\operatorname{span}(B)=\mathbb{R}^2$. $B$ ist eine Basis, obwohl die Vektoren nicht senkrecht aufeinander stehen. Ausführlich: [[Zwei Vektoren als Basis]].
 
 > [!example] Polynome vom Grad höchstens 2
-> In $P_2=\{a_0+a_1x+a_2x^2 \mid a_i\in\mathbb{R}\}$ ist $(1,x,x^2)$ eine Basis. Eine Linearkombination ist das Nullpolynom genau dann, wenn alle Koeffizienten null sind; jedes Element von $P_2$ ist per Definition eine solche Kombination.
+> Im Polynomraum [[Polynom]] ist $P_2=\{a_0+a_1x+a_2x^2 \mid a_i\in\mathbb{R}\}$. $(1,x,x^2)$ ist eine Basis: Eine Linearkombination ist das Nullpolynom genau dann, wenn alle Koeffizienten null sind; jedes Element von $P_2$ ist per Definition eine solche Kombination.
 
 > [!failure] Erzeugend, aber nicht unabhängig
 > $B=((1,0),(0,1),(1,1))$ spannt $\mathbb{R}^2$, ist aber keine Basis: $(1,0)+(0,1)-(1,1)=\mathbf{0}$ ist eine nichttriviale Relation. Ein einziger überflüssiger Vektor zerstört die Eindeutigkeit der Darstellung.

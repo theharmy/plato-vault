@@ -104,6 +104,7 @@ status: draft
 | [[Betrag]] | Der Betrag einer Zahl ist ihr Abstand zur Null. |
 | [[Ungleichungen]] | Ungleichungen löst man wie Gleichungen, aber die Richtung dreht sich bei Multiplikation mit einer negativen Zahl. |
 | [[Binomische Formeln]] | Die binomischen Formeln sind $(a+b)^2 = a^2+2ab+b^2$, $(a-b)^2 = a^2-2ab+b^2$ und $(a+b)(a-b) = a^2-b^2$. |
+| [[Polynom]] | Ein Polynom ist eine endliche Summe $a_0+a_1x+\dots+a_nx^n$ mit Koeffizienten aus einem Körper. |
 | [[Polynomdivision]] | Polynomdivision zerlegt ein Polynom in ein Vielfaches des Teilers plus einen Rest. |
 | [[Summenzeichen]] | Das Summenzeichen $\sum_{i=1}^{n} a_i$ schreibt die Summe $a_1 + \dots + a_n$ abkürzend. |
 | [[Produktzeichen]] | Das Produktzeichen $\prod_{i=1}^{n} a_i$ schreibt das Produkt $a_1 \cdots a_n$ abkürzend. |
